@@ -2922,6 +2922,11 @@ def _build_model_and_tokenizer(args: argparse.Namespace, device: torch.device):
         if hasattr(model, "enable_input_require_grads"):
             model.enable_input_require_grads()
     model.to(device)
+    # low_cpu_mem_usage materializes non-persistent RoPE buffers as uninitialized
+    # storage. YaRN then rotates every hidden state by garbage frequencies.
+    for module in model.modules():
+        if hasattr(module, "inv_freq") and hasattr(module, "rope_init_fn"):
+            module.reset_parameters()
     return model, tokenizer, plan
 
 

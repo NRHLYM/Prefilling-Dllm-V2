@@ -104,6 +104,7 @@ def _flash_window_attention(
         raise RuntimeError(
             f"flash-attn LSE {tuple(lse.shape)} does not match q {tuple(q.shape)}"
         )
+    torch.cuda.synchronize()
     return output, lse
 
 

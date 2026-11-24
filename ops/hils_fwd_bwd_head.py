@@ -190,7 +190,7 @@ def build_block_indices_block_M(
 @tilelang.jit(
     out_idx=[-1],
     pass_configs={
-        tilelang.PassConfigKey.TL_ENABLE_FAST_MATH: True,
+        tilelang.PassConfigKey.TL_ENABLE_FAST_MATH: False,
         tilelang.PassConfigKey.TL_DISABLE_TMA_LOWER: True,
         tilelang.PassConfigKey.TL_DISABLE_WARP_SPECIALIZED: True,
     }
@@ -993,6 +993,9 @@ class _hils_block_M_attention_inverse(torch.autograd.Function):
             o = fwd_kernel(q, k, v, weights.to(q.dtype), indices, key_valid_dev,
                            token_keep_dev, slope_dev,
                            None, None, None, None, None, None)
+            # The inference kernel can return before its writes are visible
+            # to the next layer on this stream.
+            torch.cuda.synchronize()
             ctx.is_training = False
             return o
 

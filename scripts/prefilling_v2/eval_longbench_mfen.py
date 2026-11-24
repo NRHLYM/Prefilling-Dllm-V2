@@ -134,6 +134,9 @@ def load_trainables(model: torch.nn.Module, checkpoint: Path) -> int:
         map_location="cpu",
         weights_only=False,
     )
+    # The step-1000 checkpoint still uses the earlier HiLS parameter name.
+    if "dream_hils_lmk_type_embed" in saved and "dream_route_lmk_type_embed" not in saved:
+        saved["dream_route_lmk_type_embed"] = saved.pop("dream_hils_lmk_type_embed")
     current = dict(model.named_parameters())
     missing = sorted(set(saved) - set(current))
     if missing:
