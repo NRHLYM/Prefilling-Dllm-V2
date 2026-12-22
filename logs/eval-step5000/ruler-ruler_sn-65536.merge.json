@@ -1,0 +1,1 @@
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 2.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}

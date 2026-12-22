@@ -1,0 +1,36 @@
+{
+  "nq_seen": 32911,
+  "nq_parse": 2331,
+  "nq_longbench_gold": 580,
+  "nq_longbench_distractor": 40584,
+  "nq_fit": 0,
+  "bs_seen": 5058,
+  "bs_parse": 0,
+  "bs_long_summary": 1990,
+  "bs_fit": 7,
+  "bs_longbench": 61,
+  "gold_rel_pos_source_quantiles": [
+    0.401,
+    0.705,
+    0.917,
+    0.984,
+    1.0
+  ],
+  "gold_rel_pos_output_quantiles": [
+    0.099,
+    0.25,
+    0.495,
+    0.75,
+    0.903
+  ],
+  "nq_docs_out_quantiles": [
+    63,
+    75,
+    95,
+    102,
+    106
+  ],
+  "nq_kept": 30000,
+  "booksum_kept": 3000,
+  "longbench_shingles": 9152414
+}

@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6888.43it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 3, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:55:43  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 3, "progress": "1/25", "index": 3, "score": 0.0, "seconds": 7.622450542636216, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Mars\n\nPassage 1:\nGary L. Bennett (born January 17, 1940) is an American aerospace engineer, and a"}
+{"rank": 3, "progress": "2/25", "index": 11, "score": 0.0, "seconds": 4.247995994053781, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Turner Broadcasting System"}
+{"rank": 3, "progress": "3/25", "index": 19, "score": 0.0, "seconds": 4.5718847289681435, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "George Harrison"}
+{"rank": 3, "progress": "4/25", "index": 27, "score": 0.0, "seconds": 4.9655386549420655, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Pistacia has more species than Dracia."}
+{"rank": 3, "progress": "5/25", "index": 35, "score": 1.0, "seconds": 3.7377913356758654, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "Mika Häkkinen"}
+{"rank": 3, "progress": "6/25", "index": 43, "score": 1.0, "seconds": 4.049877807032317, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Iran"}
+{"rank": 3, "progress": "7/25", "index": 51, "score": 1.0, "seconds": 3.74733298830688, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "Manchester United"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:56:13  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 3, "progress": "8/25", "index": 59, "score": 0.0, "seconds": 5.142176404129714, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Elephants are connected to Gabrishta in the sense that they are depicted in Hindu temples and are associated with temples in Hindu mythology. In Hindu mythology,"}
+{"rank": 3, "progress": "9/25", "index": 67, "score": 0.0, "seconds": 4.773902690038085, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "796\n\nPassage 11:\nNewbury, New Hampshire\nNorth Newbury is a town in Sullivan County, New Hampshire, United States"}
+{"rank": 3, "progress": "10/25", "index": 75, "score": 0.09523809523809523, "seconds": 4.9052571770735085, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "14 points\n\nPassage 1:\nIndividual Speedway Grand Prix\nThe individual version of the Individual Speedway Grand Prix is the Speedway Grand Prix, an annual"}
+{"rank": 3, "progress": "11/25", "index": 83, "score": 1.0, "seconds": 4.832850852049887, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "100 metres"}
+{"rank": 3, "progress": "12/25", "index": 91, "score": 0.0, "seconds": 4.151188713964075, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "7.00pm"}
+{"rank": 3, "progress": "13/25", "index": 99, "score": 0.15384615384615385, "seconds": 4.145295957103372, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Field Marshal John Vere Vere Vere Vere Vere, 6th Viscount Gort"}
+{"rank": 3, "progress": "14/25", "index": 107, "score": 1.0, "seconds": 4.014425928704441, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Juan Rulfo"}
+{"rank": 3, "progress": "15/25", "index": 115, "score": 0.0, "seconds": 4.973853332921863, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Actors\n\nAnswer: Actors. Both Sarah Price and Rob Schneider are actors.\n\nExplanation: The text mentions Rob Schneider as an comedian. The text mentions that Rob Schneider"}
+{"rank": 3, "progress": "16/25", "index": 123, "score": 0.0, "seconds": 4.891488230787218, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Coca-Cola."}
+{"rank": 3, "progress": "17/25", "index": 131, "score": 0.0, "seconds": 4.8675312283448875, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Frank Lloyd Wright and Olivier Assayas are both American filmmakers directors.\nQuestion: Are Frank Lloyd Wright and Olivier Assayas American filmmakers?\nAnswer: Yes, they are"}
+{"rank": 3, "progress": "18/25", "index": 139, "score": 0.0, "seconds": 3.9283743710257113, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Jerry Garcia"}
+{"rank": 3, "progress": "19/25", "index": 147, "score": 0.0, "seconds": 4.790224919095635, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "The film was premiered at the Toronto International Film Festival in September. September 2012 premiere."}
+{"rank": 3, "progress": "20/25", "index": 155, "score": 0.6666666666666666, "seconds": 4.581758932210505, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Louisville, Kentucky"}
+{"rank": 3, "progress": "21/25", "index": 163, "score": 0.5, "seconds": 3.9236678211018443, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Saginaw County"}
+{"rank": 3, "progress": "22/25", "index": 171, "score": 0.0, "seconds": 4.326917611062527, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Baghdad"}
+{"rank": 3, "progress": "23/25", "index": 179, "score": 0.0, "seconds": 3.949794067069888, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "writers"}
+{"rank": 3, "progress": "24/25", "index": 187, "score": 0.0, "seconds": 4.9405181729234755, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "1850 feet (550 m)"}
+{"rank": 3, "progress": "25/25", "index": 195, "score": 0.2, "seconds": 4.868631342891604, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "The group is called \"Two Episodes of Mash\"."}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 3, "score_avg": 26.463003663003665}

@@ -1,0 +1,38 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5962.22it/s]
+[yarn-verified] original=2048 max=32768 factor=16 modules=29
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 2, "task": "ruler_vt", "max_seq_len": 32768, "rope_type": "yarn", "yarn_factor": 16.0, "attention_mode": "route", "lmk_token_mode": "mask_type", "lmk_token_id": 151666, "pending": 13, "trainable_tensors": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "sliding_window_layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26], "dense_layers": [], "dense_cache_wrap_layers": null, "text_slots": 32256, "pack": "route_compose_goldspan", "answer_mask": "gold_tokens", "dense_fastdllm_cache": false, "device": "cuda:0"}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:23:40  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 2, "progress": "1/13", "index": 2, "seconds": 7.376502403058112, "prediction": "24127983.\nThe grass is green"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:23:44  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 2, "progress": "2/13", "index": 10, "seconds": 4.166980478912592, "prediction": "94576581.\nThe"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:23:48  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 2, "progress": "3/13", "index": 18, "seconds": 4.281602754723281, "prediction": "1. The grass is green. The sky is blue."}
+{"rank": 2, "progress": "4/13", "index": 26, "seconds": 4.184680714737624, "prediction": "70596179 is assigned to the"}
+{"rank": 2, "progress": "5/13", "index": 34, "seconds": 4.466067280154675, "prediction": "32412170 is assigned to the variable"}
+{"rank": 2, "progress": "6/13", "index": 42, "seconds": 4.084677516948432, "prediction": "35724422.\nThe grass is green"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:24:05  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 2, "progress": "7/13", "index": 50, "seconds": 4.400700961705297, "prediction": "10.\nThe grass is green. The sky is blue. The"}
+{"rank": 2, "progress": "8/13", "index": 58, "seconds": 4.322675505187362, "prediction": "41362694 is assigned to the variable"}
+{"rank": 2, "progress": "9/13", "index": 66, "seconds": 4.181024338118732, "prediction": "71858973 is assigned to the"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:24:19  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 2, "progress": "10/13", "index": 74, "seconds": 4.828604442998767, "prediction": "46436043 is assigned to the variable \"grass"}
+{"rank": 2, "progress": "11/13", "index": 82, "seconds": 4.162698762957007, "prediction": "54589143.\nThe grass is"}
+{"rank": 2, "progress": "12/13", "index": 90, "seconds": 4.249258385039866, "prediction": "55975330\nThe grass is green"}
+{"rank": 2, "progress": "13/13", "index": 98, "seconds": 4.461334079969674, "prediction": "94990335 is assigned to the variable grass"}

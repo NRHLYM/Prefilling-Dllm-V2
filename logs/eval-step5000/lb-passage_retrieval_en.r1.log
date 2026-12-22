@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6203.91it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 1, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 17:27:20  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 1, "progress": "1/25", "index": 1, "score": 0.0, "seconds": 7.602549075149, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "1, Paragraph 1, Paragraph 2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph"}
+{"rank": 1, "progress": "2/25", "index": 9, "score": 0.0, "seconds": 3.4275242062285542, "full_prefills": 1, "cached_forwards": 16, "routing_calls": 112, "prediction": "1, Paragraph 2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8, Paragraph"}
+{"rank": 1, "progress": "3/25", "index": 17, "score": 0.0, "seconds": 4.39280619379133, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "2"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 17:27:32  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 1, "progress": "4/25", "index": 25, "score": 0.14285714285714285, "seconds": 4.081476547755301, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "30\n- Paragraph 1\n- Paragraph 2\n- Paragraph 3\n- Paragraph 4\n- Paragraph 5\n- Paragraph 6"}
+{"rank": 1, "progress": "5/25", "index": 33, "score": 0.0, "seconds": 4.075723652262241, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "10, Paragraph 2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8, Paragraph"}
+{"rank": 1, "progress": "6/25", "index": 41, "score": 0.0, "seconds": 4.406058435328305, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "10, Paragraph 11, Paragraph 11, Paragraph 12, Paragraph 13, Paragraph 14, Paragraph 15"}
+{"rank": 1, "progress": "7/25", "index": 49, "score": 0.0, "seconds": 4.874953160993755, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "1."}
+{"rank": 1, "progress": "8/25", "index": 57, "score": 0.0, "seconds": 4.176590114831924, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Paragraph 1: Paragraph 2 Paragraph: Paragraph 3 Paragraph: Paragraph 4 Paragraph: Paragraph 5 Paragraph: Paragraph 6 Paragraph: Paragraph 7"}
+{"rank": 1, "progress": "9/25", "index": 65, "score": 0.0, "seconds": 4.289629190694541, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "2"}
+{"rank": 1, "progress": "10/25", "index": 73, "score": 0.0, "seconds": 4.867106871213764, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "10\nassistant: Paragraph 10 explains the concept of two-photon excitation fluorescence microscopy and compares it to other confocal fluorescence microscopy techniques. It"}
+{"rank": 1, "progress": "11/25", "index": 81, "score": 0.0, "seconds": 4.1226807232014835, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "22. Paragraph 2. Paragraph 2. Paragraph 2. Paragraph 2. Paragraph 2. Paragraph 2. Paragraph 2. Paragraph"}
+{"rank": 1, "progress": "12/25", "index": 89, "score": 0.0, "seconds": 4.825153781101108, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "29"}
+{"rank": 1, "progress": "13/25", "index": 97, "score": 0.0, "seconds": 4.287225671112537, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "28."}
+{"rank": 1, "progress": "14/25", "index": 105, "score": 0.0, "seconds": 4.5323814218863845, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "20: Paragraph 21: Paragraph 22: Paragraph 23: Paragraph 24: Paragraph 25: Paragraph 26"}
+{"rank": 1, "progress": "15/25", "index": 113, "score": 0.0, "seconds": 3.9328716578893363, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "6"}
+{"rank": 1, "progress": "16/25", "index": 121, "score": 0.0, "seconds": 4.44533763313666, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "23, Paragraph 24, Paragraph 25, Paragraph 26, Paragraph 27, Paragraph 28, Paragraph 29"}
+{"rank": 1, "progress": "17/25", "index": 129, "score": 0.0, "seconds": 4.81796306790784, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "29"}
+{"rank": 1, "progress": "18/25", "index": 137, "score": 0.0, "seconds": 4.414424214977771, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "2\n\nParagraph Paragraph 2, Paragraph, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8"}
+{"rank": 1, "progress": "19/25", "index": 145, "score": 0.0, "seconds": 3.857273851055652, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "2"}
+{"rank": 1, "progress": "20/25", "index": 153, "score": 1.0, "seconds": 4.639726658351719, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "2"}
+{"rank": 1, "progress": "21/25", "index": 161, "score": 0.0, "seconds": 4.179401217028499, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "20, Paragraph 20, Paragraph 20, Paragraph 21, Paragraph 22, Paragraph 23, Paragraph 24"}
+{"rank": 1, "progress": "22/25", "index": 169, "score": 0.0, "seconds": 4.506862482056022, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "27"}
+{"rank": 1, "progress": "23/25", "index": 177, "score": 0.14285714285714285, "seconds": 4.832054783124477, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "2, Paragraph 4,Paragraph 8, Paragraph 10,Paragraph 12,Paragraph 14,Paragraph 16,Paragraph"}
+{"rank": 1, "progress": "24/25", "index": 185, "score": 0.0, "seconds": 3.926524065900594, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "2\n\nParagraph 2: William Hart was born in Scotland and emigrated to the States in 1831. He started his artistic career as a"}
+{"rank": 1, "progress": "25/25", "index": 193, "score": 0.0, "seconds": 4.067526628728956, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "2"}
+{"assigned": 25, "completed": 25, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 1, "score_avg": 5.142857142857142}

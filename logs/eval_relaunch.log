@@ -1,0 +1,50 @@
+EVAL_START 2026-12-02T09:42:26+00:00
+killed hold 22935
+killed hold 22936
+killed hold 22937
+killed hold 22938
+killed hold 22939
+killed hold 22940
+killed hold 22941
+killed hold 22942
+torch 2.8.0+cu128
+/usr/local/lib/python3.10/dist-packages/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+torch_after_pip 2.8.0+cu128
+imports_ok
+RULER_PREPARE 2026-12-02T09:42:30+00:00
+RULER_PREPARE_FAIL
+Requirement already satisfied: nltk in /usr/local/lib/python3.10/dist-packages (3.10.4)
+Requirement already satisfied: wonderwords in /usr/local/lib/python3.10/dist-packages (3.0.1)
+Requirement already satisfied: pyyaml in /usr/lib/python3/dist-packages (5.4.1)
+Requirement already satisfied: tenacity in /usr/local/lib/python3.10/dist-packages (9.2.1)
+Requirement already satisfied: beautifulsoup4 in /usr/local/lib/python3.10/dist-packages (4.15.0)
+Requirement already satisfied: html2text in /usr/local/lib/python3.10/dist-packages (2025.4.15)
+Requirement already satisfied: tqdm in /usr/local/lib/python3.10/dist-packages (from nltk) (4.70.1)
+Requirement already satisfied: click in /usr/local/lib/python3.10/dist-packages (from nltk) (8.5.1)
+Requirement already satisfied: joblib in /usr/local/lib/python3.10/dist-packages (from nltk) (1.6.0)
+Requirement already satisfied: defusedxml in /usr/local/lib/python3.10/dist-packages (from nltk) (0.7.1)
+Requirement already satisfied: regex>=2021.8.3 in /usr/local/lib/python3.10/dist-packages (from nltk) (2026.9.29)
+Requirement already satisfied: typing-extensions>=4.0.0 in /usr/local/lib/python3.10/dist-packages (from beautifulsoup4) (4.16.0)
+Requirement already satisfied: soupsieve>=1.6.1 in /usr/local/lib/python3.10/dist-packages (from beautifulsoup4) (2.10)
+Requirement already satisfied: cloudpickle>=3.0 in /usr/local/lib/python3.10/dist-packages (from joblib->nltk) (3.1.3)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+installed probe yaml -> third_party/RULER/scripts/synthetic.yaml tasks=['ruler_sn', 'ruler_mkmq', 'ruler_vt']
+[nltk_data] Downloading package punkt to /root/nltk_data...
+[nltk_data]   Unzipping tokenizers/punkt.zip.
+[nltk_data] Downloading package punkt_tab to /root/nltk_data...
+[nltk_data]   Unzipping tokenizers/punkt_tab.zip.
+nltk_downloaded
+/usr/bin/python3 third_party/RULER/scripts/data/prepare.py --save_dir /Data/prefilling-dllm/data/ruler-probes/len16384 --benchmark synthetic --task ruler_sn --tokenizer_path models/Dream-v0-Base-7B --tokenizer_type hf --max_seq_length 16384 --model_template_type base --num_samples 100 --random_seed 42
+/usr/bin/python3: can't open file '/Data/prefilling-dllm/train/third_party/RULER/scripts/third_party/RULER/scripts/data/prepare.py': [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 820, in <module>
+    main()
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 802, in main
+    prepare_split(args)
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 308, in prepare_split
+    subprocess.check_call(cmd, cwd=str(ruler / "scripts"), env=env)
+  File "/usr/lib/python3.10/subprocess.py", line 369, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', 'third_party/RULER/scripts/data/prepare.py', '--save_dir', '/Data/prefilling-dllm/data/ruler-probes/len16384', '--benchmark', 'synthetic', '--task', 'ruler_sn', '--tokenizer_path', 'models/Dream-v0-Base-7B', '--tokenizer_type', 'hf', '--max_seq_length', '16384', '--model_template_type', 'base', '--num_samples', '100', '--random_seed', '42']' returned non-zero exit status 2.
+EVAL_EXIT 1 2026-12-02T09:42:38+00:00

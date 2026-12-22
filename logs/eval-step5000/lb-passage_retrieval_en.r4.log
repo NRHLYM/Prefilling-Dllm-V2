@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16296.49it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 4, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 17:27:17  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 4, "progress": "1/25", "index": 4, "score": 0.0, "seconds": 7.346017373260111, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "1"}
+{"rank": 4, "progress": "2/25", "index": 12, "score": 0.0, "seconds": 4.036023126915097, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "29. Paragraph Paragraph 29, Paragraph 30, Paragraph 31, Paragraph 32, Paragraph 33, Paragraph 3"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 17:27:26  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 4, "progress": "3/25", "index": 20, "score": 0.0, "seconds": 4.22967813629657, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8, Paragraph 9, Paragraph"}
+{"rank": 4, "progress": "4/25", "index": 28, "score": 0.0, "seconds": 3.738287487067282, "full_prefills": 1, "cached_forwards": 19, "routing_calls": 133, "prediction": "20, Paragraph 20, Paragraph 21, Paragraph 22, Paragraph 23, Paragraph 24, Paragraph 25"}
+{"rank": 4, "progress": "5/25", "index": 36, "score": 0.0, "seconds": 4.723524823784828, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "1"}
+{"rank": 4, "progress": "6/25", "index": 44, "score": 0.0, "seconds": 4.160801211837679, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "2"}
+{"rank": 4, "progress": "7/25", "index": 52, "score": 0.0, "seconds": 3.718068588990718, "full_prefills": 1, "cached_forwards": 19, "routing_calls": 133, "prediction": "1, Paragraph 2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8, Paragraph"}
+{"rank": 4, "progress": "8/25", "index": 60, "score": 0.0, "seconds": 4.17550506722182, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "0, Paragraph 1, Paragraph 2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph"}
+{"rank": 4, "progress": "9/25", "index": 68, "score": 0.0, "seconds": 4.343607015907764, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "1. Paragraph: Paragraph 1 Paragraph: Paragraph 1 Paragraph: Paragraph 1 Paragraph: Paragraph 1 Paragraph: Paragraph 1 Paragraph: Paragraph 1"}
+{"rank": 4, "progress": "10/25", "index": 76, "score": 0.0, "seconds": 4.260027801152319, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "2"}
+{"rank": 4, "progress": "11/25", "index": 84, "score": 0.0, "seconds": 4.0826983717270195, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "29"}
+{"rank": 4, "progress": "12/25", "index": 92, "score": 0.0, "seconds": 4.154413079842925, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "2.\n\nParagraph 2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8, Paragraph"}
+{"rank": 4, "progress": "13/25", "index": 100, "score": 0.0, "seconds": 4.408426994923502, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "28"}
+{"rank": 4, "progress": "14/25", "index": 108, "score": 0.0, "seconds": 4.072405604179949, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "29. Dina Dina Dina, Dina Dina Dina, Dina Dina Dina Dina Dina, Dina Dina"}
+{"rank": 4, "progress": "15/25", "index": 116, "score": 0.0, "seconds": 4.3726038336753845, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "2."}
+{"rank": 4, "progress": "16/25", "index": 124, "score": 0.0, "seconds": 4.662070372141898, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "2"}
+{"rank": 4, "progress": "17/25", "index": 132, "score": 0.0, "seconds": 4.16262564714998, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "2, Paragraph Paragraph 3, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8, Paragraph"}
+{"rank": 4, "progress": "18/25", "index": 140, "score": 0.0, "seconds": 5.015937604010105, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "27"}
+{"rank": 4, "progress": "19/25", "index": 148, "score": 0.14285714285714285, "seconds": 4.068696791306138, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "21, Paragraph 22, Paragraph 23, Paragraph 24, Paragraph 25, Paragraph 26, Paragraph 27"}
+{"rank": 4, "progress": "20/25", "index": 156, "score": 0.0, "seconds": 3.8465034710243344, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "1, Paragraph 2, Paragraph 3, Paragraph 4, Paragraph 5, Paragraph 6, Paragraph 7, Paragraph 8, Paragraph"}
+{"rank": 4, "progress": "21/25", "index": 164, "score": 0.0, "seconds": 4.26130085112527, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "21, Paragraph 22, Paragraph 23, Paragraph 24, Paragraph 25, Paragraph 26, Paragraph 27"}
+{"rank": 4, "progress": "22/25", "index": 172, "score": 0.0, "seconds": 4.574880754109472, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "29"}
+{"rank": 4, "progress": "23/25", "index": 180, "score": 0.0, "seconds": 3.725902698934078, "full_prefills": 1, "cached_forwards": 19, "routing_calls": 133, "prediction": "1. Paragraph 1. Paragraph 2 Paragraph 2. Paragraph 3 Paragraph 3. Paragraph 4 Paragraph 4. Paragraph 5 Paragraph"}
+{"rank": 4, "progress": "24/25", "index": 188, "score": 0.0, "seconds": 3.9540478601120412, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "29"}
+{"rank": 4, "progress": "25/25", "index": 196, "score": 0.14285714285714285, "seconds": 4.658817711286247, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "25, Paragraph 26, Paragraph 27, Paragraph 28, Paragraph 29, Paragraph 10, Paragraph 11"}
+{"assigned": 25, "completed": 25, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 4, "score_avg": 1.1428571428571428}

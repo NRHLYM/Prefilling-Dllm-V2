@@ -1,0 +1,118 @@
+source_bytes=655059649
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+{
+  "kept": 9881,
+  "dropped": 7,
+  "split": 1,
+  "empty_answer": 0,
+  "longbench": 6,
+  "fit": 0
+}
+samples=9881 holdout=128 steps=1220
+killed hold 9857
+killed hold 9858
+killed hold 9859
+killed hold 9860
+killed hold 9861
+killed hold 9862
+killed hold 9863
+killed hold 9864
+TRAIN configs/v2-longalign-sft.json
+TRAIN configs/v2-longalign-sft-dense3.json
+RULER v2-longalign-sft ruler_sn 16384
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 26.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_sn 32768
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 29.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_sn 65536
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 27.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_mkmq 16384
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 26.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_mkmq 32768
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 18.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_mkmq 65536
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 9.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_vt 16384
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 0.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_vt 32768
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft ruler_vt 65536
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 0.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 26.0,
+      "ruler_mkmq": 26.5,
+      "ruler_vt": 0.33,
+      "avg": 17.61
+    },
+    "32768": {
+      "ruler_sn": 29.0,
+      "ruler_mkmq": 18.0,
+      "ruler_vt": 0.0,
+      "avg": 15.67
+    },
+    "65536": {
+      "ruler_sn": 27.0,
+      "ruler_mkmq": 9.0,
+      "ruler_vt": 0.33,
+      "avg": 12.11
+    }
+  }
+}
+RULER v2-longalign-sft-dense3 ruler_sn 16384
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 86.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_sn 32768
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 90.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_sn 65536
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 91.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_mkmq 16384
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 13.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_mkmq 32768
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 18.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_mkmq 65536
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 22.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_vt 16384
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 0.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_vt 32768
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-longalign-sft-dense3 ruler_vt 65536
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 86.0,
+      "ruler_mkmq": 13.0,
+      "ruler_vt": 0.67,
+      "avg": 33.22
+    },
+    "32768": {
+      "ruler_sn": 90.0,
+      "ruler_mkmq": 18.5,
+      "ruler_vt": 0.0,
+      "avg": 36.17
+    },
+    "65536": {
+      "ruler_sn": 91.0,
+      "ruler_mkmq": 22.5,
+      "ruler_vt": 0.0,
+      "avg": 37.83
+    }
+  }
+}
+LONGBENCH v2-longalign-sft narrativeqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 109.33, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69308.065, "mean_routing_calls": 765.31, "mean_seconds": 33.37680504351388, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 33.92240087129176, "p95_seconds": 36.22689635786228, "peak_memory_bytes_max": 22491704320, "qa_f1": 8.54641626877878, "score_avg": 8.54641626877878, "task": "narrativeqa", "truncation_modes": {"head_tail": 139, "none": 61}, "wall_seconds_estimate": 843.4351825695485}
+LONGBENCH v2-longalign-sft qasper
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 108.175, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69267.605, "mean_routing_calls": 757.225, "mean_seconds": 33.19656568360515, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 33.59498128318228, "p95_seconds": 36.241957180877215, "peak_memory_bytes_max": 22491704320, "qa_f1": 12.11303080749978, "score_avg": 12.11303080749978, "task": "qasper", "truncation_modes": {"head_tail": 3, "none": 197}, "wall_seconds_estimate": 841.9569099196233}
+LONGBENCH v2-longalign-sft multifieldqa_en
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 51.266666666666666, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34536.37333333334, "mean_routing_calls": 358.8666666666667, "mean_seconds": 16.137648144081854, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 16.343722580000758, "p95_seconds": 18.547215715656055, "peak_memory_bytes_max": 22490791936, "qa_f1": 22.936457722036696, "score_avg": 22.936457722036696, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 319.738954117056}
+LONGBENCH v2-longalign-sft hotpotqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.405, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17220.615, "mean_routing_calls": 170.835, "mean_seconds": 7.774642362471204, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 7.76536399545148, "p95_seconds": 9.221702082618139, "peak_memory_bytes_max": 21514433024, "qa_f1": 10.463529126018438, "score_avg": 10.463529126018438, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 200.25044216774404}
+LONGBENCH v2-longalign-sft 2wikimqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.815, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17238.58, "mean_routing_calls": 173.705, "mean_seconds": 7.904490710087121, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 7.953253548592329, "p95_seconds": 9.09807569787372, "peak_memory_bytes_max": 21514433024, "qa_f1": 11.488576762598406, "score_avg": 11.488576762598406, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 201.6111218035221}
+LONGBENCH v2-longalign-sft musique
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.79, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17228.865, "mean_routing_calls": 173.53, "mean_seconds": 7.7905584995565, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 7.755686174612492, "p95_seconds": 9.197285774769261, "peak_memory_bytes_max": 21514433024, "qa_f1": 7.526712909143657, "score_avg": 7.526712909143657, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 199.7879425152205}
+LONGBENCH v2-longalign-sft gov_report
+a rank failed

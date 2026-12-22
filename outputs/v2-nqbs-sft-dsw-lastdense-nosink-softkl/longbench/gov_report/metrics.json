@@ -1,0 +1,23 @@
+{
+  "cache_mode": "native_route_compact_gqa",
+  "examples": 200,
+  "fallback_max": 0,
+  "mean_cached_forwards": 264.85,
+  "mean_full_prefills": 16.0,
+  "mean_recomputed_tokens": 271281.185,
+  "mean_routing_calls": 1589.1,
+  "mean_seconds": 72.13242330045672,
+  "metric": "rouge_l",
+  "model_variant": "dream_route_mask_type_fastdllm_v1_16384",
+  "p50_seconds": 71.92796011455357,
+  "p95_seconds": 84.16622426668182,
+  "peak_memory_bytes_max": 22486762496,
+  "qa_f1": 22.611609436712136,
+  "score_avg": 22.611609436712136,
+  "task": "gov_report",
+  "truncation_modes": {
+    "head_tail": 30,
+    "none": 170
+  },
+  "wall_seconds_estimate": 1835.4794772099704
+}

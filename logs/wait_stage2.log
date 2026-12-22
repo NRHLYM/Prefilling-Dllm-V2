@@ -1,0 +1,24 @@
+2026-12-01T16:55:14+0000 waiting for stage1 step-125 and the 16k pack
+2026-12-01T16:55:14+0000 waiting for stage1 step-125 and the 16k pack
+2026-12-01T17:56:47+0000 launch steps=98768 train_packs=790137 warmup=50
+2026-12-01T17:56:47+0000 launch steps=98768 train_packs=790137 warmup=50
+2026-12-01T17:56:47+0000 stopped keepalive pid=16721
+2026-12-01T17:56:47+0000 stopped keepalive pid=16721
+2026-12-01T17:56:47+0000 stopped keepalive pid=16722
+2026-12-01T17:56:47+0000 stopped keepalive pid=16722
+2026-12-01T17:56:47+0000 stopped keepalive pid=16723
+2026-12-01T17:56:47+0000 stopped keepalive pid=16723
+2026-12-01T17:56:47+0000 stopped keepalive pid=16724
+2026-12-01T17:56:47+0000 stopped keepalive pid=16724
+2026-12-01T17:56:47+0000 stopped keepalive pid=16725
+2026-12-01T17:56:47+0000 stopped keepalive pid=16725
+2026-12-01T17:56:47+0000 stopped keepalive pid=16726
+2026-12-01T17:56:47+0000 stopped keepalive pid=16726
+2026-12-01T17:56:47+0000 stopped keepalive pid=16727
+2026-12-01T17:56:47+0000 stopped keepalive pid=16727
+2026-12-01T17:56:47+0000 stopped keepalive pid=16728
+2026-12-01T17:56:47+0000 stopped keepalive pid=16728
+2026-12-01T17:56:50+0000 STAGE2_PID 16906
+2026-12-01T17:56:50+0000 STAGE2_PID 16906
+2026-12-01T17:57:45+0000 STAGE2_EXIT 1
+2026-12-01T17:57:45+0000 STAGE2_EXIT 1

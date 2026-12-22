@@ -1,0 +1,195 @@
+bash: line 5: /proc/7206/environ: No such file or directory
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5891.63it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+{"task": "narrativeqa", "index": 5, "output_hit": 0, "output_n": 128, "summary_hit": 1, "summary_n": 512, "gold_chunks": 1}
+{"task": "narrativeqa", "index": 14, "output_hit": 2, "output_n": 128, "summary_hit": 54, "summary_n": 512, "gold_chunks": 3}
+{"task": "narrativeqa", "index": 21, "output_hit": 10, "output_n": 128, "summary_hit": 245, "summary_n": 512, "gold_chunks": 4}
+{"task": "narrativeqa", "index": 38, "output_hit": 128, "output_n": 128, "summary_hit": 203, "summary_n": 512, "gold_chunks": 3}
+{"task": "narrativeqa", "index": 40, "output_hit": 1, "output_n": 128, "summary_hit": 65, "summary_n": 512, "gold_chunks": 1}
+{"task": "narrativeqa", "index": 46, "output_hit": 0, "output_n": 128, "summary_hit": 101, "summary_n": 512, "gold_chunks": 3}
+{"task": "narrativeqa", "index": 49, "output_hit": 0, "output_n": 128, "summary_hit": 381, "summary_n": 512, "gold_chunks": 1}
+{"task": "narrativeqa", "index": 53, "output_hit": 6, "output_n": 128, "summary_hit": 375, "summary_n": 512, "gold_chunks": 2}
+TASK {"task": "narrativeqa", "used": 8, "skipped_no_remote_span": 46, "final_output_logit": {"hit_rate": 0.1435546875, "chunk_recall": 0.09928385416666673, "queries": 1024, "units": 1024}, "layer27_summary": {"hit_rate": 0.347900390625, "chunk_recall": 0.2451578776041666, "queries": 1024, "units": 4096}}
+{"task": "qasper", "index": 2, "output_hit": 128, "output_n": 128, "summary_hit": 504, "summary_n": 512, "gold_chunks": 1}
+{"task": "qasper", "index": 3, "output_hit": 128, "output_n": 128, "summary_hit": 395, "summary_n": 512, "gold_chunks": 1}
+{"task": "qasper", "index": 4, "output_hit": 128, "output_n": 128, "summary_hit": 386, "summary_n": 512, "gold_chunks": 2}
+{"task": "qasper", "index": 8, "output_hit": 12, "output_n": 128, "summary_hit": 508, "summary_n": 512, "gold_chunks": 1}
+{"task": "qasper", "index": 9, "output_hit": 60, "output_n": 60, "summary_hit": 236, "summary_n": 240, "gold_chunks": 1}
+{"task": "qasper", "index": 11, "output_hit": 57, "output_n": 128, "summary_hit": 511, "summary_n": 512, "gold_chunks": 2}
+{"task": "qasper", "index": 12, "output_hit": 128, "output_n": 128, "summary_hit": 438, "summary_n": 512, "gold_chunks": 1}
+{"task": "qasper", "index": 21, "output_hit": 128, "output_n": 128, "summary_hit": 392, "summary_n": 512, "gold_chunks": 3}
+TASK {"task": "qasper", "used": 8, "skipped_no_remote_span": 14, "final_output_logit": {"hit_rate": 0.8043933054393305, "chunk_recall": 0.775278940027894, "queries": 956, "units": 956}, "layer27_summary": {"hit_rate": 0.8812761506276151, "chunk_recall": 0.8415271966527197, "queries": 956, "units": 3824}}
+{"task": "multifieldqa_en", "index": 0, "output_hit": 64, "output_n": 64, "summary_hit": 256, "summary_n": 256, "gold_chunks": 1}
+{"task": "multifieldqa_en", "index": 2, "output_hit": 62, "output_n": 64, "summary_hit": 191, "summary_n": 256, "gold_chunks": 1}
+{"task": "multifieldqa_en", "index": 7, "output_hit": 64, "output_n": 64, "summary_hit": 256, "summary_n": 256, "gold_chunks": 3}
+{"task": "multifieldqa_en", "index": 9, "output_hit": 64, "output_n": 64, "summary_hit": 21, "summary_n": 256, "gold_chunks": 2}
+{"task": "multifieldqa_en", "index": 11, "output_hit": 1, "output_n": 64, "summary_hit": 30, "summary_n": 256, "gold_chunks": 1}
+{"task": "multifieldqa_en", "index": 13, "output_hit": 2, "output_n": 64, "summary_hit": 125, "summary_n": 256, "gold_chunks": 1}
+{"task": "multifieldqa_en", "index": 15, "output_hit": 60, "output_n": 64, "summary_hit": 254, "summary_n": 256, "gold_chunks": 1}
+{"task": "multifieldqa_en", "index": 19, "output_hit": 64, "output_n": 64, "summary_hit": 236, "summary_n": 256, "gold_chunks": 1}
+TASK {"task": "multifieldqa_en", "used": 8, "skipped_no_remote_span": 12, "final_output_logit": {"hit_rate": 0.744140625, "chunk_recall": 0.7200520833333333, "queries": 512, "units": 512}, "layer27_summary": {"hit_rate": 0.66845703125, "chunk_recall": 0.6519368489583333, "queries": 512, "units": 2048}}
+{"task": "hotpotqa", "index": 0, "output_hit": 31, "output_n": 32, "summary_hit": 27, "summary_n": 128, "gold_chunks": 1}
+{"task": "hotpotqa", "index": 1, "output_hit": 19, "output_n": 32, "summary_hit": 21, "summary_n": 128, "gold_chunks": 1}
+{"task": "hotpotqa", "index": 3, "output_hit": 1, "output_n": 32, "summary_hit": 0, "summary_n": 128, "gold_chunks": 1}
+{"task": "hotpotqa", "index": 4, "output_hit": 2, "output_n": 32, "summary_hit": 34, "summary_n": 128, "gold_chunks": 1}
+{"task": "hotpotqa", "index": 6, "output_hit": 17, "output_n": 32, "summary_hit": 97, "summary_n": 128, "gold_chunks": 2}
+{"task": "hotpotqa", "index": 7, "output_hit": 32, "output_n": 32, "summary_hit": 128, "summary_n": 128, "gold_chunks": 2}
+{"task": "hotpotqa", "index": 8, "output_hit": 2, "output_n": 32, "summary_hit": 70, "summary_n": 128, "gold_chunks": 3}
+{"task": "hotpotqa", "index": 9, "output_hit": 2, "output_n": 32, "summary_hit": 127, "summary_n": 128, "gold_chunks": 2}
+TASK {"task": "hotpotqa", "used": 8, "skipped_no_remote_span": 2, "final_output_logit": {"hit_rate": 0.4140625, "chunk_recall": 0.3756510416666667, "queries": 256, "units": 256}, "layer27_summary": {"hit_rate": 0.4921875, "chunk_recall": 0.3943684895833333, "queries": 256, "units": 1024}}
+{"task": "2wikimqa", "index": 0, "output_hit": 24, "output_n": 32, "summary_hit": 128, "summary_n": 128, "gold_chunks": 3}
+{"task": "2wikimqa", "index": 1, "output_hit": 32, "output_n": 32, "summary_hit": 73, "summary_n": 128, "gold_chunks": 3}
+{"task": "2wikimqa", "index": 2, "output_hit": 6, "output_n": 32, "summary_hit": 125, "summary_n": 128, "gold_chunks": 1}
+{"task": "2wikimqa", "index": 4, "output_hit": 32, "output_n": 32, "summary_hit": 97, "summary_n": 128, "gold_chunks": 2}
+{"task": "2wikimqa", "index": 5, "output_hit": 32, "output_n": 32, "summary_hit": 87, "summary_n": 128, "gold_chunks": 2}
+{"task": "2wikimqa", "index": 6, "output_hit": 32, "output_n": 32, "summary_hit": 98, "summary_n": 128, "gold_chunks": 2}
+{"task": "2wikimqa", "index": 7, "output_hit": 31, "output_n": 32, "summary_hit": 79, "summary_n": 128, "gold_chunks": 3}
+{"task": "2wikimqa", "index": 8, "output_hit": 31, "output_n": 32, "summary_hit": 109, "summary_n": 128, "gold_chunks": 1}
+TASK {"task": "2wikimqa", "used": 8, "skipped_no_remote_span": 1, "final_output_logit": {"hit_rate": 0.859375, "chunk_recall": 0.6614583333333334, "queries": 256, "units": 256}, "layer27_summary": {"hit_rate": 0.77734375, "chunk_recall": 0.591796875, "queries": 256, "units": 1024}}
+{"task": "musique", "index": 0, "output_hit": 3, "output_n": 32, "summary_hit": 89, "summary_n": 128, "gold_chunks": 2}
+{"task": "musique", "index": 1, "output_hit": 3, "output_n": 32, "summary_hit": 10, "summary_n": 128, "gold_chunks": 3}
+{"task": "musique", "index": 2, "output_hit": 27, "output_n": 32, "summary_hit": 116, "summary_n": 128, "gold_chunks": 3}
+{"task": "musique", "index": 3, "output_hit": 4, "output_n": 32, "summary_hit": 39, "summary_n": 128, "gold_chunks": 2}
+{"task": "musique", "index": 4, "output_hit": 3, "output_n": 32, "summary_hit": 119, "summary_n": 128, "gold_chunks": 2}
+{"task": "musique", "index": 5, "output_hit": 6, "output_n": 32, "summary_hit": 37, "summary_n": 128, "gold_chunks": 2}
+{"task": "musique", "index": 6, "output_hit": 5, "output_n": 32, "summary_hit": 6, "summary_n": 128, "gold_chunks": 3}
+{"task": "musique", "index": 7, "output_hit": 14, "output_n": 32, "summary_hit": 87, "summary_n": 128, "gold_chunks": 2}
+TASK {"task": "musique", "used": 8, "skipped_no_remote_span": 0, "final_output_logit": {"hit_rate": 0.25390625, "chunk_recall": 0.12434895833333333, "queries": 256, "units": 256}, "layer27_summary": {"hit_rate": 0.4912109375, "chunk_recall": 0.3333333333333333, "queries": 256, "units": 1024}}
+{"task": "triviaqa", "index": 0, "output_hit": 32, "output_n": 32, "summary_hit": 128, "summary_n": 128, "gold_chunks": 6}
+{"task": "triviaqa", "index": 2, "output_hit": 32, "output_n": 32, "summary_hit": 6, "summary_n": 128, "gold_chunks": 2}
+{"task": "triviaqa", "index": 11, "output_hit": 30, "output_n": 32, "summary_hit": 97, "summary_n": 128, "gold_chunks": 2}
+{"task": "triviaqa", "index": 50, "output_hit": 8, "output_n": 32, "summary_hit": 128, "summary_n": 128, "gold_chunks": 2}
+{"task": "triviaqa", "index": 63, "output_hit": 3, "output_n": 32, "summary_hit": 27, "summary_n": 128, "gold_chunks": 1}
+{"task": "triviaqa", "index": 126, "output_hit": 25, "output_n": 32, "summary_hit": 22, "summary_n": 128, "gold_chunks": 1}
+{"task": "triviaqa", "index": 155, "output_hit": 3, "output_n": 32, "summary_hit": 1, "summary_n": 128, "gold_chunks": 1}
+{"task": "triviaqa", "index": 160, "output_hit": 30, "output_n": 32, "summary_hit": 17, "summary_n": 128, "gold_chunks": 1}
+TASK {"task": "triviaqa", "used": 8, "skipped_no_remote_span": 153, "final_output_logit": {"hit_rate": 0.63671875, "chunk_recall": 0.554296875, "queries": 256, "units": 256}, "layer27_summary": {"hit_rate": 0.416015625, "chunk_recall": 0.3280273437499999, "queries": 256, "units": 1024}}
+SUMMARY
+[
+  {
+    "task": "narrativeqa",
+    "used": 8,
+    "skipped_no_remote_span": 46,
+    "final_output_logit": {
+      "hit_rate": 0.1435546875,
+      "chunk_recall": 0.09928385416666673,
+      "queries": 1024,
+      "units": 1024
+    },
+    "layer27_summary": {
+      "hit_rate": 0.347900390625,
+      "chunk_recall": 0.2451578776041666,
+      "queries": 1024,
+      "units": 4096
+    }
+  },
+  {
+    "task": "qasper",
+    "used": 8,
+    "skipped_no_remote_span": 14,
+    "final_output_logit": {
+      "hit_rate": 0.8043933054393305,
+      "chunk_recall": 0.775278940027894,
+      "queries": 956,
+      "units": 956
+    },
+    "layer27_summary": {
+      "hit_rate": 0.8812761506276151,
+      "chunk_recall": 0.8415271966527197,
+      "queries": 956,
+      "units": 3824
+    }
+  },
+  {
+    "task": "multifieldqa_en",
+    "used": 8,
+    "skipped_no_remote_span": 12,
+    "final_output_logit": {
+      "hit_rate": 0.744140625,
+      "chunk_recall": 0.7200520833333333,
+      "queries": 512,
+      "units": 512
+    },
+    "layer27_summary": {
+      "hit_rate": 0.66845703125,
+      "chunk_recall": 0.6519368489583333,
+      "queries": 512,
+      "units": 2048
+    }
+  },
+  {
+    "task": "hotpotqa",
+    "used": 8,
+    "skipped_no_remote_span": 2,
+    "final_output_logit": {
+      "hit_rate": 0.4140625,
+      "chunk_recall": 0.3756510416666667,
+      "queries": 256,
+      "units": 256
+    },
+    "layer27_summary": {
+      "hit_rate": 0.4921875,
+      "chunk_recall": 0.3943684895833333,
+      "queries": 256,
+      "units": 1024
+    }
+  },
+  {
+    "task": "2wikimqa",
+    "used": 8,
+    "skipped_no_remote_span": 1,
+    "final_output_logit": {
+      "hit_rate": 0.859375,
+      "chunk_recall": 0.6614583333333334,
+      "queries": 256,
+      "units": 256
+    },
+    "layer27_summary": {
+      "hit_rate": 0.77734375,
+      "chunk_recall": 0.591796875,
+      "queries": 256,
+      "units": 1024
+    }
+  },
+  {
+    "task": "musique",
+    "used": 8,
+    "skipped_no_remote_span": 0,
+    "final_output_logit": {
+      "hit_rate": 0.25390625,
+      "chunk_recall": 0.12434895833333333,
+      "queries": 256,
+      "units": 256
+    },
+    "layer27_summary": {
+      "hit_rate": 0.4912109375,
+      "chunk_recall": 0.3333333333333333,
+      "queries": 256,
+      "units": 1024
+    }
+  },
+  {
+    "task": "triviaqa",
+    "used": 8,
+    "skipped_no_remote_span": 153,
+    "final_output_logit": {
+      "hit_rate": 0.63671875,
+      "chunk_recall": 0.554296875,
+      "queries": 256,
+      "units": 256
+    },
+    "layer27_summary": {
+      "hit_rate": 0.416015625,
+      "chunk_recall": 0.3280273437499999,
+      "queries": 256,
+      "units": 1024
+    }
+  }
+]
+PROBE_EXIT:0

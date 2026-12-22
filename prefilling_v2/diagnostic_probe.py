@@ -8,7 +8,8 @@ from unittest.mock import patch
 import torch
 
 from prefilling_v2.diagnostic_helpers import (
-    coverage_metrics, dense_reference, force_chunks, force_tokens, physical_positions, support_mask,
+    coverage_metrics, dense_reference, force_chunks, force_tokens, physical_positions,
+    replace_top1_chunk, support_mask,
 )
 from prefilling_v2.kernel_utils import chunk_aligned_local_bounds
 from prefilling_v2.token_refinement import candidate_token_scores_reference
@@ -231,9 +232,10 @@ def summarize_query_route_collapse(
 
 
 class RoutingProbe:
-    def __init__(self, decoder, *, max_queries=16):
+    def __init__(self, decoder, *, max_queries=16, oracle_layers=None):
         self.decoder = decoder
         self.max_queries = max_queries
+        self.oracle_layers = None if oracle_layers is None else {int(layer) for layer in oracle_layers}
         self.records = []
         self.step = -1
         self.variant = "baseline"
@@ -262,7 +264,12 @@ class RoutingProbe:
         self.chunk_priority = None
         self.route_components = None
         self.gate_update = None
-        self.interventions = {"changed_chunk_slots": 0, "changed_token_slots": 0}
+        self.interventions = {
+            "changed_chunk_slots": 0,
+            "changed_token_slots": 0,
+            "top1_weight_sum": 0.0,
+            "top1_weight_count": 0,
+        }
 
     def _enter_ids(self, ids):
         self.step += 1
@@ -380,7 +387,8 @@ class RoutingProbe:
                 self.interventions["changed_chunk_slots"] += int((selected != indices[0, rows]).sum())
                 indices[0, rows] = selected
                 scores[0, rows] = selected_raw.to(scores.dtype)
-        if self.variant in {"oracle_chunk", "oracle_both"}:
+        oracle_active = self.oracle_layers is None or self.layer in self.oracle_layers
+        if oracle_active and self.variant in {"oracle_chunk", "oracle_both"}:
             rows = self._rows()
             if rows.numel():
                 h, g = lmks.shape[2:4]
@@ -396,6 +404,42 @@ class RoutingProbe:
                 changed_scores = torch.gather(raw[0], -1, gather).reshape(rows.numel(), h * g, -1)
                 changed_scores.masked_fill_(changed.repeat_interleave(g, 1) < 0, float("-inf"))
                 scores[0, rows] = changed_scores.to(scores.dtype)
+        if oracle_active and self.variant in {"oracle_top1", "oracle_top1_all"}:
+            rows = (
+                torch.arange(q.shape[1], device=q.device)
+                if self.variant == "oracle_top1_all"
+                else self._rows()
+            )
+            if rows.numel():
+                groups = lmks.shape[3]
+                kv_heads = lmks.shape[2]
+                raw = torch.einsum(
+                    "brhgd,bchgd->brhgc",
+                    q[:, rows].float().reshape(1, rows.numel(), kv_heads, groups, q.shape[-1]),
+                    lmks.float(),
+                ) / math.sqrt(q.shape[-1])
+                bias_chunks = bias[0].permute(1, 2, 0)
+                logits = raw[0] + bias_chunks[None]
+                total = torch.logaddexp(
+                    torch.logsumexp(logits, -1), local_lse[0, rows].float()
+                )
+                priority = (logits - total[..., None]).amax(2)
+                required = torch.unique(torch.cat(self.facts) // 64).tolist()
+                score_rows = scores[0, rows].float().reshape(rows.numel(), kv_heads, groups, -1)
+                replaced, replaced_scores, weight_sum, weight_count, changed = replace_top1_chunk(
+                    indices[0, rows],
+                    score_rows,
+                    priority,
+                    bias_chunks,
+                    local_lse[0, rows].float(),
+                    required,
+                    dropped[0, rows].bool(),
+                )
+                self.interventions["changed_chunk_slots"] += changed
+                self.interventions["top1_weight_sum"] += weight_sum
+                self.interventions["top1_weight_count"] += weight_count
+                indices[0, rows] = replaced
+                scores[0, rows] = replaced_scores.reshape(rows.numel(), kv_heads * groups, -1).to(scores.dtype)
         if self._observe_now():
             rows = self._rows(sampled=True)
             if rows.numel():

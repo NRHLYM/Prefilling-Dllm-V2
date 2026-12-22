@@ -273,22 +273,19 @@ class DreamRouteFastDLLM:
         modules = tuple(layer.self_attn for layer in core.model.layers)
         if not modules:
             raise TypeError("Dream model has no attention modules")
-        kernel_ok = all(
-            isinstance(
+        def _kernel(module: torch.nn.Module) -> bool:
+            return isinstance(
                 module,
                 (KernelDreamSlidingWindowAttention, KernelDreamFullRouteAttention,
                  DreamDsaAttention, DreamNsaAttention),
             )
-            for module in modules
-        )
-        dense_ok = all(
-            module.__class__.__name__ == "DenseDreamAttentionAdapter"
-            for module in modules
-        )
-        if not kernel_ok and not dense_ok:
+
+        def _dense(module: torch.nn.Module) -> bool:
+            return module.__class__.__name__ == "DenseDreamAttentionAdapter"
+
+        if not all(_kernel(module) or _dense(module) for module in modules):
             raise TypeError("all Dream layers must use route, DSA, NSA, sliding, or dense attention")
-        if dense_ok and self.use_cache:
-            raise TypeError("dense Fast-dLLM decoding requires use_cache=False")
+        # DenseDreamAttentionAdapter supports Fast-dLLM prefill KV cache (same as 21 dense layers in dsw).
         return modules
 
     @torch.inference_mode()

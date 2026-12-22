@@ -1,0 +1,78 @@
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 83.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 75.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 75.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 7.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 1.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 0.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 83.0,
+      "ruler_vt": 7.0,
+      "avg": 63.33
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 75.5,
+      "ruler_vt": 1.33,
+      "avg": 58.94
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 75.0,
+      "ruler_vt": 0.67,
+      "avg": 58.56
+    }
+  }
+}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 83.0,
+      "ruler_vt": 7.0,
+      "avg": 63.33
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 75.5,
+      "ruler_vt": 1.33,
+      "avg": 58.94
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 75.0,
+      "ruler_vt": 0.67,
+      "avg": 58.56
+    }
+  }
+}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 83.0,
+      "ruler_vt": 7.0,
+      "avg": 63.33
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 75.5,
+      "ruler_vt": 1.33,
+      "avg": 58.94
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 75.0,
+      "ruler_vt": 0.67,
+      "avg": 58.56
+    }
+  }
+}

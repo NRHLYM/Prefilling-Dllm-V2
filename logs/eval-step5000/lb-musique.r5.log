@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 12813.09it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 5, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:17  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 5, "progress": "1/25", "index": 5, "score": 0.0, "seconds": 7.580292419996113, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "1990"}
+{"rank": 5, "progress": "2/25", "index": 13, "score": 0.0, "seconds": 4.5456010280177, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Joely Richardson"}
+{"rank": 5, "progress": "3/25", "index": 21, "score": 0.0, "seconds": 4.590389682911336, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "1997"}
+{"rank": 5, "progress": "4/25", "index": 29, "score": 0.28571428571428575, "seconds": 4.4501441372558475, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Prince Philip, Duke of Edinburgh"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:36  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 5, "progress": "5/25", "index": 37, "score": 0.0, "seconds": 5.137824029661715, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Metalworks Studio was founded by Mike Moore in 2005."}
+{"rank": 5, "progress": "6/25", "index": 45, "score": 0.0, "seconds": 4.364490748383105, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "1 time"}
+{"rank": 5, "progress": "7/25", "index": 53, "score": 0.0, "seconds": 4.389770851004869, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Lee Alexander\nPassage 13:\n\"You\" song\n\"you\" is a song by American singer-songwriter Norah Jones. It was released as"}
+{"rank": 5, "progress": "8/25", "index": 61, "score": 0.0, "seconds": 4.946268413215876, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich Harrison Rich"}
+{"rank": 5, "progress": "9/25", "index": 69, "score": 0.14285714285714285, "seconds": 4.375581979751587, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "The employer of the person Mach's principle was named after is the University of Vienna."}
+{"rank": 5, "progress": "10/25", "index": 77, "score": 0.28571428571428575, "seconds": 4.424480144865811, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Prince George's College"}
+{"rank": 5, "progress": "11/25", "index": 85, "score": 1.0, "seconds": 4.2237051082775, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "1986"}
+{"rank": 5, "progress": "12/25", "index": 93, "score": 0.0, "seconds": 4.404707453213632, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Gowran Castle"}
+{"rank": 5, "progress": "13/25", "index": 101, "score": 0.0, "seconds": 4.425016041845083, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Yellow Jackets\nPassage 16:\nGriffin Stadium\nGriffin Stadium is a multi-purpose stadium in Athens, Georgia, United States. It is the"}
+{"rank": 5, "progress": "14/25", "index": 109, "score": 0.0, "seconds": 4.501006378326565, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "136,318"}
+{"rank": 5, "progress": "15/25", "index": 117, "score": 0.0, "seconds": 3.580119974911213, "full_prefills": 1, "cached_forwards": 19, "routing_calls": 133, "prediction": "Cabo Verde"}
+{"rank": 5, "progress": "16/25", "index": 125, "score": 0.28571428571428575, "seconds": 4.411477222107351, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "323 BC to 272 BC"}
+{"rank": 5, "progress": "17/25", "index": 133, "score": 0.2962962962962963, "seconds": 3.89805524982512, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "The Oscar winner for Best Actor in 2006 received the Silver Bear for Best Actor at the 56th Berlin International Film Festival."}
+{"rank": 5, "progress": "18/25", "index": 141, "score": 0.0, "seconds": 4.2015334609895945, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Tora Suber\nPassage 14:\nTina Fey\nTina Fey (born November 23, 1974) is"}
+{"rank": 5, "progress": "19/25", "index": 149, "score": 1.0, "seconds": 4.179667625576258, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "1986"}
+{"rank": 5, "progress": "20/25", "index": 157, "score": 0.5333333333333333, "seconds": 4.435669556260109, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "The BBC Footballer of the Year is a member of the Egypt national football team."}
+{"rank": 5, "progress": "21/25", "index": 165, "score": 0.0, "seconds": 4.429735717829317, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Pakistan"}
+{"rank": 5, "progress": "22/25", "index": 173, "score": 1.0, "seconds": 4.081416126340628, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Ko Phi Phi Le"}
+{"rank": 5, "progress": "23/25", "index": 181, "score": 0.0, "seconds": 4.311242370866239, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "He left the place of death of the maker of The Gozzi Altarpiece because he was a prisoner."}
+{"rank": 5, "progress": "24/25", "index": 189, "score": 0.0, "seconds": 3.9884448535740376, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Mila Kunis"}
+{"rank": 5, "progress": "25/25", "index": 197, "score": 0.0, "seconds": 3.5128668984398246, "full_prefills": 1, "cached_forwards": 18, "routing_calls": 126, "prediction": "1066"}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 5, "score_avg": 19.318518518518516}

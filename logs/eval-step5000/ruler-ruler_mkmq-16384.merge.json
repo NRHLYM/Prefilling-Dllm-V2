@@ -1,0 +1,1 @@
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 23.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}

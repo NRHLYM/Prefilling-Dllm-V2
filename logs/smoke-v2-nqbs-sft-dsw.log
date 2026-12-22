@@ -1,0 +1,94 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[Gloo] Rank 0 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank 3 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank [Gloo] Rank 57 is connected to  is connected to 77 peer ranks.  peer ranks. Expected number of connected peer ranks is : Expected number of connected peer ranks is : 77
+
+[Gloo] Rank 1 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank 2 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank [Gloo] Rank 46 is connected to  is connected to 77 peer ranks.  peer ranks. Expected number of connected peer ranks is : Expected number of connected peer ranks is : 77
+
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  37%|███▋      | 125/339 [00:00<00:00, 1246.89it/s]Loading weights:  37%|███▋      | 127/339 [00:00<00:00, 1253.05it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  40%|███▉      | 134/339 [00:00<00:00, 1336.86it/s]Loading weights:  36%|███▋      | 123/339 [00:00<00:00, 1017.04it/s]Loading weights:  50%|█████     | 170/339 [00:00<00:00, 1656.51it/s]Loading weights:  50%|█████     | 170/339 [00:00<00:00, 1677.77it/s]Loading weights:  65%|██████▍   | 219/339 [00:00<00:00, 2150.63it/s]Loading weights:  68%|██████▊   | 230/339 [00:00<00:00, 1039.75it/s]Loading weights:  74%|███████▎  | 250/339 [00:00<00:00, 1025.02it/s]Loading weights:  75%|███████▍  | 253/339 [00:00<00:00, 1023.24it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  79%|███████▉  | 268/339 [00:00<00:00, 875.21it/s] Loading weights:  99%|█████████▉| 335/339 [00:00<00:00, 984.56it/s] Loading weights:  99%|█████████▉| 336/339 [00:00<00:00, 1114.89it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1490.05it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1181.24it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1014.50it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1005.46it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1013.93it/s]
+Loading weights: 100%|█████████▉| 338/339 [00:00<00:00, 1140.13it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1198.99it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1013.64it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 4825.60it/s]
+partial initialize_from: copied=78 missing=175 unexpected=168
+partial initialize_from: copied=78 missing=175 unexpected=168
+partial initialize_from: copied=78 missing=175 unexpected=168
+partial initialize_from: copied=78 missing=175 unexpected=168
+partial initialize_from: copied=78 missing=175 unexpected=168
+partial initialize_from: copied=78 missing=175 unexpected=168
+rank=0 initialized_trainables=78 initialize_from=outputs/v2-noruler-1b/step-5000
+rank=0 dense_teacher_source=dense dense_teacher_weight=0 dense_teacher_queries=16 dense_teacher_rule=attn_mass detach_fusion_weights=False lmk_kl_ste=False lmk_ce_ste=False support_attn_kl_weight=0 support_attn_queries=16 support_attn_temperature=1.5 support_attn_detach_gate=False asymmetric_gate_ce=False balanced_view_ce=False force_remote_unit=False force_remote_oracle_route=False gate_bce_weight=0 gate_ce_force=False qcal_max_grad_norm=1 allchunk_st_queries=0 allchunk_st_temperature=1 allchunk_st_temperature_end=None allchunk_st_anneal=cosine
+partial initialize_from: copied=78 missing=175 unexpected=168
+partial initialize_from: copied=78 missing=175 unexpected=168
+rank=0 world_size=8 dataset_packs=114 validation_packs=6 route_layers=[3, 7, 11, 15, 19, 23, 27] local_layers=0 dsa_layers=[] dense_layers=21 attention_mode=route backend=kernel_bidir dsa_semantics=n/a fallback_allowed=False chunk_topk=32 token_budget=0 token_policy=global_qk token_relaxation=none token_gumbel_scale=1.0 route_relaxation=none route_temperature=1.0 route_gumbel_scale=1.0 value_fusion_beta=0.0 value_fusion_rank=32 dsa_topk=1024 dsa_index_heads=8 dsa_aux_queries=32 dsa_aux_loss_weight=0.01 dsa_aux_loss_scope=full dsa_warmup_steps=0 dsa_lm_loss_weight=1.0 lmk_token_mode=mask_type lmk_token_id=151666 route_token=None tokenizer_len=151667 ruler_mix_ratio=0.0 route_sync_ruler_ce=False sync_ruler_all_tasks=False ruler_answer_ce_weight=1.0000 ruler_val_batches=0 ruler_task_ids=0,1,2 trainable_scope=lora_qcal_lmk freeze_qcal=False evidence_route_loss_weight=0.0 evidence_token_attn_weight=0.0 lora_targets=q_proj,k_proj,v_proj,o_proj trainable=13308288/7628925010
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+rank=0 step=0 validation_loss=6.931398 validation_targets=411
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128
+num_threads: Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128128
+
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=16384, kv_len=16384, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+Using M = 8 for bwd_block_M_inverse_reuseIndices kernel num_threads: 128
+rank=0 invocation_first_step=1 first_window_sample_ids=[[51], [103], [43], [80], [17], [50], [41], [18]]
+rank=0 step=1 loss=5.497637 global_targets=8.0 dolma_ce=7.001969 ruler_ce=0.000000 dolma_targets=1238 ruler_targets=0 ruler_views=0 ruler_answer_ce_weight=1.0000 allchunk_st_temperature=1.000000 grad_norm=24.058069 lora_grad_norm=19.549343 q_grad_norm=7.156850 k_grad_norm=7.901791 v_grad_norm=11.200420 o_grad_norm=11.961133 entropy_grad_norm=0.000000 external_lmk_grad_norm=0.000000 lmk_type_grad_norm=13.986197 lmk_grad_norm=13.986197 dsa_stage=sparse dsa_indexer_grad_norm=0.000000 dsa_index_loss=0.000000 route_chunk_kl=0.000000 route_support_attn_kl=0.000000 full_dense_teacher_kl=0.000000 route_evidence_route_loss=0.000000 route_xlayer_loss=0.000000 route_xlayer_overlap=0.0000 route_evidence_token_attn=0.000000 remote_needle_qk_mass=0.000000 evidence_local_weight=0.000000 route_gate_bce=0.000000 route_w_remote=0.000000 train_frac_w_gt_0.8=nan gate_logit_mean=nan gate_logit_std=nan gate_logit_p50=nan gate_logit_p90=nan fusion_gate_offset=0.000000 fusion_gate_offsets=0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 fusion_gate_scales=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000 layer_w_remote=na layer_gate_logit_mean=na layer_gate_logit_std=na offset_preclip_norm=0.000000 scale_preclip_norm=0.000000 local_ce=0.000000 remote_ce=0.000000 balanced_ce=0.000000 qcal_grad_norm=3.039791 qcal_preclip_norm=3.039791 lora_q_preclip_norm=0.000000 other_grad_norm=0.000000 clip_applied=1 clip_fraction=1.0000 qcal_clip_fraction=1.0000 lora_q_clip_fraction=0.0000 offset_clip_fraction=0.0000 scale_clip_fraction=0.0000 lr=2e-06 fallback_count=0 lora_nonzero_grads=140 entropy_nonzero_grads=0/0 dsa_indexer_nonzero_grads=0/0 peak_allocated_mib=24592.7 peak_reserved_mib=26152.0
+rank=0 step=2 loss=5.826050 global_targets=8.0 dolma_ce=6.977386 ruler_ce=0.000000 dolma_targets=332 ruler_targets=0 ruler_views=0 ruler_answer_ce_weight=1.0000 allchunk_st_temperature=1.000000 grad_norm=24.528370 lora_grad_norm=23.406569 q_grad_norm=9.280700 k_grad_norm=8.006392 v_grad_norm=13.224914 o_grad_norm=14.924329 entropy_grad_norm=0.000000 external_lmk_grad_norm=0.000000 lmk_type_grad_norm=7.264524 lmk_grad_norm=7.264524 dsa_stage=sparse dsa_indexer_grad_norm=0.000000 dsa_index_loss=0.000000 route_chunk_kl=0.000000 route_support_attn_kl=0.000000 full_dense_teacher_kl=0.000000 route_evidence_route_loss=0.000000 route_xlayer_loss=0.000000 route_xlayer_overlap=0.0000 route_evidence_token_attn=0.000000 remote_needle_qk_mass=0.000000 evidence_local_weight=0.000000 route_gate_bce=0.000000 route_w_remote=0.000000 train_frac_w_gt_0.8=nan gate_logit_mean=nan gate_logit_std=nan gate_logit_p50=nan gate_logit_p90=nan fusion_gate_offset=0.000000 fusion_gate_offsets=0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 fusion_gate_scales=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000 layer_w_remote=na layer_gate_logit_mean=na layer_gate_logit_std=na offset_preclip_norm=0.000000 scale_preclip_norm=0.000000 local_ce=0.000000 remote_ce=0.000000 balanced_ce=0.000000 qcal_grad_norm=4.232309 qcal_preclip_norm=4.232309 lora_q_preclip_norm=0.000000 other_grad_norm=0.000000 clip_applied=1 clip_fraction=1.0000 qcal_clip_fraction=1.0000 lora_q_clip_fraction=0.0000 offset_clip_fraction=0.0000 scale_clip_fraction=0.0000 lr=4e-06 fallback_count=0 lora_nonzero_grads=140 entropy_nonzero_grads=0/0 dsa_indexer_nonzero_grads=0/0 peak_allocated_mib=24694.7 peak_reserved_mib=26156.0
+rank=0 step=3 loss=4.627095 global_targets=8.0 dolma_ce=6.549198 ruler_ce=0.000000 dolma_targets=417 ruler_targets=0 ruler_views=0 ruler_answer_ce_weight=1.0000 allchunk_st_temperature=1.000000 grad_norm=24.169415 lora_grad_norm=21.297970 q_grad_norm=9.308567 k_grad_norm=8.586829 v_grad_norm=12.024870 o_grad_norm=12.191101 entropy_grad_norm=0.000000 external_lmk_grad_norm=0.000000 lmk_type_grad_norm=11.382313 lmk_grad_norm=11.382313 dsa_stage=sparse dsa_indexer_grad_norm=0.000000 dsa_index_loss=0.000000 route_chunk_kl=0.000000 route_support_attn_kl=0.000000 full_dense_teacher_kl=0.000000 route_evidence_route_loss=0.000000 route_xlayer_loss=0.000000 route_xlayer_overlap=0.0000 route_evidence_token_attn=0.000000 remote_needle_qk_mass=0.000000 evidence_local_weight=0.000000 route_gate_bce=0.000000 route_w_remote=0.000000 train_frac_w_gt_0.8=nan gate_logit_mean=nan gate_logit_std=nan gate_logit_p50=nan gate_logit_p90=nan fusion_gate_offset=0.000000 fusion_gate_offsets=0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 fusion_gate_scales=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000 layer_w_remote=na layer_gate_logit_mean=na layer_gate_logit_std=na offset_preclip_norm=0.000000 scale_preclip_norm=0.000000 local_ce=0.000000 remote_ce=0.000000 balanced_ce=0.000000 qcal_grad_norm=4.054106 qcal_preclip_norm=4.054106 lora_q_preclip_norm=0.000000 other_grad_norm=0.000000 clip_applied=1 clip_fraction=1.0000 qcal_clip_fraction=1.0000 lora_q_clip_fraction=0.0000 offset_clip_fraction=0.0000 scale_clip_fraction=0.0000 lr=6e-06 fallback_count=0 lora_nonzero_grads=224 entropy_nonzero_grads=0/0 dsa_indexer_nonzero_grads=0/0 peak_allocated_mib=24694.7 peak_reserved_mib=26156.0
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(

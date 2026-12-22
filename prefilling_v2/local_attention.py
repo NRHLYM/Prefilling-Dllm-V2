@@ -64,13 +64,54 @@ def _flash_window(
     return int(window)
 
 
+_FLEX_COMPILED = None
+_FLEX_MASK_CACHE = {}
+
+
+def _flex_window_attention(
+    q: torch.Tensor,
+    k: torch.Tensor,
+    v: torch.Tensor,
+    window: int,
+) -> Tuple[torch.Tensor, torch.Tensor]:
+    global _FLEX_COMPILED
+    from torch.nn.attention.flex_attention import flex_attention, create_block_mask
+
+    if _FLEX_COMPILED is None:
+        _FLEX_COMPILED = torch.compile(flex_attention)
+    q_len = int(q.shape[1])
+    kv_len = int(k.shape[1])
+    w = int(window)
+    key = (q_len, kv_len, w, str(q.device))
+    bm = _FLEX_MASK_CACHE.get(key)
+    if bm is None:
+        def _mask_mod(b, h, q_idx, kv_idx):
+            return (q_idx - kv_idx).abs() <= w
+        bm = create_block_mask(_mask_mod, B=None, H=None, Q_LEN=q_len, KV_LEN=kv_len, device=q.device, _compile=True)
+        _FLEX_MASK_CACHE[key] = bm
+    qh = q.transpose(1, 2).contiguous()
+    kh = k.transpose(1, 2).contiguous()
+    vh = v.transpose(1, 2).contiguous()
+    out, lse = _FLEX_COMPILED(
+        qh, kh, vh,
+        block_mask=bm,
+        scale=q.shape[-1] ** -0.5,
+        enable_gqa=(qh.shape[1] != kh.shape[1]),
+        return_lse=True,
+    )
+    return out.transpose(1, 2).contiguous(), lse.transpose(1, 2).contiguous()
+
+
 def _flash_window_attention(
     q: torch.Tensor,
     k: torch.Tensor,
     v: torch.Tensor,
     window: int,
 ) -> Tuple[torch.Tensor, torch.Tensor]:
-    from flash_attn import flash_attn_func
+    try:
+        from flash_attn import flash_attn_func
+    except ImportError:
+        return _flex_window_attention(q, k, v, window)
 
     kwargs = {
         "dropout_p": 0.0,
@@ -104,6 +145,7 @@ def _flash_window_attention(
         raise RuntimeError(
             f"flash-attn LSE {tuple(lse.shape)} does not match q {tuple(q.shape)}"
         )
+    torch.cuda.synchronize()
     return output, lse
 
 

@@ -1,0 +1,30 @@
+# RULER probes for the three training families.
+# Packed with NVIDIA RULER so length is exact.
+# Needle structure matches task 0/1/2: S-N, MK-MQ (6 keys, 2 queries), VT (2 chains, 2 hops).
+
+ruler_sn:
+  task: niah
+  args:
+    type_haystack: noise
+    type_needle_k: words
+    type_needle_v: numbers
+    num_needle_k: 1
+    num_needle_v: 1
+    num_needle_q: 1
+
+ruler_mkmq:
+  task: niah
+  args:
+    type_haystack: noise
+    type_needle_k: words
+    type_needle_v: numbers
+    num_needle_k: 6
+    num_needle_v: 1
+    num_needle_q: 2
+
+ruler_vt:
+  task: variable_tracking
+  args:
+    type_haystack: noise
+    num_chains: 2
+    num_hops: 2

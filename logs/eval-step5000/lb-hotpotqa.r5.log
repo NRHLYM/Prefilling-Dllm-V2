@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10943.60it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 5, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:55:46  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 5, "progress": "1/25", "index": 5, "score": 0.25, "seconds": 8.038774293847382, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Former Conservative Member of Parliament Alfred Bossom"}
+{"rank": 5, "progress": "2/25", "index": 13, "score": 0.0, "seconds": 4.867244620341808, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "26"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:55:56  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 5, "progress": "3/25", "index": 21, "score": 0.0, "seconds": 4.407076183240861, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "New South Wales"}
+{"rank": 5, "progress": "4/25", "index": 29, "score": 0.28571428571428575, "seconds": 4.539587172213942, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Ohio State University"}
+{"rank": 5, "progress": "5/25", "index": 37, "score": 0.0, "seconds": 4.704935873858631, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Mansi Aggarwal choreographed song \"Bharat Mata Mata\" from the Bollywood movie Shanghai starring Abhay.\nAnswer: Mansi Aggarwal is"}
+{"rank": 5, "progress": "6/25", "index": 45, "score": 0.3636363636363636, "seconds": 4.907826744019985, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Keith Morris is known for playing in punk bands."}
+{"rank": 5, "progress": "7/25", "index": 53, "score": 0.0, "seconds": 4.854715907946229, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Sand Lake"}
+{"rank": 5, "progress": "8/25", "index": 61, "score": 0.18181818181818182, "seconds": 4.382009151391685, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Yes, the Tundra Mine and Negus Mine are located in Canada."}
+{"rank": 5, "progress": "9/25", "index": 69, "score": 0.19999999999999998, "seconds": 4.073483611922711, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Yes, Mick Jagger and Brett Scallions are both musicians."}
+{"rank": 5, "progress": "10/25", "index": 77, "score": 0.9, "seconds": 4.630938666407019, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Brittany, Cornwall, Wales, Scotland, Ireland, the Isle of Man, and the British Isles."}
+{"rank": 5, "progress": "11/25", "index": 85, "score": 0.13333333333333333, "seconds": 4.803881593979895, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Yes, both Pothos and Tibouchina are flowering plants.\n\nPassage 11:\nCallicaceae\nCallicaceae is a botanical"}
+{"rank": 5, "progress": "12/25", "index": 93, "score": 0.0, "seconds": 4.408392447978258, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Writer"}
+{"rank": 5, "progress": "13/25", "index": 101, "score": 0.0909090909090909, "seconds": 4.340043941047043, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Charles II.\n\nThe Oxford Parliament sat for one week from 21 March 1681 until 28 March 1681. Dub"}
+{"rank": 5, "progress": "14/25", "index": 109, "score": 0.0, "seconds": 4.753620303235948, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "1991"}
+{"rank": 5, "progress": "15/25", "index": 117, "score": 0.14285714285714285, "seconds": 3.7411025962792337, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "John Hubert"}
+{"rank": 5, "progress": "16/25", "index": 125, "score": 0.18181818181818182, "seconds": 4.7854431490413845, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Yes, Tsuro is a board game created by R. C. Bell."}
+{"rank": 5, "progress": "17/25", "index": 133, "score": 0.09090909090909091, "seconds": 4.844679241068661, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "It's released in 1957.\nQuestion: What is the significance of the song \"Santa Claus Want My Baby Back\" by Elvis?\nAnswer:"}
+{"rank": 5, "progress": "18/25", "index": 141, "score": 0.4, "seconds": 4.070027421228588, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Cirque du Soleil: O"}
+{"rank": 5, "progress": "19/25", "index": 149, "score": 1.0, "seconds": 4.734666035044938, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "1919"}
+{"rank": 5, "progress": "20/25", "index": 157, "score": 0.6666666666666666, "seconds": 3.648623224813491, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "Mark Donohue"}
+{"rank": 5, "progress": "21/25", "index": 165, "score": 0.3076923076923077, "seconds": 4.8688329150900245, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "The ingredients for She-crab soup would most likely come from the Atlantic Ocean."}
+{"rank": 5, "progress": "22/25", "index": 173, "score": 0.8, "seconds": 3.9062635032460093, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "Michael Tippett"}
+{"rank": 5, "progress": "23/25", "index": 181, "score": 0.08333333333333333, "seconds": 4.936018512118608, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "The author of Det norsk Theater's first production held the role of Margit.\nQuestion: What is the name of the Norwegian dancer and choreographer?\nAnswer:"}
+{"rank": 5, "progress": "24/25", "index": 189, "score": 0.0, "seconds": 4.8288254090584815, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Christian Clarke defeated Lee Bennett in a dancing contest."}
+{"rank": 5, "progress": "25/25", "index": 197, "score": 0.0, "seconds": 4.365388200618327, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Henrik Ibsen wrote the play \"Rune\" Alten debuted at Den Nationale Scene in 1930 as \"Viola\".\n\nPassage"}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 5, "score_avg": 24.31475191475191}

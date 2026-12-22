@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6501.01it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 7, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:17  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 7, "progress": "1/25", "index": 7, "score": 0.0, "seconds": 7.896599933039397, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "10 times"}
+{"rank": 7, "progress": "2/25", "index": 15, "score": 0.4, "seconds": 4.020047912374139, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Royal Albert Bridge"}
+{"rank": 7, "progress": "3/25", "index": 23, "score": 0.0, "seconds": 4.17867699963972, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "José Ramos-Horta\nQuestion: What is the name of the country where Ambelau is located?\nAnswer: East Timor\nQuestion: What is the"}
+{"rank": 7, "progress": "4/25", "index": 31, "score": 0.0, "seconds": 4.519907595589757, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Shell"}
+{"rank": 7, "progress": "5/25", "index": 39, "score": 0.0, "seconds": 4.5675830678083, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "3 times"}
+{"rank": 7, "progress": "6/25", "index": 47, "score": 0.1764705882352941, "seconds": 4.726152793969959, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Common Sense was an important work because it was a widely read pamphlet that promoted the idea of independence from Britain and was influential in the start of the American Revolution"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:45  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 7, "progress": "7/25", "index": 55, "score": 0.0, "seconds": 4.57976796105504, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Mawdud ibn Altunash, atabeg of Mosul from 1109 to 1113, defeated Baldwin II of"}
+{"rank": 7, "progress": "8/25", "index": 63, "score": 0.0, "seconds": 4.633057282306254, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "1988"}
+{"rank": 7, "progress": "9/25", "index": 71, "score": 0.0, "seconds": 4.155655332840979, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Xanana Gusmão"}
+{"rank": 7, "progress": "10/25", "index": 79, "score": 1.0, "seconds": 4.261116955894977, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Clatskanie, Oregon"}
+{"rank": 7, "progress": "11/25", "index": 87, "score": 0.0, "seconds": 4.145723930094391, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Thelma"}
+{"rank": 7, "progress": "12/25", "index": 95, "score": 0.0, "seconds": 3.6603248747996986, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "Peggy Lipton"}
+{"rank": 7, "progress": "13/25", "index": 103, "score": 0.0, "seconds": 4.05676057189703, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Rhett Butler"}
+{"rank": 7, "progress": "14/25", "index": 111, "score": 0.0, "seconds": 3.7845067330636084, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "Susilo Bambang Yudhoyono"}
+{"rank": 7, "progress": "15/25", "index": 119, "score": 0.0, "seconds": 4.067653019912541, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Jensen Ackles"}
+{"rank": 7, "progress": "16/25", "index": 127, "score": 0.0, "seconds": 3.9441430158913136, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "The Battle at Choo Hoey's birthplace ended on May 14, 1898."}
+{"rank": 7, "progress": "17/25", "index": 135, "score": 0.09523809523809525, "seconds": 4.9591866889968514, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Capitol Records\n\nAnswer: Capitol Records\n\nAnswer: Answer: Capitol Records\n\nAnswer: Capitol Records\n\nAnswer: Capitol Records\n\nAnswer: Capitol Records\n\nAnswer:"}
+{"rank": 7, "progress": "18/25", "index": 143, "score": 0.0, "seconds": 4.634293535258621, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "The formation of the Curonian Lagoon."}
+{"rank": 7, "progress": "19/25", "index": 151, "score": 0.0, "seconds": 4.154390465002507, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Gaston de Gerlache"}
+{"rank": 7, "progress": "20/25", "index": 159, "score": 0.0, "seconds": 4.618485104292631, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "600000\nPassage 9:\nHistory of Texas\nThe history of Texas is a part of the history of the United States."}
+{"rank": 7, "progress": "21/25", "index": 167, "score": 0.0, "seconds": 4.680490750819445, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "The organization is the Riebeeck Society."}
+{"rank": 7, "progress": "22/25", "index": 175, "score": 0.0, "seconds": 3.6233097361400723, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "Xanana Gusmão\nPassage 9:\nZeferino Martins\nZeferino Martins (born September 5, 1985"}
+{"rank": 7, "progress": "23/25", "index": 183, "score": 1.0, "seconds": 4.394955669995397, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Lech Wałęsa"}
+{"rank": 7, "progress": "24/25", "index": 191, "score": 0.0, "seconds": 4.869855284225196, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Atlantic Records\n\nPassage 21:\nSir Jamal (album)\nSir Jamal is an album by American jazz pianist and keyboard pianist Ahmad Jamal released on"}
+{"rank": 7, "progress": "25/25", "index": 199, "score": 1.0, "seconds": 4.285494625102729, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Santa Clara County"}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 7, "score_avg": 14.686834733893559}

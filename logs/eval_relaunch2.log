@@ -1,0 +1,50 @@
+EVAL_START 2026-12-02T09:42:59+00:00
+killed hold 23287
+killed hold 23288
+killed hold 23289
+killed hold 23290
+killed hold 23291
+killed hold 23292
+killed hold 23293
+killed hold 23294
+torch 2.8.0+cu128
+/usr/local/lib/python3.10/dist-packages/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+torch_after_pip 2.8.0+cu128
+imports_ok
+RULER_PREPARE 2026-12-02T09:43:03+00:00
+RULER_PREPARE_FAIL
+Requirement already satisfied: nltk in /usr/local/lib/python3.10/dist-packages (3.10.4)
+Requirement already satisfied: wonderwords in /usr/local/lib/python3.10/dist-packages (3.0.1)
+Requirement already satisfied: pyyaml in /usr/lib/python3/dist-packages (5.4.1)
+Requirement already satisfied: tenacity in /usr/local/lib/python3.10/dist-packages (9.2.1)
+Requirement already satisfied: beautifulsoup4 in /usr/local/lib/python3.10/dist-packages (4.15.0)
+Requirement already satisfied: html2text in /usr/local/lib/python3.10/dist-packages (2025.4.15)
+Requirement already satisfied: regex>=2021.8.3 in /usr/local/lib/python3.10/dist-packages (from nltk) (2026.9.29)
+Requirement already satisfied: tqdm in /usr/local/lib/python3.10/dist-packages (from nltk) (4.70.1)
+Requirement already satisfied: click in /usr/local/lib/python3.10/dist-packages (from nltk) (8.5.1)
+Requirement already satisfied: joblib in /usr/local/lib/python3.10/dist-packages (from nltk) (1.6.0)
+Requirement already satisfied: defusedxml in /usr/local/lib/python3.10/dist-packages (from nltk) (0.7.1)
+Requirement already satisfied: soupsieve>=1.6.1 in /usr/local/lib/python3.10/dist-packages (from beautifulsoup4) (2.10)
+Requirement already satisfied: typing-extensions>=4.0.0 in /usr/local/lib/python3.10/dist-packages (from beautifulsoup4) (4.16.0)
+Requirement already satisfied: cloudpickle>=3.0 in /usr/local/lib/python3.10/dist-packages (from joblib->nltk) (3.1.3)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+installed probe yaml -> /Data/prefilling-dllm/train/third_party/RULER/scripts/synthetic.yaml tasks=['ruler_sn', 'ruler_mkmq', 'ruler_vt']
+nltk_ok
+/usr/bin/python3 /Data/prefilling-dllm/train/third_party/RULER/scripts/data/prepare.py --save_dir /Data/prefilling-dllm/data/ruler-probes/len16384 --benchmark synthetic --task ruler_sn --tokenizer_path /Data/prefilling-dllm/train/models/Dream-v0-Base-7B --tokenizer_type hf --max_seq_length 16384 --model_template_type base --num_samples 100 --random_seed 42
+python /Data/prefilling-dllm/train/third_party/RULER/scripts/data/synthetic/niah.py             --save_dir  /Data/prefilling-dllm/data/ruler-probes/len16384             --save_name ruler_sn             --subset validation             --tokenizer_path /Data/prefilling-dllm/train/models/Dream-v0-Base-7B             --tokenizer_type hf             --max_seq_length 16384             --tokens_to_generate 128             --num_samples 100             --random_seed 42             --type_haystack noise --type_needle_k words --type_needle_v numbers --num_needle_k 1 --num_needle_v 1 --num_needle_q 1                                       --template "Some special magic {type_needle_v} are hidden within the following text. Make sure to memorize it. I will quiz you about the {type_needle_v} afterwards.
+{context}
+What are all the special magic {type_needle_v} for {query} mentioned in the provided text? The special magic {type_needle_v} for {query} mentioned in the provided text are"             
+Error output: /bin/sh: 1: python: not found
+
+Prepare ruler_sn with lines: 100 to /Data/prefilling-dllm/data/ruler-probes/len16384/ruler_sn/validation.jsonl
+Used time: 0.0 minutes
+Traceback (most recent call last):
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 820, in <module>
+    main()
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 802, in main
+    prepare_split(args)
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 310, in prepare_split
+    raise RuntimeError(
+RuntimeError: RULER prepare failed for ruler_sn len=16384: /Data/prefilling-dllm/data/ruler-probes/len16384/ruler_sn/validation.jsonl
+EVAL_EXIT 1 2026-12-02T09:43:07+00:00

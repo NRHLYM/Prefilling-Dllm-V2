@@ -1,0 +1,6 @@
+Collecting rouge
+  Downloading rouge-1.0.1-py3-none-any.whl (13 kB)
+Requirement already satisfied: six in /usr/lib/python3/dist-packages (from rouge) (1.16.0)
+Installing collected packages: rouge
+Successfully installed rouge-1.0.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv

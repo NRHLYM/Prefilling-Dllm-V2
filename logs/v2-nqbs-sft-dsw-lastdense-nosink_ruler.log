@@ -1,0 +1,32 @@
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 95.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 90.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 84.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 3.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 1.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 1.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 95.5,
+      "ruler_vt": 3.33,
+      "avg": 66.28
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 90.5,
+      "ruler_vt": 1.67,
+      "avg": 64.06
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 84.5,
+      "ruler_vt": 1.67,
+      "avg": 62.06
+    }
+  }
+}

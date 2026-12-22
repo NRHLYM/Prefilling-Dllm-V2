@@ -1,0 +1,310 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7667.50it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6475.79it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6588.95it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6546.69it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6825.02it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5336.20it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6381.53it/s]
+
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5233.48it/s]
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank0]:     return _run_code(code, main_globals, None,
+[rank0]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank0]:     exec(code, run_globals)
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank0]:     main()
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank0]:     train(parse_args())
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank0]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank0]:     model = AutoModel.from_pretrained(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank0]:     return model_class.from_pretrained(
+[rank0]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank0]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank0]:     config = cls.from_dict(config_dict, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank0]:     unused_kwargs = config.update(**kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank0]:     self.validate(user_set_attributes=set(to_remove))
+[rank0]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank2]:     return _run_code(code, main_globals, None,
+[rank2]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank2]:     exec(code, run_globals)
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank2]:     main()
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank2]:     train(parse_args())
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank2]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank2]:     model = AutoModel.from_pretrained(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank2]:     return model_class.from_pretrained(
+[rank2]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank2]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank2]:     config = cls.from_dict(config_dict, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank2]:     unused_kwargs = config.update(**kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank2]:     self.validate(user_set_attributes=set(to_remove))
+[rank2]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank3]:     return _run_code(code, main_globals, None,
+[rank3]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank3]:     exec(code, run_globals)
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank3]:     main()
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank3]:     train(parse_args())
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank3]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank3]:     model = AutoModel.from_pretrained(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank3]:     return model_class.from_pretrained(
+[rank3]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank3]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank3]:     config = cls.from_dict(config_dict, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank3]:     unused_kwargs = config.update(**kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank3]:     self.validate(user_set_attributes=set(to_remove))
+[rank3]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank1]:     return _run_code(code, main_globals, None,
+[rank1]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank1]:     exec(code, run_globals)
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank1]:     main()
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank1]:     train(parse_args())
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank1]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank1]:     model = AutoModel.from_pretrained(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank1]:     return model_class.from_pretrained(
+[rank1]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank1]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank1]:     config = cls.from_dict(config_dict, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank1]:     unused_kwargs = config.update(**kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank1]:     self.validate(user_set_attributes=set(to_remove))
+[rank1]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank5]:     return _run_code(code, main_globals, None,
+[rank5]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank5]:     exec(code, run_globals)
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank5]:     main()
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank5]:     train(parse_args())
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank5]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank5]:     model = AutoModel.from_pretrained(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank5]:     return model_class.from_pretrained(
+[rank5]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank5]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank5]:     config = cls.from_dict(config_dict, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank5]:     unused_kwargs = config.update(**kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank5]:     self.validate(user_set_attributes=set(to_remove))
+[rank5]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank4]:     return _run_code(code, main_globals, None,
+[rank4]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank4]:     exec(code, run_globals)
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank4]:     main()
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank4]:     train(parse_args())
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank4]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank4]:     model = AutoModel.from_pretrained(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank4]:     return model_class.from_pretrained(
+[rank4]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank4]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank4]:     config = cls.from_dict(config_dict, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank4]:     unused_kwargs = config.update(**kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank4]:     self.validate(user_set_attributes=set(to_remove))
+[rank4]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank7]:     return _run_code(code, main_globals, None,
+[rank7]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank7]:     exec(code, run_globals)
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank7]:     main()
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank7]:     train(parse_args())
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank7]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank7]:     model = AutoModel.from_pretrained(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank7]:     return model_class.from_pretrained(
+[rank7]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank7]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank7]:     config = cls.from_dict(config_dict, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank7]:     unused_kwargs = config.update(**kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank7]:     self.validate(user_set_attributes=set(to_remove))
+[rank7]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank6]:     return _run_code(code, main_globals, None,
+[rank6]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank6]:     exec(code, run_globals)
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank6]:     main()
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank6]:     train(parse_args())
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3963, in train
+[rank6]:     model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2891, in _build_model_and_tokenizer
+[rank6]:     model = AutoModel.from_pretrained(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+[rank6]:     return model_class.from_pretrained(
+[rank6]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/530a69f15dfecc3b/modeling_dream.py", line 587, in from_pretrained
+[rank6]:     _model.generation_config = DreamGenerationConfig.from_pretrained(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1121, in from_pretrained
+[rank6]:     config = cls.from_dict(config_dict, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1154, in from_dict
+[rank6]:     unused_kwargs = config.update(**kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/transformers/generation/configuration_utils.py", line 1372, in update
+[rank6]:     self.validate(user_set_attributes=set(to_remove))
+[rank6]: TypeError: DreamGenerationConfig.validate() got an unexpected keyword argument 'user_set_attributes'
+W1201 16:50:39.885000 15682 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 15750 closing signal SIGTERM
+W1201 16:50:39.886000 15682 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 15752 closing signal SIGTERM
+W1201 16:50:39.886000 15682 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 15753 closing signal SIGTERM
+W1201 16:50:39.886000 15682 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 15754 closing signal SIGTERM
+W1201 16:50:39.886000 15682 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 15755 closing signal SIGTERM
+W1201 16:50:39.886000 15682 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 15756 closing signal SIGTERM
+W1201 16:50:39.886000 15682 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 15757 closing signal SIGTERM
+E1201 16:50:40.681000 15682 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 15751) of binary: /usr/bin/python3
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 994, in <module>
+    main()
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 990, in main
+    run(args)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+prefilling_v2.train_fulltext FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-01_16:50:40
+  host      : node28
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 15750)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-12-01_16:50:40
+  host      : node28
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 15752)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-12-01_16:50:40
+  host      : node28
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 15753)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-12-01_16:50:40
+  host      : node28
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 15754)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[5]:
+  time      : 2026-12-01_16:50:40
+  host      : node28
+  rank      : 5 (local_rank: 5)
+  exitcode  : 1 (pid: 15755)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[6]:
+  time      : 2026-12-01_16:50:40
+  host      : node28
+  rank      : 6 (local_rank: 6)
+  exitcode  : 1 (pid: 15756)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[7]:
+  time      : 2026-12-01_16:50:40
+  host      : node28
+  rank      : 7 (local_rank: 7)
+  exitcode  : 1 (pid: 15757)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-01_16:50:39
+  host      : node28
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 15751)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+TRAIN_EXIT 1

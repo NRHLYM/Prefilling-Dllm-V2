@@ -1,0 +1,30 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 4489.77it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 4, "task": "ruler_vt", "max_seq_len": 65536, "rope_type": "yarn", "yarn_factor": 32.0, "attention_mode": "route", "lmk_token_mode": "mask_type", "lmk_token_id": 151666, "pending": 12, "trainable_tensors": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "sliding_window_layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26], "dense_layers": [], "dense_cache_wrap_layers": null, "text_slots": 64512, "pack": "route_compose_goldspan", "answer_mask": "gold_tokens", "dense_fastdllm_cache": false, "device": "cuda:0"}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:31:50  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 4, "progress": "1/12", "index": 4, "seconds": 11.348886423744261, "prediction": "20992171.\nThe grass is green"}
+{"rank": 4, "progress": "2/12", "index": 12, "seconds": 8.206197067163885, "prediction": "49456293\nThe grass is green"}
+{"rank": 4, "progress": "3/12", "index": 20, "seconds": 8.154439273290336, "prediction": "21880555.\nThe grass is green"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:32:15  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 4, "progress": "4/12", "index": 28, "seconds": 8.460299583617598, "prediction": "96545759.\nThe grass is green."}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:32:24  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 4, "progress": "5/12", "index": 36, "seconds": 8.481552382931113, "prediction": "90542798 is assigned to the"}
+{"rank": 4, "progress": "6/12", "index": 44, "seconds": 8.258518767077476, "prediction": "41966904\nThe grass is green"}
+{"rank": 4, "progress": "7/12", "index": 52, "seconds": 8.233439918141812, "prediction": "76808856.\nThe grass is"}
+{"rank": 4, "progress": "8/12", "index": 60, "seconds": 8.243772718124092, "prediction": "98755468.\nThe grass is"}
+{"rank": 4, "progress": "9/12", "index": 68, "seconds": 8.126629358157516, "prediction": "98205756.\nThe grass is green"}
+{"rank": 4, "progress": "10/12", "index": 76, "seconds": 8.375330083072186, "prediction": "99810667.\nThe grass is"}
+{"rank": 4, "progress": "11/12", "index": 84, "seconds": 8.446774752810597, "prediction": "59590066.\nThe grass is"}
+{"rank": 4, "progress": "12/12", "index": 92, "seconds": 8.196320583112538, "prediction": "28719622.\nThe grass is"}

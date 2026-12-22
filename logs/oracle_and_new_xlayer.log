@@ -1,0 +1,42 @@
+killed hold 55535
+killed hold 55536
+killed hold 55537
+killed hold 55538
+killed hold 55539
+killed hold 55540
+killed hold 55541
+killed hold 55542
+FULLDENSE_LB v2-nqbs-sft-dsw hotpotqa Wed Dec  9 17:05:34 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 21.37, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17116.765, "mean_routing_calls": 149.59, "mean_seconds": 7.562342499147635, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 7.571818198543042, "p95_seconds": 9.580617656838148, "peak_memory_bytes_max": 21514433024, "qa_f1": 25.909377681120056, "score_avg": 25.909377681120056, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 195.55165823036805}
+GT_ORACLE v2-nqbs-sft-dsw oracle_chunk hotpotqa Wed Dec  9 17:10:07 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw oracle_top1_all hotpotqa Wed Dec  9 17:17:49 UTC 2026
+FULLDENSE_LB v2-nqbs-sft-dsw 2wikimqa Wed Dec  9 17:23:25 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 22.49, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17158.505, "mean_routing_calls": 157.43, "mean_seconds": 7.798231511742342, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 7.809607852483168, "p95_seconds": 9.393923943676054, "peak_memory_bytes_max": 21514433024, "qa_f1": 21.94709169511633, "score_avg": 21.94709169511633, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 207.89822830911726}
+GT_ORACLE v2-nqbs-sft-dsw oracle_chunk 2wikimqa Wed Dec  9 17:28:00 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw oracle_top1_all 2wikimqa Wed Dec  9 17:35:28 UTC 2026
+FULLDENSE_LB v2-nqbs-sft-dsw musique Wed Dec  9 17:41:34 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 22.515, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17151.215, "mean_routing_calls": 157.605, "mean_seconds": 7.822463159842882, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 8.019655772252008, "p95_seconds": 9.575465884804725, "peak_memory_bytes_max": 21514433024, "qa_f1": 15.959055693612955, "score_avg": 15.959055693612955, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 206.23800243251026}
+GT_ORACLE v2-nqbs-sft-dsw oracle_chunk musique Wed Dec  9 17:46:16 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw oracle_top1_all musique Wed Dec  9 17:56:28 UTC 2026
+FULLDENSE_LB v2-nqbs-sft-dsw multifieldqa_en Wed Dec  9 18:03:16 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 41.8, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34209.833333333336, "mean_routing_calls": 292.6, "mean_seconds": 14.793937983460104, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 15.005067499354482, "p95_seconds": 18.28177264356054, "peak_memory_bytes_max": 22490791936, "qa_f1": 32.75554658097947, "score_avg": 32.75554658097947, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 290.3534351387061}
+GT_ORACLE v2-nqbs-sft-dsw oracle_chunk multifieldqa_en Wed Dec  9 18:09:18 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw oracle_top1_all multifieldqa_en Wed Dec  9 18:15:56 UTC 2026
+FULLDENSE_LB v2-nqbs-sft-dsw-xlayer hotpotqa Wed Dec  9 18:21:39 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 23.295, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17182.855, "mean_routing_calls": 163.065, "mean_seconds": 7.985684848441743, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 8.059133839793503, "p95_seconds": 9.46772667877376, "peak_memory_bytes_max": 21514433024, "qa_f1": 20.45742775379673, "score_avg": 20.45742775379673, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 203.86614772165194}
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_chunk hotpotqa Wed Dec  9 18:26:09 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_top1_all hotpotqa Wed Dec  9 18:33:28 UTC 2026
+FULLDENSE_LB v2-nqbs-sft-dsw-xlayer 2wikimqa Wed Dec  9 18:39:11 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 23.575, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17195.775, "mean_routing_calls": 165.025, "mean_seconds": 8.031051087048835, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 8.20292741106823, "p95_seconds": 9.516080346051602, "peak_memory_bytes_max": 21514433024, "qa_f1": 18.211127048995834, "score_avg": 18.211127048995834, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 213.82767597399652}
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_chunk 2wikimqa Wed Dec  9 18:43:52 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_top1_all 2wikimqa Wed Dec  9 18:51:02 UTC 2026
+FULLDENSE_LB v2-nqbs-sft-dsw-xlayer musique Wed Dec  9 18:57:01 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.13, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17206.31, "mean_routing_calls": 168.91, "mean_seconds": 8.174938540719449, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 8.232797950739041, "p95_seconds": 9.62191929204855, "peak_memory_bytes_max": 21514433024, "qa_f1": 13.087660566266305, "score_avg": 13.087660566266305, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 216.59782059118152}
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_chunk musique Wed Dec  9 19:01:45 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_top1_all musique Wed Dec  9 19:10:54 UTC 2026
+FULLDENSE_LB v2-nqbs-sft-dsw-xlayer multifieldqa_en Wed Dec  9 19:17:48 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 44.79333333333334, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34312.886666666665, "mean_routing_calls": 313.55333333333334, "mean_seconds": 15.455420718879129, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 15.582615130813792, "p95_seconds": 18.794567817193446, "peak_memory_bytes_max": 22490791936, "qa_f1": 34.9206347421424, "score_avg": 34.9206347421424, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 305.35411902330816}
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_chunk multifieldqa_en Wed Dec  9 19:24:08 UTC 2026
+GT_ORACLE v2-nqbs-sft-dsw-xlayer oracle_top1_all multifieldqa_en Wed Dec  9 19:30:32 UTC 2026
+PHASE1_ORACLE_DONE
+TRAIN configs/v2-nqbs-sft-dsw-lastdense.json Wed Dec  9 19:36:33 UTC 2026

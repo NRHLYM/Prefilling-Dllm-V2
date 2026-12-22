@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5804.35it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 6, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:16  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 6, "progress": "1/25", "index": 6, "score": 0.0, "seconds": 7.221378947608173, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "Paul Newman\nPassage 18:\nGreen Ice (film)\nGreen Ice is a 1981 British action adventure film directed by Bill Wyman"}
+{"rank": 6, "progress": "2/25", "index": 14, "score": 0.0, "seconds": 5.031154493801296, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "The Yukon River is the longest river in Canada. It drains about 1.5 million square kilometres of land in Canada and the Northwest Territories. The Yuk"}
+{"rank": 6, "progress": "3/25", "index": 22, "score": 0.32000000000000006, "seconds": 4.145935361273587, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "FDA Food Safety Modernization Act\n\nPassage 1:\nThe Pure Food and Drug Act of 1906 was the first federal law to regulate the"}
+{"rank": 6, "progress": "4/25", "index": 30, "score": 0.13333333333333333, "seconds": 4.912546080071479, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "1065\nQuestion: Which taifa kingdom existed from 1039 to 1065?\nAnswer: Taifa of Tort"}
+{"rank": 6, "progress": "5/25", "index": 38, "score": 0.0, "seconds": 3.9276355393230915, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Susilo Bambang Yudhoyono"}
+{"rank": 6, "progress": "6/25", "index": 46, "score": 0.0, "seconds": 4.244865539949387, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "The river Orlam clans crossed to migrate to Namibia is the Orange River."}
+{"rank": 6, "progress": "7/25", "index": 54, "score": 0.4, "seconds": 4.069343574810773, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "National Institute of Dramatic Art (NIDA)\nQuestion: What is the name of the actor who played the voice of John Smith in Pocahontas"}
+{"rank": 6, "progress": "8/25", "index": 62, "score": 0.11764705882352941, "seconds": 3.681385878007859, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "Joey Lawrence\nPassage 9:\nPulse (1988 film)\nPulse is a 1988 American science-fiction horror film directed"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:51  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 6, "progress": "9/25", "index": 70, "score": 0.1, "seconds": 4.606673386879265, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "The life expectancy of the Chesapeake Duck Retriever is approximately 10 years.\n\nPassage 19:\nPatuxent River\nPatuxent"}
+{"rank": 6, "progress": "10/25", "index": 78, "score": 0.5, "seconds": 4.667345675174147, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Hamilton County"}
+{"rank": 6, "progress": "11/25", "index": 86, "score": 0.11764705882352941, "seconds": 4.163816511165351, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Marie Heibberg\n\nPassage 16:\nPeter Andreas Heiberg\nPeter Andreas Heiberg (10 June 1856 –"}
+{"rank": 6, "progress": "12/25", "index": 94, "score": 0.0, "seconds": 3.686587968841195, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "Willie George"}
+{"rank": 6, "progress": "13/25", "index": 102, "score": 1.0, "seconds": 4.286037439946085, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Jennifer Connelly"}
+{"rank": 6, "progress": "14/25", "index": 110, "score": 0.0, "seconds": 4.142906119115651, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Toledo\nPassage 20:\nDunn County\nDunn County is a county in the U.S. state of Wisconsin. Its county seat is Dunn"}
+{"rank": 6, "progress": "15/25", "index": 118, "score": 0.0, "seconds": 3.5798192070797086, "full_prefills": 1, "cached_forwards": 19, "routing_calls": 133, "prediction": "Ben Affleck"}
+{"rank": 6, "progress": "16/25", "index": 126, "score": 0.0, "seconds": 4.629149901680648, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Selling the vessel"}
+{"rank": 6, "progress": "17/25", "index": 134, "score": 1.0, "seconds": 4.365432524587959, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "January 1, 1986"}
+{"rank": 6, "progress": "18/25", "index": 142, "score": 1.0, "seconds": 4.091579033993185, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Tunis"}
+{"rank": 6, "progress": "19/25", "index": 150, "score": 0.0, "seconds": 4.280726454220712, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "1992"}
+{"rank": 6, "progress": "20/25", "index": 158, "score": 0.0, "seconds": 3.9861672623082995, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Paris\n\nPassage 19:\nJulien Manesse\nJulien Manesse (born 25 March 1975 in Paris) is"}
+{"rank": 6, "progress": "21/25", "index": 166, "score": 0.0, "seconds": 3.6057625329121947, "full_prefills": 1, "cached_forwards": 18, "routing_calls": 126, "prediction": "Lomb Lombardy Lomb Lombardy Lomb Lomb Lombardy Lomb Lomb Lomb Lomb Lomb Lomb Lombardy Lomb Lomb Lomb Lomb Lombardy Lomb Lomb Lomb Lombardy Lomb Lombardy"}
+{"rank": 6, "progress": "22/25", "index": 174, "score": 0.30769230769230765, "seconds": 4.521205563098192, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "The 1965 Federation Cup is named after the Lawn Tennis Federation Cup."}
+{"rank": 6, "progress": "23/25", "index": 182, "score": 0.0, "seconds": 4.604187229182571, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "The British Empire"}
+{"rank": 6, "progress": "24/25", "index": 190, "score": 0.5, "seconds": 4.837522637099028, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Jive Records"}
+{"rank": 6, "progress": "25/25", "index": 198, "score": 0.0, "seconds": 2.8783294772729278, "full_prefills": 1, "cached_forwards": 12, "routing_calls": 84, "prediction": "The average salary of a working person with the same nationality as the producer of The Wild Women of Chastity Gulch is $50,000"}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 6, "score_avg": 21.985279034690798}

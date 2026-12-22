@@ -157,6 +157,111 @@ def force_chunks(indices: torch.Tensor, priority: torch.Tensor, required: list[i
     return result
 
 
+def replace_top1_chunk(
+    indices: torch.Tensor,
+    scores: torch.Tensor,
+    priority: torch.Tensor,
+    bias: torch.Tensor,
+    local_lse: torch.Tensor,
+    required: list[int],
+    dropped: torch.Tensor,
+) -> tuple[torch.Tensor, torch.Tensor, float, int, int]:
+    """Put one answer chunk into the highest-priority selected slot.
+
+    ``scores`` are the raw scaled landmark products currently stored in each
+    slot, shaped ``[rows, kv_heads, groups, topk]``. ``bias`` is
+    ``[kv_heads, groups, chunks]``. The slot logit, ``score + bias``, is kept,
+    so the answer chunk inherits that slot's mixing weight instead of its own
+    low landmark score. One answer chunk is used per row and KV head: the
+    evidence chunk with the highest router priority that is outside the local
+    window. Returns indices, scores, the summed mixing weight of that slot,
+    the number of slots measured, and how many row/head selections changed.
+    """
+
+    rows, heads, _topk = indices.shape
+    groups = scores.shape[2]
+    chunks = int(priority.shape[-1])
+    result_indices = indices.clone()
+    result_scores = scores.float().clone()
+    if rows == 0 or heads == 0:
+        return result_indices, result_scores, 0.0, 0, 0
+    required_ids = [chunk for chunk in required if 0 <= chunk < chunks]
+    if not required_ids:
+        return result_indices, result_scores, 0.0, 0, 0
+
+    device = indices.device
+    evidence = torch.tensor(required_ids, device=device, dtype=torch.long)
+    evidence_priority = priority.index_select(-1, evidence)
+    evidence_dropped = dropped.index_select(-1, evidence).bool()
+    evidence_priority = evidence_priority.masked_fill(evidence_dropped[:, None, :], float("-inf"))
+    best_priority, best_evidence = evidence_priority.max(dim=-1)
+    has_answer = torch.isfinite(best_priority)
+    answer = evidence[best_evidence.clamp_min(0)]
+
+    safe_indices = indices.clamp(0, chunks - 1)
+    slot_priority = torch.gather(priority, -1, safe_indices)
+    slot_priority = slot_priority.masked_fill(indices < 0, float("-inf"))
+    top_priority, top_slot = slot_priority.max(dim=-1)
+    has_slot = torch.isfinite(top_priority)
+    occupant = torch.gather(indices, -1, top_slot.unsqueeze(-1)).squeeze(-1)
+    active = has_answer & has_slot
+    need_change = active & (occupant != answer)
+    present = (indices == answer.unsqueeze(-1)) & (indices >= 0)
+    present_slot = present.float().argmax(dim=-1)
+    answer_present = present.any(dim=-1) & need_change
+
+    def _bias_for(chunk_ids: torch.Tensor) -> torch.Tensor:
+        table = bias.permute(0, 2, 1)
+        head_index = torch.arange(heads, device=device).view(1, heads).expand(rows, heads)
+        return table[head_index, chunk_ids.clamp(0, chunks - 1)].float()
+
+    def _scores_at(slot: torch.Tensor) -> torch.Tensor:
+        slot_index = slot.view(rows, heads, 1, 1).expand(rows, heads, groups, 1)
+        return scores.float().gather(-1, slot_index).squeeze(-1)
+
+    def _scatter_scores(slot: torch.Tensor, updated: torch.Tensor, mask: torch.Tensor) -> None:
+        slot_index = slot.view(rows, heads, 1, 1).expand(rows, heads, groups, 1)
+        current = result_scores.gather(-1, slot_index)
+        merged = torch.where(mask.view(rows, heads, 1, 1), updated.unsqueeze(-1), current)
+        result_scores.scatter_(-1, slot_index, merged)
+
+    bias_occupant = _bias_for(occupant)
+    bias_answer = _bias_for(answer)
+    top_scores = _scores_at(top_slot)
+    present_scores = _scores_at(present_slot)
+    index_dtype = result_indices.dtype
+    result_indices.scatter_(
+        -1,
+        top_slot.unsqueeze(-1),
+        torch.where(need_change, answer, occupant).to(index_dtype).unsqueeze(-1),
+    )
+    current_present = torch.gather(result_indices, -1, present_slot.unsqueeze(-1)).squeeze(-1)
+    result_indices.scatter_(
+        -1,
+        present_slot.unsqueeze(-1),
+        torch.where(answer_present, occupant, current_present).to(index_dtype).unsqueeze(-1),
+    )
+    _scatter_scores(top_slot, top_scores + bias_occupant - bias_answer, need_change)
+    _scatter_scores(present_slot, present_scores + bias_answer - bias_occupant, answer_present)
+
+    head_index = torch.arange(heads, device=device).view(1, heads, 1).expand(rows, heads, result_indices.shape[-1])
+    bias_table = bias.permute(0, 2, 1)
+    slot_bias = bias_table[head_index, result_indices.clamp(0, chunks - 1)].permute(0, 1, 3, 2).float()
+    remote = result_scores.float() + slot_bias
+    remote = remote.masked_fill(result_indices.unsqueeze(2) < 0, float("-inf"))
+    probabilities = torch.softmax(torch.cat((remote, local_lse.float().unsqueeze(-1)), dim=-1), dim=-1)
+    chosen_weight = probabilities.gather(
+        -1, top_slot.view(rows, heads, 1, 1).expand(rows, heads, groups, 1)
+    ).squeeze(-1).mean(dim=-1)
+    if bool(active.any()):
+        weight_sum = float(chosen_weight[active].sum())
+        weight_count = int(active.sum())
+    else:
+        weight_sum = 0.0
+        weight_count = 0
+    return result_indices, result_scores, weight_sum, weight_count, int(need_change.sum())
+
+
 def force_tokens(keep: torch.Tensor, scores: torch.Tensor, positions: torch.Tensor,
                  evidence: torch.Tensor) -> torch.Tensor:
     """Force available evidence tokens only, preserving each row/head count."""

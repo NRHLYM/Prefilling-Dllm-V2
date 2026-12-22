@@ -1,0 +1,33 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5236.68it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 7, "task": "ruler_vt", "max_seq_len": 65536, "rope_type": "yarn", "yarn_factor": 32.0, "attention_mode": "route", "lmk_token_mode": "mask_type", "lmk_token_id": 151666, "pending": 12, "trainable_tensors": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "sliding_window_layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26], "dense_layers": [], "dense_cache_wrap_layers": null, "text_slots": 64512, "pack": "route_compose_goldspan", "answer_mask": "gold_tokens", "dense_fastdllm_cache": false, "device": "cuda:0"}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:31:27  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 7, "progress": "1/12", "index": 7, "seconds": 11.410343447234482, "prediction": "63761070.\nThe grass is green"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:31:36  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 7, "progress": "2/12", "index": 15, "seconds": 8.305154694244266, "prediction": "37542944.\nThe grass is"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:31:44  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 7, "progress": "3/12", "index": 23, "seconds": 8.18986551091075, "prediction": "59872049.\nThe"}
+{"rank": 7, "progress": "4/12", "index": 31, "seconds": 8.164245306048542, "prediction": "41389903.\nThe grass is green"}
+{"rank": 7, "progress": "5/12", "index": 39, "seconds": 8.134259541984648, "prediction": "90430182.\nThe grass is"}
+{"rank": 7, "progress": "6/12", "index": 47, "seconds": 8.090654939878732, "prediction": "76267032.\nThe grass is"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:32:17  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 7, "progress": "7/12", "index": 55, "seconds": 8.394121373072267, "prediction": "23284658.\nThe grass is green."}
+{"rank": 7, "progress": "8/12", "index": 63, "seconds": 8.284166366327554, "prediction": "99577816.\nThe grass is"}
+{"rank": 7, "progress": "9/12", "index": 71, "seconds": 8.062976623885334, "prediction": "39760514.\nThe grass is green"}
+{"rank": 7, "progress": "10/12", "index": 79, "seconds": 8.208571356721222, "prediction": "45104949.\nThe grass is"}
+{"rank": 7, "progress": "11/12", "index": 87, "seconds": 7.928650779649615, "prediction": "0.\nThe grass is green. The sky is blue."}
+{"rank": 7, "progress": "12/12", "index": 95, "seconds": 8.177193596027792, "prediction": "45357591.\nThe grass is"}

@@ -1,0 +1,356 @@
+WAIT_DEPS 2026-12-04T05:54:03Z
+DEPS_READY 2026-12-04T06:20:19Z
+ERROR: flash_attn.whl is not a valid wheel filename.
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Processing /tmp/flash_attn-2.8.3.post2+cu12torch2.8cxx11abiTRUE-cp310-cp310-linux_x86_64.whl
+Requirement already satisfied: einops in /usr/local/lib/python3.10/dist-packages (from flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (0.8.2)
+Requirement already satisfied: torch in /usr/local/lib/python3.10/dist-packages (from flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (2.8.0+cu128)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (11.3.3.83)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (12.8.93)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (12.8.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (12.5.8.93)
+Requirement already satisfied: triton==3.4.0 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (3.4.0)
+Requirement already satisfied: networkx in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (3.4.2)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (12.8.90)
+Requirement already satisfied: typing-extensions>=4.10.0 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (4.16.0)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (9.10.2.21)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (2.27.3)
+Requirement already satisfied: filelock in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (4.1.0)
+Requirement already satisfied: fsspec in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (2026.9.0)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (11.7.3.90)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (12.8.4.1)
+Requirement already satisfied: jinja2 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (3.1.6)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (0.7.1)
+Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (1.14.0)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (1.13.1.3)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (10.3.9.90)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (12.8.93)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /usr/local/lib/python3.10/dist-packages (from torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (12.8.90)
+Requirement already satisfied: setuptools>=40.8.0 in /usr/lib/python3/dist-packages (from triton==3.4.0->torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (59.6.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.10/dist-packages (from sympy>=1.13.3->torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.10/dist-packages (from jinja2->torch->flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE) (3.0.4)
+Installing collected packages: flash-attn
+Successfully installed flash-attn-2.8.3.post2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting tilelang==0.1.16
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/aa/1c/22ee23be4c4f0459a9fc6c53c9e50355c8da2e7e249dfbb258f06cff3b8b/tilelang-0.1.16-cp39-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (51.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 51.6/51.6 MB 18.9 MB/s eta 0:00:00
+Installing collected packages: tilelang
+Successfully installed tilelang-0.1.16
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting apache-tvm-ffi
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/1f/08/94239eb0cae2fab2008e4c8eb863a146a5dbe7d9eee9886b694f329c4aa7/apache_tvm_ffi-0.1.16-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (3.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 3.4 MB/s eta 0:00:00
+Collecting torch-c-dlpack-ext
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/a1/e9/a1f9584a3af4ac6ae5ad5cf86927d8c3a9b6bb50d54e54d19313411216a0/torch_c_dlpack_ext-0.1.5-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (879 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 879.5/879.5 KB 25.4 MB/s eta 0:00:00
+Collecting cloudpickle
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Collecting ml-dtypes
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/6e/cf/af8df4a56696f3ac59ed102c8fbee6abadfb4a97aad10c4db38cd60a5e09/ml_dtypes-0.7.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (467 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 467.2/467.2 KB 21.5 MB/s eta 0:00:00
+Collecting z3-solver
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/cd/7d/3fbe47f7422416afafb489ac2473f75c1acf9bcfc48376a446345255caeb/z3_solver-5.4.2.0-py3-none-manylinux_2_27_x86_64.whl (39.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.2/39.2 MB 13.0 MB/s eta 0:00:00
+Requirement already satisfied: typing-extensions>=4.13 in /usr/local/lib/python3.10/dist-packages (from apache-tvm-ffi) (4.16.0)
+Requirement already satisfied: torch in /usr/local/lib/python3.10/dist-packages (from torch-c-dlpack-ext) (2.8.0+cu128)
+Requirement already satisfied: numpy>=2.0.0 in /usr/local/lib/python3.10/dist-packages (from ml-dtypes) (2.2.6)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (0.7.1)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (12.8.93)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (12.8.90)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (9.10.2.21)
+Requirement already satisfied: fsspec in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (2026.9.0)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (12.8.90)
+Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (1.14.0)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (12.8.4.1)
+Requirement already satisfied: filelock in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (4.1.0)
+Requirement already satisfied: jinja2 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (3.1.6)
+Requirement already satisfied: networkx in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (3.4.2)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (2.27.3)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (10.3.9.90)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (11.7.3.90)
+Requirement already satisfied: triton==3.4.0 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (3.4.0)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (1.13.1.3)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (12.8.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (12.5.8.93)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (11.3.3.83)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /usr/local/lib/python3.10/dist-packages (from torch->torch-c-dlpack-ext) (12.8.93)
+Requirement already satisfied: setuptools>=40.8.0 in /usr/lib/python3/dist-packages (from triton==3.4.0->torch->torch-c-dlpack-ext) (59.6.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.10/dist-packages (from sympy>=1.13.3->torch->torch-c-dlpack-ext) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.10/dist-packages (from jinja2->torch->torch-c-dlpack-ext) (3.0.4)
+Installing collected packages: z3-solver, ml-dtypes, cloudpickle, apache-tvm-ffi, torch-c-dlpack-ext
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+tilelang 0.1.16 requires apache-tvm-ffi<0.1.13,>=0.1.11, but you have apache-tvm-ffi 0.1.16 which is incompatible.
+tilelang 0.1.16 requires z3-solver<4.15.5,>=4.13.0; platform_system != "Windows" or platform_machine != "ARM64", but you have z3-solver 5.4.2.0 which is incompatible.
+Successfully installed apache-tvm-ffi-0.1.16 cloudpickle-3.1.3 ml-dtypes-0.7.0 torch-c-dlpack-ext-0.1.5 z3-solver-5.4.2.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/local/lib/python3.10/dist-packages/tilelang/__init__.py", line 187, in <module>
+    import tvm
+  File "/usr/local/lib/python3.10/dist-packages/tilelang/3rdparty/tvm/python/tvm/__init__.py", line 29, in <module>
+    from .base import TVMError, __version__, _RUNTIME_ONLY
+  File "/usr/local/lib/python3.10/dist-packages/tilelang/3rdparty/tvm/python/tvm/base.py", line 60, in <module>
+    _LIB = libinfo.load_lib_ctypes(
+  File "/usr/local/lib/python3.10/dist-packages/tilelang/3rdparty/tvm/python/tvm/libinfo.py", line 147, in load_lib_ctypes
+    return ctypes.CDLL(str(lib_path), getattr(ctypes, mode))
+  File "/usr/local/lib/python3.10/dist-packages/tilelang/__init__.py", line 147, in lazy_init
+    return old_init(self, name, mode | os.RTLD_LAZY, *args, **kwargs)
+  File "/usr/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: libz3.so.4.15: cannot open shared object file: No such file or directory
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting apache-tvm-ffi<0.1.13,>=0.1.11
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/ef/e4/d88df0b0157f16b5feaef513ce99a712a13baa5beb0b514fbf6702440646/apache_tvm_ffi-0.1.12-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (2.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 1.7 MB/s eta 0:00:00
+Collecting z3-solver<4.15.5,>=4.13.0
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/21/c9/bb51a96af0091324c81b803f16c49f719f9f6ea0b0bb52200f5c97ec4892/z3_solver-4.15.4.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (29.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29.3/29.3 MB 11.1 MB/s eta 0:00:00
+Requirement already satisfied: typing-extensions>=4.5 in /usr/local/lib/python3.10/dist-packages (from apache-tvm-ffi<0.1.13,>=0.1.11) (4.16.0)
+Installing collected packages: z3-solver, apache-tvm-ffi
+  Attempting uninstall: z3-solver
+    Found existing installation: z3-solver 5.4.2.0
+    Uninstalling z3-solver-5.4.2.0:
+      Successfully uninstalled z3-solver-5.4.2.0
+  Attempting uninstall: apache-tvm-ffi
+    Found existing installation: apache-tvm-ffi 0.1.16
+    Uninstalling apache-tvm-ffi-0.1.16:
+      Successfully uninstalled apache-tvm-ffi-0.1.16
+Successfully installed apache-tvm-ffi-0.1.12 z3-solver-4.15.4.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+2.8.0+cu128 2.8.3.post2 0.1.16
+kill hold 183
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 108/339 [00:00<00:00, 1075.13it/s]Loading weights:  64%|██████▎   | 216/339 [00:00<00:00, 670.06it/s] Loading weights:  88%|████████▊ | 300/339 [00:00<00:00, 724.43it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 785.07it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"loaded": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "yarn": {"rope_type": "yarn", "factor": 8.0, "original_max_position_embeddings": 2048}}
+Traceback (most recent call last):
+  File "/Data/prefilling-dllm/train/layer_gt_hit.py", line 269, in <module>
+    main()
+  File "/Data/prefilling-dllm/train/layer_gt_hit.py", line 162, in main
+    decoder = DreamRouteFastDLLM(
+  File "/Data/prefilling-dllm/train/prefilling_v2/fastdllm_v1.py", line 265, in __init__
+    raise ValueError("bootstrap must be first_token or confidence")
+ValueError: bootstrap must be first_token or confidence
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 4680.00it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"loaded": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "yarn": {"rope_type": "yarn", "factor": 8.0, "original_max_position_embeddings": 2048}}
+Traceback (most recent call last):
+  File "/Data/prefilling-dllm/train/layer_gt_hit.py", line 269, in <module>
+    main()
+  File "/Data/prefilling-dllm/train/layer_gt_hit.py", line 184, in main
+    for index, layer in enumerate(model.model.layers):
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1962, in __getattr__
+    raise AttributeError(
+AttributeError: 'DreamModel' object has no attribute 'layers'
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7032.41it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"loaded": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "yarn": {"rope_type": "yarn", "factor": 8.0, "original_max_position_embeddings": 2048}}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+[06:30:02] : Warning: [ThreadSync] Hoisting sync out of an if whose condition is not safe for an in-if sync. This is not a fix: both ends of the conflict are inside the branch, so the hoisted barrier no longer separates them and the race remains. Constraining the condition -- a T.assume on the parameters it reads -- keeps the barrier in place instead. Condition: thread_binding == 0
+{"task": "ruler_sn", "sample": 0, "head_hit": {"3": 0.278, "7": 0.528, "11": 0.75, "15": 0.167, "19": 0.694, "23": 0.75, "27": 0.75}}
+{"task": "ruler_sn", "sample": 1, "head_hit": {"3": 0.944, "7": 0.917, "11": 1.0, "15": 0.5, "19": 0.778, "23": 0.889, "27": 1.0}}
+{"task": "ruler_sn", "sample": 2, "head_hit": {"3": 0.722, "7": 0.806, "11": 0.917, "15": 0.306, "19": 0.806, "23": 0.778, "27": 0.75}}
+{"task": "ruler_sn", "sample": 3, "head_hit": {"3": 0.667, "7": 0.75, "11": 0.944, "15": 0.25, "19": 0.75, "23": 0.972, "27": 0.778}}
+{"task": "ruler_sn", "sample": 4, "head_hit": {"3": 0.694, "7": 0.556, "11": 0.917, "15": 0.778, "19": 0.944, "23": 1.0, "27": 0.75}}
+{"task": "ruler_sn", "sample": 5, "head_hit": {"3": 0.972, "7": 1.0, "11": 1.0, "15": 0.861, "19": 0.917, "23": 1.0, "27": 1.0}}
+{"task": "ruler_sn", "sample": 6, "head_hit": {"3": null, "7": null, "11": null, "15": null, "19": null, "23": null, "27": null}}
+{"task": "ruler_sn", "sample": 7, "head_hit": {"3": 0.389, "7": 0.556, "11": 0.722, "15": 0.611, "19": 0.917, "23": 1.0, "27": 0.75}}
+{"task": "ruler_mkmq", "sample": 0, "head_hit": {"3": 0.768, "7": 0.982, "11": 1.0, "15": 1.0, "19": 1.0, "23": 1.0, "27": 1.0}}
+{"task": "ruler_mkmq", "sample": 1, "head_hit": {"3": 0.357, "7": 0.643, "11": 0.964, "15": 0.946, "19": 1.0, "23": 0.857, "27": 0.75}}
+{"task": "ruler_mkmq", "sample": 2, "head_hit": {"3": 0.696, "7": 1.0, "11": 0.946, "15": 0.964, "19": 1.0, "23": 1.0, "27": 0.982}}
+{"task": "ruler_mkmq", "sample": 3, "head_hit": {"3": 0.375, "7": 0.75, "11": 0.821, "15": 0.446, "19": 0.929, "23": 0.75, "27": 0.768}}
+{"task": "ruler_mkmq", "sample": 4, "head_hit": {"3": 0.75, "7": 1.0, "11": 0.75, "15": 1.0, "19": 1.0, "23": 0.964, "27": 0.75}}
+{"task": "ruler_mkmq", "sample": 5, "head_hit": {"3": 0.375, "7": 0.696, "11": 0.875, "15": 1.0, "19": 1.0, "23": 1.0, "27": 1.0}}
+{"task": "ruler_mkmq", "sample": 6, "head_hit": {"3": 0.821, "7": 0.964, "11": 1.0, "15": 0.982, "19": 1.0, "23": 0.893, "27": 0.946}}
+{"task": "ruler_mkmq", "sample": 7, "head_hit": {"3": 0.5, "7": 1.0, "11": 1.0, "15": 0.804, "19": 1.0, "23": 1.0, "27": 0.75}}
+{"task": "ruler_vt", "sample": 0, "head_hit": {"3": 1.0, "7": 1.0, "11": 0.981, "15": 0.769, "19": 1.0, "23": 0.981, "27": 1.0}}
+{"task": "ruler_vt", "sample": 1, "head_hit": {"3": 0.545, "7": 0.705, "11": 0.773, "15": 1.0, "19": 0.932, "23": 0.955, "27": 0.795}}
+{"task": "ruler_vt", "sample": 2, "head_hit": {"3": 0.558, "7": 0.731, "11": 0.962, "15": 1.0, "19": 0.962, "23": 0.981, "27": 0.75}}
+{"task": "ruler_vt", "sample": 3, "head_hit": {"3": 0.885, "7": 1.0, "11": 1.0, "15": 0.962, "19": 1.0, "23": 1.0, "27": 0.865}}
+{"task": "ruler_vt", "sample": 4, "head_hit": {"3": 0.808, "7": 1.0, "11": 1.0, "15": 1.0, "19": 0.981, "23": 1.0, "27": 0.788}}
+{"task": "ruler_vt", "sample": 5, "head_hit": {"3": 0.875, "7": 1.0, "11": 0.7, "15": 0.4, "19": 0.875, "23": 0.85, "27": 0.825}}
+{"task": "ruler_vt", "sample": 6, "head_hit": {"3": 0.727, "7": 0.955, "11": 0.818, "15": 0.523, "19": 0.795, "23": 1.0, "27": 1.0}}
+{"task": "ruler_vt", "sample": 7, "head_hit": {"3": 0.846, "7": 1.0, "11": 0.846, "15": 0.827, "19": 0.981, "23": 1.0, "27": 0.865}}
+SUMMARY
+[
+  {
+    "task": "ruler_sn",
+    "samples": 8,
+    "by_layer": {
+      "3": {
+        "head_hit_rate": 0.6666666666666666,
+        "chunk_recall": 0.6091269841269841,
+        "any_head_hit_rate": 0.9682539682539683,
+        "units": 252,
+        "queries": 63
+      },
+      "7": {
+        "head_hit_rate": 0.7301587301587301,
+        "chunk_recall": 0.6507936507936508,
+        "any_head_hit_rate": 1.0,
+        "units": 252,
+        "queries": 63
+      },
+      "11": {
+        "head_hit_rate": 0.8928571428571429,
+        "chunk_recall": 0.8511904761904762,
+        "any_head_hit_rate": 1.0,
+        "units": 252,
+        "queries": 63
+      },
+      "15": {
+        "head_hit_rate": 0.49603174603174605,
+        "chunk_recall": 0.4027777777777778,
+        "any_head_hit_rate": 0.8412698412698413,
+        "units": 252,
+        "queries": 63
+      },
+      "19": {
+        "head_hit_rate": 0.8293650793650794,
+        "chunk_recall": 0.7559523809523809,
+        "any_head_hit_rate": 1.0,
+        "units": 252,
+        "queries": 63
+      },
+      "23": {
+        "head_hit_rate": 0.9126984126984127,
+        "chunk_recall": 0.8531746031746031,
+        "any_head_hit_rate": 1.0,
+        "units": 252,
+        "queries": 63
+      },
+      "27": {
+        "head_hit_rate": 0.8253968253968254,
+        "chunk_recall": 0.8055555555555556,
+        "any_head_hit_rate": 1.0,
+        "units": 252,
+        "queries": 63
+      }
+    }
+  },
+  {
+    "task": "ruler_mkmq",
+    "samples": 8,
+    "by_layer": {
+      "3": {
+        "head_hit_rate": 0.5803571428571429,
+        "chunk_recall": 0.44903273809523814,
+        "any_head_hit_rate": 0.9821428571428571,
+        "units": 448,
+        "queries": 112
+      },
+      "7": {
+        "head_hit_rate": 0.8794642857142857,
+        "chunk_recall": 0.7023809523809523,
+        "any_head_hit_rate": 1.0,
+        "units": 448,
+        "queries": 112
+      },
+      "11": {
+        "head_hit_rate": 0.9196428571428571,
+        "chunk_recall": 0.7663690476190477,
+        "any_head_hit_rate": 1.0,
+        "units": 448,
+        "queries": 112
+      },
+      "15": {
+        "head_hit_rate": 0.8928571428571429,
+        "chunk_recall": 0.699404761904762,
+        "any_head_hit_rate": 0.9910714285714286,
+        "units": 448,
+        "queries": 112
+      },
+      "19": {
+        "head_hit_rate": 0.9910714285714286,
+        "chunk_recall": 0.9508928571428571,
+        "any_head_hit_rate": 1.0,
+        "units": 448,
+        "queries": 112
+      },
+      "23": {
+        "head_hit_rate": 0.9330357142857143,
+        "chunk_recall": 0.8742559523809523,
+        "any_head_hit_rate": 1.0,
+        "units": 448,
+        "queries": 112
+      },
+      "27": {
+        "head_hit_rate": 0.8683035714285714,
+        "chunk_recall": 0.7972470238095238,
+        "any_head_hit_rate": 1.0,
+        "units": 448,
+        "queries": 112
+      }
+    }
+  },
+  {
+    "task": "ruler_vt",
+    "samples": 8,
+    "by_layer": {
+      "3": {
+        "head_hit_rate": 0.7835051546391752,
+        "chunk_recall": 0.4555841924398625,
+        "any_head_hit_rate": 1.0,
+        "units": 388,
+        "queries": 97
+      },
+      "7": {
+        "head_hit_rate": 0.9252577319587629,
+        "chunk_recall": 0.6881872852233677,
+        "any_head_hit_rate": 1.0,
+        "units": 388,
+        "queries": 97
+      },
+      "11": {
+        "head_hit_rate": 0.8943298969072165,
+        "chunk_recall": 0.5526632302405498,
+        "any_head_hit_rate": 1.0,
+        "units": 388,
+        "queries": 97
+      },
+      "15": {
+        "head_hit_rate": 0.8247422680412371,
+        "chunk_recall": 0.5115120274914089,
+        "any_head_hit_rate": 0.9587628865979382,
+        "units": 388,
+        "queries": 97
+      },
+      "19": {
+        "head_hit_rate": 0.9458762886597938,
+        "chunk_recall": 0.7241408934707905,
+        "any_head_hit_rate": 1.0,
+        "units": 388,
+        "queries": 97
+      },
+      "23": {
+        "head_hit_rate": 0.9742268041237113,
+        "chunk_recall": 0.6106099656357389,
+        "any_head_hit_rate": 1.0,
+        "units": 388,
+        "queries": 97
+      },
+      "27": {
+        "head_hit_rate": 0.8608247422680413,
+        "chunk_recall": 0.7371134020618557,
+        "any_head_hit_rate": 1.0,
+        "units": 388,
+        "queries": 97
+      }
+    }
+  }
+]
+PROBE_EXIT 0
+HOLDS_RESTORED

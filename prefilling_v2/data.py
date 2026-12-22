@@ -306,41 +306,75 @@ def build_synthetic_records(size: int = 128, distractors: int = 64) -> List[Dict
 
 
 class AnswerSpanDataset(torch.utils.data.Dataset):
-    def __init__(self, records: List[Dict[str, str]], tokenizer, max_length: int, add_bos: bool = True):
+    def __init__(
+        self,
+        records: List[Dict[str, str]],
+        tokenizer,
+        max_length: int,
+        add_bos: bool = True,
+        answer_max_tokens: int = 512,
+        context_truncate: str = "suffix",
+    ):
         self.records = records
         self.tokenizer = tokenizer
         self.max_length = int(max_length)
         self.add_bos = add_bos
+        self.answer_max_tokens = int(answer_max_tokens)
+        if context_truncate not in {"suffix", "head_tail"}:
+            raise ValueError(f"unsupported context_truncate={context_truncate}")
+        self.context_truncate = context_truncate
 
     def __len__(self) -> int:
         return len(self.records)
 
     def __getitem__(self, idx: int) -> Dict[str, Any]:
         record = self.records[idx]
-        prefix = f"Context:\n{record['context']}\n\nQuestion:\n{record['question']}\n\nAnswer:\n"
         answer = record["answer"] or "unknown"
-
-        prefix_ids = self.tokenizer(prefix, add_special_tokens=False).input_ids
         answer_ids = self.tokenizer(answer, add_special_tokens=False).input_ids
         eos_id = getattr(self.tokenizer, "eos_token_id", None)
         if eos_id is not None:
             answer_ids = answer_ids + [int(eos_id)]
+        answer_ids = answer_ids[: max(1, self.answer_max_tokens)]
 
         bos_ids: List[int] = []
         bos_id = getattr(self.tokenizer, "bos_token_id", None)
         if self.add_bos and bos_id is not None:
             bos_ids = [int(bos_id)]
 
-        min_answer = max(1, min(len(answer_ids), self.max_length - len(bos_ids)))
-        answer_ids = answer_ids[:min_answer]
-        prefix_budget = max(0, self.max_length - len(bos_ids) - len(answer_ids))
-        if len(prefix_ids) > prefix_budget:
-            prefix_ids = prefix_ids[-prefix_budget:] if prefix_budget > 0 else []
+        if self.context_truncate == "head_tail":
+            question_ids = self.tokenizer(
+                f"\n\nQuestion:\n{record['question']}\n\nAnswer:\n",
+                add_special_tokens=False,
+            ).input_ids
+            context_ids = self.tokenizer(
+                str(record["context"]), add_special_tokens=False
+            ).input_ids
+            budget = self.max_length - len(bos_ids) - len(question_ids) - len(answer_ids)
+            if budget < 0:
+                raise ValueError("question and answer exceed max_length")
+            if len(context_ids) > budget:
+                head = budget // 2
+                tail = budget - head
+                context_ids = context_ids[:head] + context_ids[-tail:]
+            prefix_ids = context_ids + question_ids
+        else:
+            prefix = f"Context:\n{record['context']}\n\nQuestion:\n{record['question']}\n\nAnswer:\n"
+            prefix_ids = self.tokenizer(prefix, add_special_tokens=False).input_ids
+            prefix_budget = max(0, self.max_length - len(bos_ids) - len(answer_ids))
+            if len(prefix_ids) > prefix_budget:
+                prefix_ids = prefix_ids[-prefix_budget:] if prefix_budget > 0 else []
 
         answer_start = len(bos_ids) + len(prefix_ids)
         clean_ids = bos_ids + prefix_ids + answer_ids
+        if len(clean_ids) > self.max_length:
+            raise ValueError("answer-span sample exceeds max_length")
         answer_end = len(clean_ids)
-        return {"clean_ids": clean_ids, "answer_start": answer_start, "answer_end": answer_end}
+        return {
+            "clean_ids": clean_ids,
+            "answer_start": answer_start,
+            "answer_end": answer_end,
+            "sample_id": int(idx),
+        }
 
 
 @dataclass
@@ -351,10 +385,13 @@ class AnswerSpanDenoisingCollator:
     chunk_size: int = 64
     t_min: float = 0.2
     t_max: float = 0.8
+    single_view: bool = False
+    pad_orig: int | None = None
+    insert_landmarks: bool = True
 
     @property
     def real_per_chunk(self) -> int:
-        return self.chunk_size - 1
+        return (self.chunk_size - 1) if self.insert_landmarks else self.chunk_size
 
     def _sample_mask(self, length: int) -> torch.Tensor:
         if length <= 0:
@@ -404,6 +441,7 @@ class AnswerSpanDenoisingCollator:
         answer_end: int,
         target_mask: torch.Tensor,
         padded_orig_len: int,
+        sample_id: int,
     ) -> Dict[str, torch.Tensor]:
         clean = self._pad_orig(clean_ids, padded_orig_len)
         corrupted = clean.clone()
@@ -415,36 +453,71 @@ class AnswerSpanDenoisingCollator:
         if target_positions.numel() > 0:
             corrupted[target_positions] = int(self.mask_token_id)
 
-        input_ids, attention_mask, position_ids, orig_to_lmk, landmark_mask = self._insert_landmarks(corrupted, orig_attention)
-        labels = torch.full_like(input_ids, IGNORE_INDEX)
-
-        for orig_pos in target_positions.tolist():
-            predictor_orig_pos = max(orig_pos - 1, 0)
-            predictor_lmk_pos = int(orig_to_lmk[predictor_orig_pos].item())
-            labels[predictor_lmk_pos] = int(clean[orig_pos].item())
+        if self.insert_landmarks:
+            input_ids, attention_mask, position_ids, orig_to_lmk, landmark_mask = self._insert_landmarks(corrupted, orig_attention)
+            labels = torch.full_like(input_ids, IGNORE_INDEX)
+            for orig_pos in target_positions.tolist():
+                predictor_orig_pos = max(orig_pos - 1, 0)
+                predictor_lmk_pos = int(orig_to_lmk[predictor_orig_pos].item())
+                labels[predictor_lmk_pos] = int(clean[orig_pos].item())
+        else:
+            input_ids = corrupted
+            attention_mask = orig_attention.long()
+            position_ids = torch.arange(padded_orig_len, dtype=torch.long)
+            landmark_mask = torch.zeros(padded_orig_len, dtype=torch.bool)
+            labels = torch.full_like(input_ids, IGNORE_INDEX)
+            for orig_pos in target_positions.tolist():
+                predictor_orig_pos = max(orig_pos - 1, 0)
+                labels[predictor_orig_pos] = int(clean[orig_pos].item())
 
         return {
             "input_ids": input_ids,
             "attention_mask": attention_mask,
+            "segment_ids": attention_mask.clone(),
             "position_ids": position_ids,
             "landmark_mask": landmark_mask,
             "labels": labels,
+            "target_count": labels.ne(IGNORE_INDEX).sum(dtype=torch.long),
+            "sample_ids": torch.tensor(int(sample_id), dtype=torch.long),
         }
 
     def __call__(self, examples: List[Dict[str, Any]]) -> Dict[str, torch.Tensor]:
         max_orig_len = max(len(ex["clean_ids"]) for ex in examples)
-        padded_orig_len = int(math.ceil(max_orig_len / self.real_per_chunk) * self.real_per_chunk)
+        if self.pad_orig is not None:
+            padded_orig_len = int(self.pad_orig)
+            if padded_orig_len % self.real_per_chunk:
+                raise ValueError("pad_orig must be a multiple of chunk_size - 1")
+            if max_orig_len > padded_orig_len:
+                raise ValueError(
+                    f"answer-span sample length {max_orig_len} exceeds {padded_orig_len}"
+                )
+        else:
+            padded_orig_len = int(math.ceil(max_orig_len / self.real_per_chunk) * self.real_per_chunk)
         views: List[Dict[str, torch.Tensor]] = []
 
         for ex in examples:
             answer_start = int(ex["answer_start"])
             answer_end = int(ex["answer_end"])
             answer_len = max(0, answer_end - answer_start)
-            mask = self._sample_mask(answer_len)
-            views.append(self._build_view(ex["clean_ids"], answer_start, answer_end, mask, padded_orig_len))
-            views.append(self._build_view(ex["clean_ids"], answer_start, answer_end, ~mask, padded_orig_len))
+            sample_id = int(ex.get("sample_id", 0))
+            if self.single_view:
+                mask = torch.ones(answer_len, dtype=torch.bool)
+                views.append(self._build_view(ex["clean_ids"], answer_start, answer_end, mask, padded_orig_len, sample_id))
+            else:
+                mask = self._sample_mask(answer_len)
+                views.append(self._build_view(ex["clean_ids"], answer_start, answer_end, mask, padded_orig_len, sample_id))
+                views.append(self._build_view(ex["clean_ids"], answer_start, answer_end, ~mask, padded_orig_len, sample_id))
 
-        keys = ("input_ids", "attention_mask", "position_ids", "landmark_mask", "labels")
+        keys = (
+            "input_ids",
+            "attention_mask",
+            "segment_ids",
+            "position_ids",
+            "landmark_mask",
+            "labels",
+            "target_count",
+            "sample_ids",
+        )
         return {key: torch.stack([view[key] for view in views], dim=0) for key in keys}
 
 

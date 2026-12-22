@@ -233,9 +233,7 @@ def main() -> None:
     if str(training_args.attention_mode) != "dense":
         raise ValueError("dense LongBench requires attention_mode=dense")
     if abs(float(getattr(training_args, "ruler_mix_ratio", 0.0) or 0.0)) > 1e-12:
-        raise ValueError("dense 1:1 eval requires ruler_mix_ratio=0")
-    if not bool(getattr(training_args, "route_sync_ruler_ce", False)):
-        raise ValueError("dense 1:1 eval requires route_sync_ruler_ce")
+        raise ValueError("dense LongBench eval requires ruler_mix_ratio=0")
     if (
         training_args.max_length != args.physical_length
         or training_args.chunk_size != args.chunk_size

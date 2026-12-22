@@ -1,0 +1,29 @@
+[Wed Dec 16 15:05:26 UTC 2026] Starting shallow/deep GT-chunk oracle suite NOW...
+LAYER_GT_ORACLE v2-nqbs-sft-dsw shallow (layers=3,7,11) hotpotqa Wed Dec 16 15:05:26 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw shallow (layers=3,7,11) 2wikimqa Wed Dec 16 15:10:58 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw shallow (layers=3,7,11) musique Wed Dec 16 15:16:56 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw shallow (layers=3,7,11) multifieldqa_en Wed Dec 16 15:23:33 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw deep (layers=15,19,23,27) hotpotqa Wed Dec 16 15:29:08 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw deep (layers=15,19,23,27) 2wikimqa Wed Dec 16 15:34:48 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw deep (layers=15,19,23,27) musique Wed Dec 16 15:40:51 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw deep (layers=15,19,23,27) multifieldqa_en Wed Dec 16 15:47:29 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer shallow (layers=3,7,11) hotpotqa Wed Dec 16 15:53:02 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer shallow (layers=3,7,11) 2wikimqa Wed Dec 16 15:58:43 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer shallow (layers=3,7,11) musique Wed Dec 16 16:04:37 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer shallow (layers=3,7,11) multifieldqa_en Wed Dec 16 16:11:02 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer deep (layers=15,19,23,27) hotpotqa Wed Dec 16 16:16:55 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer deep (layers=15,19,23,27) 2wikimqa Wed Dec 16 16:22:39 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer deep (layers=15,19,23,27) musique Wed Dec 16 16:28:44 UTC 2026
+LAYER_GT_ORACLE v2-nqbs-sft-dsw-xlayer deep (layers=15,19,23,27) multifieldqa_en Wed Dec 16 16:35:05 UTC 2026
+[Wed Dec 16 16:40:37 UTC 2026] Summarizing shallow vs deep vs all-7 GT-chunk oracle...
+=== v2-nqbs-sft-dsw ===
+  hotpotqa         | base=25.15  | shallow=26.58 (n=137) | deep=33.17 (n=137) | all7=30.24 (n=137)
+  2wikimqa         | base=22.55  | shallow=22.72 (n=157) | deep=26.93 (n=157) | all7=26.00 (n=157)
+  musique          | base=17.37  | shallow=16.86 (n=179) | deep=22.19 (n=179) | all7=22.52 (n=179)
+  multifieldqa_en  | base=33.65  | shallow=31.05 (n=37) | deep=38.50 (n=37) | all7=38.32 (n=37)
+=== v2-nqbs-sft-dsw-xlayer ===
+  hotpotqa         | base=24.23  | shallow=23.33 (n=137) | deep=35.92 (n=137) | all7=35.09 (n=137)
+  2wikimqa         | base=21.56  | shallow=21.20 (n=157) | deep=28.47 (n=157) | all7=25.36 (n=157)
+  musique          | base=14.82  | shallow=15.37 (n=179) | deep=21.78 (n=179) | all7=23.02 (n=179)
+  multifieldqa_en  | base=48.69  | shallow=47.74 (n=37) | deep=53.35 (n=37) | all7=55.25 (n=37)
+[Wed Dec 16 16:40:37 UTC 2026] LAYER_GT_ORACLE ALL DONE

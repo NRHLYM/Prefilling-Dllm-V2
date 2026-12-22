@@ -1,0 +1,681 @@
+{
+  "hit_rate": {
+    "ruler_sn": {
+      "3": {
+        "head_hit_rate": 0.6693548387096774,
+        "chunk_recall": 0.6402329749103942,
+        "any_head_hit_rate": 0.96415770609319,
+        "queries": 279
+      },
+      "7": {
+        "head_hit_rate": 0.7652329749103942,
+        "chunk_recall": 0.7370071684587813,
+        "any_head_hit_rate": 0.978494623655914,
+        "queries": 279
+      },
+      "11": {
+        "head_hit_rate": 0.8763440860215054,
+        "chunk_recall": 0.864247311827957,
+        "any_head_hit_rate": 1.0,
+        "queries": 279
+      },
+      "15": {
+        "head_hit_rate": 0.4265232974910394,
+        "chunk_recall": 0.39157706093189965,
+        "any_head_hit_rate": 0.7813620071684588,
+        "queries": 279
+      },
+      "19": {
+        "head_hit_rate": 0.7912186379928315,
+        "chunk_recall": 0.7697132616487455,
+        "any_head_hit_rate": 1.0,
+        "queries": 279
+      },
+      "23": {
+        "head_hit_rate": 0.8790322580645161,
+        "chunk_recall": 0.8637992831541219,
+        "any_head_hit_rate": 1.0,
+        "queries": 279
+      },
+      "27": {
+        "head_hit_rate": 0.8019713261648745,
+        "chunk_recall": 0.7952508960573477,
+        "any_head_hit_rate": 1.0,
+        "queries": 279
+      }
+    },
+    "ruler_mkmq": {
+      "3": {
+        "head_hit_rate": 0.6986607142857143,
+        "chunk_recall": 0.5053013392857143,
+        "any_head_hit_rate": 0.9709821428571429,
+        "queries": 448
+      },
+      "7": {
+        "head_hit_rate": 0.8889508928571429,
+        "chunk_recall": 0.7301897321428571,
+        "any_head_hit_rate": 1.0,
+        "queries": 448
+      },
+      "11": {
+        "head_hit_rate": 0.9202008928571429,
+        "chunk_recall": 0.7770647321428571,
+        "any_head_hit_rate": 1.0,
+        "queries": 448
+      },
+      "15": {
+        "head_hit_rate": 0.7924107142857143,
+        "chunk_recall": 0.6334635416666667,
+        "any_head_hit_rate": 0.9732142857142857,
+        "queries": 448
+      },
+      "19": {
+        "head_hit_rate": 0.9860491071428571,
+        "chunk_recall": 0.9488467261904762,
+        "any_head_hit_rate": 1.0,
+        "queries": 448
+      },
+      "23": {
+        "head_hit_rate": 0.9123883928571429,
+        "chunk_recall": 0.8424479166666666,
+        "any_head_hit_rate": 1.0,
+        "queries": 448
+      },
+      "27": {
+        "head_hit_rate": 0.85546875,
+        "chunk_recall": 0.7936197916666667,
+        "any_head_hit_rate": 1.0,
+        "queries": 448
+      }
+    },
+    "ruler_vt": {
+      "3": {
+        "head_hit_rate": 0.7774234693877551,
+        "chunk_recall": 0.4455250850340137,
+        "any_head_hit_rate": 0.9923469387755102,
+        "queries": 392
+      },
+      "7": {
+        "head_hit_rate": 0.9126275510204082,
+        "chunk_recall": 0.6682079081632653,
+        "any_head_hit_rate": 1.0,
+        "queries": 392
+      },
+      "11": {
+        "head_hit_rate": 0.8698979591836735,
+        "chunk_recall": 0.5098958333333332,
+        "any_head_hit_rate": 0.9897959183673469,
+        "queries": 392
+      },
+      "15": {
+        "head_hit_rate": 0.7538265306122449,
+        "chunk_recall": 0.4357993197278911,
+        "any_head_hit_rate": 0.9540816326530612,
+        "queries": 392
+      },
+      "19": {
+        "head_hit_rate": 0.9247448979591837,
+        "chunk_recall": 0.6932929421768707,
+        "any_head_hit_rate": 1.0,
+        "queries": 392
+      },
+      "23": {
+        "head_hit_rate": 0.9336734693877551,
+        "chunk_recall": 0.591028911564626,
+        "any_head_hit_rate": 1.0,
+        "queries": 392
+      },
+      "27": {
+        "head_hit_rate": 0.8801020408163265,
+        "chunk_recall": 0.7464604591836733,
+        "any_head_hit_rate": 1.0,
+        "queries": 392
+      }
+    }
+  },
+  "carry": {
+    "ruler_sn": {
+      "3": {
+        "hit": {
+          "n": 269,
+          "cos_at_route": 0.5339082245711501,
+          "cos_after_swa": 0.5089798837789372,
+          "drop": 0.024928340792212844
+        },
+        "miss": {
+          "n": 10,
+          "cos_at_route": 0.5839962065219879,
+          "cos_after_swa": 0.492637500166893,
+          "drop": 0.09135870635509491
+        },
+        "far_hit": {
+          "n": 233,
+          "cos_at_route": 0.5351290638866343,
+          "cos_after_swa": 0.5014952139793036,
+          "drop": 0.03363384990733065
+        },
+        "far_miss": {
+          "n": 10,
+          "cos_at_route": 0.5839962065219879,
+          "cos_after_swa": 0.492637500166893,
+          "drop": 0.09135870635509491
+        }
+      },
+      "7": {
+        "hit": {
+          "n": 273,
+          "cos_at_route": 0.5070124435555804,
+          "cos_after_swa": 0.5531121951974792,
+          "drop": -0.046099751641898834
+        },
+        "miss": {
+          "n": 6,
+          "cos_at_route": 0.4655153155326843,
+          "cos_after_swa": 0.5071826428174973,
+          "drop": -0.04166732728481293
+        },
+        "far_hit": {
+          "n": 237,
+          "cos_at_route": 0.4995525572370376,
+          "cos_after_swa": 0.5380117411603405,
+          "drop": -0.03845918392330283
+        },
+        "far_miss": {
+          "n": 6,
+          "cos_at_route": 0.4655153155326843,
+          "cos_after_swa": 0.5071826428174973,
+          "drop": -0.04166732728481293
+        }
+      },
+      "11": {
+        "hit": {
+          "n": 279,
+          "cos_at_route": 0.5546174856924242,
+          "cos_after_swa": 0.5515931997461558,
+          "drop": 0.003024285946268357
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 243,
+          "cos_at_route": 0.5439781377344955,
+          "cos_after_swa": 0.5403114007824242,
+          "drop": 0.0036667369520713144
+        },
+        "far_miss": null
+      },
+      "15": {
+        "hit": {
+          "n": 218,
+          "cos_at_route": 0.614381465889992,
+          "cos_after_swa": 0.534802310373805,
+          "drop": 0.079579155516187
+        },
+        "miss": {
+          "n": 61,
+          "cos_at_route": 0.5685441513530544,
+          "cos_after_swa": 0.45520078012200654,
+          "drop": 0.11334337123104782
+        },
+        "far_hit": {
+          "n": 185,
+          "cos_at_route": 0.604917243364695,
+          "cos_after_swa": 0.5163765733306472,
+          "drop": 0.08854067003404775
+        },
+        "far_miss": {
+          "n": 58,
+          "cos_at_route": 0.5661611865306723,
+          "cos_after_swa": 0.45267455382593746,
+          "drop": 0.1134866327047348
+        }
+      },
+      "19": {
+        "hit": {
+          "n": 279,
+          "cos_at_route": 0.603706661091056,
+          "cos_after_swa": 0.579115177354505,
+          "drop": 0.024591483736550956
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 243,
+          "cos_at_route": 0.5924542023811812,
+          "cos_after_swa": 0.568694955036964,
+          "drop": 0.023759247344217194
+        },
+        "far_miss": null
+      },
+      "23": {
+        "hit": {
+          "n": 279,
+          "cos_at_route": 0.6649929432458775,
+          "cos_after_swa": 0.6959460087147238,
+          "drop": -0.03095306546884624
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 243,
+          "cos_at_route": 0.6588557308593405,
+          "cos_after_swa": 0.6872929602002902,
+          "drop": -0.02843722934094972
+        },
+        "far_miss": null
+      }
+    },
+    "ruler_mkmq": {
+      "3": {
+        "hit": {
+          "n": 435,
+          "cos_at_route": 0.5524813571880604,
+          "cos_after_swa": 0.5446570007965482,
+          "drop": 0.007824356391512133
+        },
+        "miss": {
+          "n": 13,
+          "cos_at_route": 0.553009957075119,
+          "cos_after_swa": 0.5189972221851349,
+          "drop": 0.03401273488998413
+        },
+        "far_hit": {
+          "n": 351,
+          "cos_at_route": 0.5508358517603317,
+          "cos_after_swa": 0.5359183425916906,
+          "drop": 0.014917509168641097
+        },
+        "far_miss": {
+          "n": 13,
+          "cos_at_route": 0.553009957075119,
+          "cos_after_swa": 0.5189972221851349,
+          "drop": 0.03401273488998413
+        }
+      },
+      "7": {
+        "hit": {
+          "n": 448,
+          "cos_at_route": 0.5367690577570882,
+          "cos_after_swa": 0.5191813089352634,
+          "drop": 0.01758774882182479
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 364,
+          "cos_at_route": 0.5300489821276821,
+          "cos_after_swa": 0.5074745274998329,
+          "drop": 0.02257445462784924
+        },
+        "far_miss": null
+      },
+      "11": {
+        "hit": {
+          "n": 448,
+          "cos_at_route": 0.5391659441270998,
+          "cos_after_swa": 0.5808233667298087,
+          "drop": -0.04165742260270888
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 364,
+          "cos_at_route": 0.5299038458001483,
+          "cos_after_swa": 0.5726514626499061,
+          "drop": -0.04274761684975781
+        },
+        "far_miss": null
+      },
+      "15": {
+        "hit": {
+          "n": 436,
+          "cos_at_route": 0.6079574230067227,
+          "cos_after_swa": 0.5396558384692997,
+          "drop": 0.06830158453742308
+        },
+        "miss": {
+          "n": 12,
+          "cos_at_route": 0.526524173716704,
+          "cos_after_swa": 0.4665739635626475,
+          "drop": 0.059950210154056494
+        },
+        "far_hit": {
+          "n": 352,
+          "cos_at_route": 0.6001581348140131,
+          "cos_after_swa": 0.527483709749173,
+          "drop": 0.07267442506484012
+        },
+        "far_miss": {
+          "n": 12,
+          "cos_at_route": 0.526524173716704,
+          "cos_after_swa": 0.4665739635626475,
+          "drop": 0.059950210154056494
+        }
+      },
+      "19": {
+        "hit": {
+          "n": 448,
+          "cos_at_route": 0.6132083967594164,
+          "cos_after_swa": 0.6453783699710455,
+          "drop": -0.032169973211629066
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 364,
+          "cos_at_route": 0.6073180178364554,
+          "cos_after_swa": 0.6437839862409529,
+          "drop": -0.03646596840449745
+        },
+        "far_miss": null
+      },
+      "23": {
+        "hit": {
+          "n": 448,
+          "cos_at_route": 0.7453748042296086,
+          "cos_after_swa": 0.7493600345083645,
+          "drop": -0.003985230278755969
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 364,
+          "cos_at_route": 0.7491444331276548,
+          "cos_after_swa": 0.7472496243951084,
+          "drop": 0.001894808732546327
+        },
+        "far_miss": null
+      }
+    },
+    "ruler_vt": {
+      "3": {
+        "hit": {
+          "n": 389,
+          "cos_at_route": 0.48218669391842917,
+          "cos_after_swa": 0.44991195240180104,
+          "drop": 0.032274741516628125
+        },
+        "miss": {
+          "n": 3,
+          "cos_at_route": 0.5418252944946289,
+          "cos_after_swa": 0.4269997278849284,
+          "drop": 0.1148255666097005
+        },
+        "far_hit": {
+          "n": 281,
+          "cos_at_route": 0.48191862163594607,
+          "cos_after_swa": 0.4396741435833249,
+          "drop": 0.04224447805262116
+        },
+        "far_miss": {
+          "n": 3,
+          "cos_at_route": 0.5418252944946289,
+          "cos_after_swa": 0.4269997278849284,
+          "drop": 0.1148255666097005
+        }
+      },
+      "7": {
+        "hit": {
+          "n": 392,
+          "cos_at_route": 0.463382002650475,
+          "cos_after_swa": 0.4726252322446327,
+          "drop": -0.009243229594157687
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 284,
+          "cos_at_route": 0.45189238539044285,
+          "cos_after_swa": 0.45755769942008273,
+          "drop": -0.0056653140296398785
+        },
+        "far_miss": null
+      },
+      "11": {
+        "hit": {
+          "n": 388,
+          "cos_at_route": 0.49994349141710814,
+          "cos_after_swa": 0.5422228355843997,
+          "drop": -0.04227934416729151
+        },
+        "miss": {
+          "n": 4,
+          "cos_at_route": 0.45447947084903717,
+          "cos_after_swa": 0.5019035488367081,
+          "drop": -0.0474240779876709
+        },
+        "far_hit": {
+          "n": 280,
+          "cos_at_route": 0.4873323007353714,
+          "cos_after_swa": 0.5334336565009186,
+          "drop": -0.046101355765547136
+        },
+        "far_miss": {
+          "n": 4,
+          "cos_at_route": 0.45447947084903717,
+          "cos_after_swa": 0.5019035488367081,
+          "drop": -0.0474240779876709
+        }
+      },
+      "15": {
+        "hit": {
+          "n": 374,
+          "cos_at_route": 0.5959639082299196,
+          "cos_after_swa": 0.45556684531630043,
+          "drop": 0.1403970629136192
+        },
+        "miss": {
+          "n": 18,
+          "cos_at_route": 0.5643232531017728,
+          "cos_after_swa": 0.421302220887608,
+          "drop": 0.1430210322141648
+        },
+        "far_hit": {
+          "n": 271,
+          "cos_at_route": 0.5900775790214539,
+          "cos_after_swa": 0.45031697492757844,
+          "drop": 0.13976060409387542
+        },
+        "far_miss": {
+          "n": 13,
+          "cos_at_route": 0.553796818623176,
+          "cos_after_swa": 0.40873052982183605,
+          "drop": 0.14506628880133993
+        }
+      },
+      "19": {
+        "hit": {
+          "n": 392,
+          "cos_at_route": 0.5684159017947256,
+          "cos_after_swa": 0.5564406878333918,
+          "drop": 0.01197521396133372
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 284,
+          "cos_at_route": 0.5671623380671085,
+          "cos_after_swa": 0.5587985126275412,
+          "drop": 0.008363825439567263
+        },
+        "far_miss": null
+      },
+      "23": {
+        "hit": {
+          "n": 392,
+          "cos_at_route": 0.6736055098626078,
+          "cos_after_swa": 0.7449951352817672,
+          "drop": -0.07138962541915939
+        },
+        "miss": null,
+        "far_hit": {
+          "n": 284,
+          "cos_at_route": 0.6772113222051674,
+          "cos_after_swa": 0.7413012043271267,
+          "drop": -0.06408988212195921
+        },
+        "far_miss": null
+      }
+    }
+  },
+  "transition": {
+    "ruler_sn": {
+      "3": {
+        "hit_stay": 265,
+        "hit_drop": 4,
+        "miss_gain": 8,
+        "miss_stay": 2,
+        "stay_given_hit": 0.9851301115241635,
+        "gain_given_miss": 0.8
+      },
+      "7": {
+        "hit_stay": 273,
+        "hit_drop": 0,
+        "miss_gain": 6,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": 1.0
+      },
+      "11": {
+        "hit_stay": 218,
+        "hit_drop": 61,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 0.7813620071684588,
+        "gain_given_miss": null
+      },
+      "15": {
+        "hit_stay": 218,
+        "hit_drop": 0,
+        "miss_gain": 61,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": 1.0
+      },
+      "19": {
+        "hit_stay": 279,
+        "hit_drop": 0,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": null
+      },
+      "23": {
+        "hit_stay": 279,
+        "hit_drop": 0,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": null
+      }
+    },
+    "ruler_mkmq": {
+      "3": {
+        "hit_stay": 435,
+        "hit_drop": 0,
+        "miss_gain": 13,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": 1.0
+      },
+      "7": {
+        "hit_stay": 448,
+        "hit_drop": 0,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": null
+      },
+      "11": {
+        "hit_stay": 436,
+        "hit_drop": 12,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 0.9732142857142857,
+        "gain_given_miss": null
+      },
+      "15": {
+        "hit_stay": 436,
+        "hit_drop": 0,
+        "miss_gain": 12,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": 1.0
+      },
+      "19": {
+        "hit_stay": 448,
+        "hit_drop": 0,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": null
+      },
+      "23": {
+        "hit_stay": 448,
+        "hit_drop": 0,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": null
+      }
+    },
+    "ruler_vt": {
+      "3": {
+        "hit_stay": 389,
+        "hit_drop": 0,
+        "miss_gain": 3,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": 1.0
+      },
+      "7": {
+        "hit_stay": 388,
+        "hit_drop": 4,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 0.9897959183673469,
+        "gain_given_miss": null
+      },
+      "11": {
+        "hit_stay": 370,
+        "hit_drop": 18,
+        "miss_gain": 4,
+        "miss_stay": 0,
+        "stay_given_hit": 0.9536082474226805,
+        "gain_given_miss": 1.0
+      },
+      "15": {
+        "hit_stay": 374,
+        "hit_drop": 0,
+        "miss_gain": 18,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": 1.0
+      },
+      "19": {
+        "hit_stay": 392,
+        "hit_drop": 0,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": null
+      },
+      "23": {
+        "hit_stay": 392,
+        "hit_drop": 0,
+        "miss_gain": 0,
+        "miss_stay": 0,
+        "stay_given_hit": 1.0,
+        "gain_given_miss": null
+      }
+    }
+  },
+  "distance": {
+    "ruler_sn": {
+      "beyond_swa": 243,
+      "inside_swa": 36,
+      "queries": 279
+    },
+    "ruler_mkmq": {
+      "beyond_swa": 364,
+      "inside_swa": 84,
+      "queries": 448
+    },
+    "ruler_vt": {
+      "beyond_swa": 284,
+      "inside_swa": 108,
+      "queries": 392
+    }
+  }
+}

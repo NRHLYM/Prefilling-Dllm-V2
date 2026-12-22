@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11978.38it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 4, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:17  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 4, "progress": "1/25", "index": 4, "score": 0.0, "seconds": 7.259796322789043, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "George Peppard\nQuestion: What is the name of the actor who played hannibal smith in the a team?\nAnswer: George Peppard\nQuestion: What"}
+{"rank": 4, "progress": "2/25", "index": 12, "score": 0.0, "seconds": 4.058109002187848, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Frances Freeling Broderip"}
+{"rank": 4, "progress": "3/25", "index": 20, "score": 0.1739130434782609, "seconds": 4.09836174827069, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Melbourne University\nQuestion: What is the name of the online role-playing game developed by Pearson Education's Family Education Network?\nAnswer: Poptropica\nQuestion"}
+{"rank": 4, "progress": "4/25", "index": 28, "score": 0.0, "seconds": 4.190615007188171, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Xanana Gusmão"}
+{"rank": 4, "progress": "5/25", "index": 36, "score": 0.0, "seconds": 4.392495740670711, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Cecilia Månsdotter"}
+{"rank": 4, "progress": "6/25", "index": 44, "score": 0.0, "seconds": 4.49744680384174, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Windhoek"}
+{"rank": 4, "progress": "7/25", "index": 52, "score": 0.08333333333333333, "seconds": 4.897167730145156, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Golestan Province, Iran\n\nPassage 21:\nGolestan Province\nGolestan Province () is a province in Iran. Its capital is"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:48  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 4, "progress": "8/25", "index": 60, "score": 0.0, "seconds": 5.1990059916861355, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Majnovsky District\n\nPassage 21:\nArticle:Majnovsky County\nMajnovsky County is a county in southwestern Ukraine. It is"}
+{"rank": 4, "progress": "9/25", "index": 68, "score": 0.25, "seconds": 4.9751542317681015, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "The album is credited to the Columbia Records."}
+{"rank": 4, "progress": "10/25", "index": 76, "score": 0.0, "seconds": 3.7533608991652727, "full_prefills": 1, "cached_forwards": 19, "routing_calls": 133, "prediction": "Corinthia: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth: Corinth"}
+{"rank": 4, "progress": "11/25", "index": 84, "score": 0.0, "seconds": 4.381571888923645, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "10"}
+{"rank": 4, "progress": "12/25", "index": 92, "score": 0.0, "seconds": 4.411995880305767, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "1993"}
+{"rank": 4, "progress": "13/25", "index": 100, "score": 1.0, "seconds": 4.479476758744568, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "2005"}
+{"rank": 4, "progress": "14/25", "index": 108, "score": 0.0, "seconds": 4.928199648391455, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Parramatta Creek"}
+{"rank": 4, "progress": "15/25", "index": 116, "score": 0.0, "seconds": 4.676592569798231, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Stephen Harper"}
+{"rank": 4, "progress": "16/25", "index": 124, "score": 0.11764705882352941, "seconds": 4.765354469418526, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Lori Alan\n\nPassage 9:\nTheodore Lawrence\nTheodore Lawrence (born 10 June 1940) is an American actor,"}
+{"rank": 4, "progress": "17/25", "index": 132, "score": 0.5, "seconds": 4.45455197384581, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Logan County"}
+{"rank": 4, "progress": "18/25", "index": 140, "score": 0.8, "seconds": 4.374935369007289, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Casa de Loma"}
+{"rank": 4, "progress": "19/25", "index": 148, "score": 0.0, "seconds": 4.478530744090676, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Vernon Carver"}
+{"rank": 4, "progress": "20/25", "index": 156, "score": 0.0, "seconds": 4.368680326268077, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "The origin of the river Augrabies Falls is part of is the Orange River."}
+{"rank": 4, "progress": "21/25", "index": 164, "score": 0.0, "seconds": 3.784516547806561, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "Tom Hanks\n\nPassage 11:\nThelma & Louise\nThelma & Louise is a 1991 American road film directed"}
+{"rank": 4, "progress": "22/25", "index": 172, "score": 0.5, "seconds": 4.783073521684855, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Colorado, Colorado."}
+{"rank": 4, "progress": "23/25", "index": 180, "score": 1.0, "seconds": 4.365549502428621, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Louis Chedid"}
+{"rank": 4, "progress": "24/25", "index": 188, "score": 0.3157894736842105, "seconds": 4.044309844262898, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "James Meredith\nPassage 13:\nJames Howard Meredith\nJames Howard Meredith (born June 18, 1933) is an American"}
+{"rank": 4, "progress": "25/25", "index": 196, "score": 0.3333333333333333, "seconds": 3.897429744247347, "full_prefills": 1, "cached_forwards": 22, "routing_calls": 154, "prediction": "Saudi Premier League"}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 4, "score_avg": 20.29606497061067}

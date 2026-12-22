@@ -1,0 +1,43 @@
+STOPPER_START 2026-12-02T08:22:29+00:00
+CHECKPOINT_READY 2026-12-02T09:38:50+00:00
+KILL [19206, 19275, 19276, 19277, 19278, 19279, 19280, 19281, 19282]
+KILL_DONE []
+STOPPED 2026-12-02T09:38:58+00:00
+EVAL_START 2026-12-02T09:38:58+00:00
+torch 2.8.0+cu128
+/usr/local/lib/python3.10/dist-packages/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+torch_after_pip 2.8.0+cu128
+imports_ok
+RULER_PREPARE 2026-12-02T09:40:21+00:00
+RULER_PREPARE_FAIL
+Requirement already satisfied: nltk in /usr/local/lib/python3.10/dist-packages (3.10.4)
+Requirement already satisfied: wonderwords in /usr/local/lib/python3.10/dist-packages (3.0.1)
+Requirement already satisfied: pyyaml in /usr/lib/python3/dist-packages (5.4.1)
+Requirement already satisfied: tenacity in /usr/local/lib/python3.10/dist-packages (9.2.1)
+Requirement already satisfied: beautifulsoup4 in /usr/local/lib/python3.10/dist-packages (4.15.0)
+Requirement already satisfied: html2text in /usr/local/lib/python3.10/dist-packages (2025.4.15)
+Requirement already satisfied: joblib in /usr/local/lib/python3.10/dist-packages (from nltk) (1.6.0)
+Requirement already satisfied: tqdm in /usr/local/lib/python3.10/dist-packages (from nltk) (4.70.1)
+Requirement already satisfied: click in /usr/local/lib/python3.10/dist-packages (from nltk) (8.5.1)
+Requirement already satisfied: defusedxml in /usr/local/lib/python3.10/dist-packages (from nltk) (0.7.1)
+Requirement already satisfied: regex>=2021.8.3 in /usr/local/lib/python3.10/dist-packages (from nltk) (2026.9.29)
+Requirement already satisfied: typing-extensions>=4.0.0 in /usr/local/lib/python3.10/dist-packages (from beautifulsoup4) (4.16.0)
+Requirement already satisfied: soupsieve>=1.6.1 in /usr/local/lib/python3.10/dist-packages (from beautifulsoup4) (2.10)
+Requirement already satisfied: cloudpickle>=3.0 in /usr/local/lib/python3.10/dist-packages (from joblib->nltk) (3.1.3)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Traceback (most recent call last):
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 820, in <module>
+    main()
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 802, in main
+    prepare_split(args)
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 252, in prepare_split
+    install_probe_yaml(ruler)
+  File "/Data/prefilling-dllm/train/scripts/from_dense16k/eval_ruler.py", line 200, in install_probe_yaml
+    extra = yaml.safe_load(overlay_path.read_text())
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/Data/prefilling-dllm/train/scripts/from_dense16k/ruler_probes.yaml'
+EVAL_EXIT 1 2026-12-02T09:40:23+00:00

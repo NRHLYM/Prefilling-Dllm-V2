@@ -1,0 +1,23 @@
+{
+  "cache_mode": "native_route_compact_gqa",
+  "examples": 150,
+  "fallback_max": 0,
+  "mean_cached_forwards": 45.4,
+  "mean_full_prefills": 2.0,
+  "mean_recomputed_tokens": 34266.2,
+  "mean_routing_calls": 317.8,
+  "mean_seconds": 11.069395020110532,
+  "metric": "qa_f1",
+  "model_variant": "dream_route_mask_fastdllm_v1_16384",
+  "p50_seconds": 11.12469572131522,
+  "p95_seconds": 12.77898961203173,
+  "peak_memory_bytes_max": 24480271360,
+  "qa_f1": 33.309013217387694,
+  "score_avg": 33.309013217387694,
+  "task": "multifieldqa_en",
+  "truncation_modes": {
+    "head_tail": 1,
+    "none": 149
+  },
+  "wall_seconds_estimate": 215.60138022340834
+}

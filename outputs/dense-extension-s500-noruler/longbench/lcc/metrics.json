@@ -1,0 +1,23 @@
+{
+  "cache_mode": "dense_fullwindow_fa_swa",
+  "examples": 500,
+  "fallback_max": 0,
+  "mean_cached_forwards": 61.556,
+  "mean_full_prefills": 2.0,
+  "mean_recomputed_tokens": 34799.348,
+  "mean_routing_calls": 0.0,
+  "mean_seconds": 37.0333940129783,
+  "metric": "code_similarity",
+  "model_variant": "dream_dense_dolmaruler_sync_s1000_fastdllm_v1_16384",
+  "p50_seconds": 37.244044029619545,
+  "p95_seconds": 37.370430159545506,
+  "peak_memory_bytes_max": 22325893120,
+  "qa_f1": 20.201999999999995,
+  "score_avg": 20.201999999999995,
+  "task": "lcc",
+  "truncation_modes": {
+    "head_tail": 5,
+    "none": 495
+  },
+  "wall_seconds_estimate": 2346.5726956883445
+}

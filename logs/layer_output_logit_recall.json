@@ -1,0 +1,47 @@
+[
+  {
+    "task": "ruler_sn",
+    "final_output_logit": {
+      "hit_rate": 0.5770609318996416,
+      "chunk_recall": 0.5609318996415771,
+      "queries": 279,
+      "units": 279
+    },
+    "layer27_summary": {
+      "hit_rate": 0.8019713261648745,
+      "chunk_recall": 0.7952508960573477,
+      "queries": 279,
+      "units": 1116
+    }
+  },
+  {
+    "task": "ruler_mkmq",
+    "final_output_logit": {
+      "hit_rate": 0.9620535714285714,
+      "chunk_recall": 0.953125,
+      "queries": 448,
+      "units": 448
+    },
+    "layer27_summary": {
+      "hit_rate": 0.85546875,
+      "chunk_recall": 0.7936197916666667,
+      "queries": 448,
+      "units": 1792
+    }
+  },
+  {
+    "task": "ruler_vt",
+    "final_output_logit": {
+      "hit_rate": 0.6352040816326531,
+      "chunk_recall": 0.19277210884353738,
+      "queries": 392,
+      "units": 392
+    },
+    "layer27_summary": {
+      "hit_rate": 0.8801020408163265,
+      "chunk_recall": 0.7464604591836733,
+      "queries": 392,
+      "units": 1568
+    }
+  }
+]

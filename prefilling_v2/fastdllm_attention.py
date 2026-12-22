@@ -200,6 +200,30 @@ def cached_attention_forward(
             refreshed_chunks=affected_chunks.clone(), routing_calls=1,
         )
 
+    if attention.__class__.__name__ == "DenseDreamAttentionAdapter":
+        if affected_chunks.numel():
+            raise ValueError("dense layers do not refresh landmarks")
+        source = attention.source_attn
+        groups = int(getattr(
+            source,
+            "num_key_value_groups",
+            source.num_heads // source.num_key_value_heads,
+        ))
+        hidden_size = int(getattr(source, "hidden_size", source.num_heads * source.head_dim))
+        query = q.transpose(1, 2)
+        key = cache.key.transpose(1, 2).repeat_interleave(groups, dim=1)
+        value = cache.value.transpose(1, 2).repeat_interleave(groups, dim=1)
+        allow = cache.key_valid[:, None, None, :]
+        attended = torch.nn.functional.scaled_dot_product_attention(
+            query, key, value, attn_mask=allow
+        )
+        dense_output = attended.transpose(1, 2).reshape(1, query_len, hidden_size)
+        return source.o_proj(dense_output), CachedAttentionStats(
+            updated_positions=kv_update_positions.clone(),
+            refreshed_chunks=affected_chunks.clone(),
+            routing_calls=0,
+        )
+
     local_output, local_lse = cached_local_attention(
         q,
         cache.key,

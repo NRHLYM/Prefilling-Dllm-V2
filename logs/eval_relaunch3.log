@@ -1,0 +1,28 @@
+EVAL_START 2026-12-02T09:43:36+00:00
+killed hold 23667
+killed hold 23668
+killed hold 23669
+killed hold 23670
+killed hold 23671
+killed hold 23672
+killed hold 23673
+killed hold 23674
+torch 2.8.0+cu128
+/usr/local/lib/python3.10/dist-packages/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+torch_after_pip 2.8.0+cu128
+imports_ok
+RULER_PREPARE 2026-12-02T09:43:40+00:00
+torch_after_prepare 2.8.0+cu128
+RULER_EVAL ruler_sn 16384 2026-12-02T09:47:16+00:00
+OK ruler-ruler_sn-16384
+RULER_SCORE ruler_sn 16384 {"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 48.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER_EVAL ruler_mkmq 16384 2026-12-02T09:49:22+00:00
+OK ruler-ruler_mkmq-16384
+RULER_SCORE ruler_mkmq 16384 {"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 23.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER_EVAL ruler_vt 16384 2026-12-02T09:51:14+00:00
+OK ruler-ruler_vt-16384
+RULER_SCORE ruler_vt 16384 {"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER_EVAL ruler_sn 32768 2026-12-02T09:52:56+00:00
+FAIL ruler-ruler_sn-32768
+EVAL_EXIT 1 2026-12-02T09:53:07+00:00

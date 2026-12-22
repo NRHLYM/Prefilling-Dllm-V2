@@ -1,0 +1,154 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 4883.46it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+{"task": "ruler_sn", "sample": 0, "output_hit": 7, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 1, "output_hit": 8, "output_n": 9, "summary_hit": 36, "summary_n": 36}
+{"task": "ruler_sn", "sample": 2, "output_hit": 3, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 3, "output_hit": 5, "output_n": 9, "summary_hit": 28, "summary_n": 36}
+{"task": "ruler_sn", "sample": 4, "output_hit": 5, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 5, "output_hit": 5, "output_n": 9, "summary_hit": 36, "summary_n": 36}
+{"task": "ruler_sn", "sample": 6, "output_hit": 0, "output_n": 0, "summary_hit": 0, "summary_n": 0}
+{"task": "ruler_sn", "sample": 7, "output_hit": 7, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 8, "output_hit": 6, "output_n": 9, "summary_hit": 31, "summary_n": 36}
+{"task": "ruler_sn", "sample": 9, "output_hit": 6, "output_n": 9, "summary_hit": 30, "summary_n": 36}
+{"task": "ruler_sn", "sample": 10, "output_hit": 4, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 11, "output_hit": 5, "output_n": 9, "summary_hit": 34, "summary_n": 36}
+{"task": "ruler_sn", "sample": 12, "output_hit": 4, "output_n": 9, "summary_hit": 29, "summary_n": 36}
+{"task": "ruler_sn", "sample": 13, "output_hit": 3, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 14, "output_hit": 2, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 15, "output_hit": 8, "output_n": 9, "summary_hit": 35, "summary_n": 36}
+{"task": "ruler_sn", "sample": 16, "output_hit": 8, "output_n": 9, "summary_hit": 33, "summary_n": 36}
+{"task": "ruler_sn", "sample": 17, "output_hit": 3, "output_n": 9, "summary_hit": 29, "summary_n": 36}
+{"task": "ruler_sn", "sample": 18, "output_hit": 4, "output_n": 9, "summary_hit": 26, "summary_n": 36}
+{"task": "ruler_sn", "sample": 19, "output_hit": 4, "output_n": 9, "summary_hit": 29, "summary_n": 36}
+{"task": "ruler_sn", "sample": 20, "output_hit": 5, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 21, "output_hit": 4, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 22, "output_hit": 4, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 23, "output_hit": 8, "output_n": 9, "summary_hit": 28, "summary_n": 36}
+{"task": "ruler_sn", "sample": 24, "output_hit": 8, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 25, "output_hit": 3, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 26, "output_hit": 8, "output_n": 9, "summary_hit": 29, "summary_n": 36}
+{"task": "ruler_sn", "sample": 27, "output_hit": 4, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 28, "output_hit": 6, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 29, "output_hit": 5, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_sn", "sample": 30, "output_hit": 5, "output_n": 9, "summary_hit": 30, "summary_n": 36}
+{"task": "ruler_sn", "sample": 31, "output_hit": 4, "output_n": 9, "summary_hit": 27, "summary_n": 36}
+{"task": "ruler_mkmq", "sample": 0, "output_hit": 14, "output_n": 14, "summary_hit": 56, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 1, "output_hit": 13, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 2, "output_hit": 13, "output_n": 14, "summary_hit": 55, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 3, "output_hit": 14, "output_n": 14, "summary_hit": 43, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 4, "output_hit": 14, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 5, "output_hit": 13, "output_n": 14, "summary_hit": 56, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 6, "output_hit": 13, "output_n": 14, "summary_hit": 53, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 7, "output_hit": 14, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 8, "output_hit": 13, "output_n": 14, "summary_hit": 54, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 9, "output_hit": 14, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 10, "output_hit": 14, "output_n": 14, "summary_hit": 47, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 11, "output_hit": 14, "output_n": 14, "summary_hit": 43, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 12, "output_hit": 13, "output_n": 14, "summary_hit": 52, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 13, "output_hit": 14, "output_n": 14, "summary_hit": 50, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 14, "output_hit": 12, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 15, "output_hit": 14, "output_n": 14, "summary_hit": 46, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 16, "output_hit": 14, "output_n": 14, "summary_hit": 56, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 17, "output_hit": 14, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 18, "output_hit": 14, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 19, "output_hit": 14, "output_n": 14, "summary_hit": 45, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 20, "output_hit": 14, "output_n": 14, "summary_hit": 56, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 21, "output_hit": 14, "output_n": 14, "summary_hit": 44, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 22, "output_hit": 13, "output_n": 14, "summary_hit": 55, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 23, "output_hit": 13, "output_n": 14, "summary_hit": 42, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 24, "output_hit": 13, "output_n": 14, "summary_hit": 56, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 25, "output_hit": 13, "output_n": 14, "summary_hit": 45, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 26, "output_hit": 14, "output_n": 14, "summary_hit": 56, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 27, "output_hit": 14, "output_n": 14, "summary_hit": 45, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 28, "output_hit": 11, "output_n": 14, "summary_hit": 48, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 29, "output_hit": 14, "output_n": 14, "summary_hit": 43, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 30, "output_hit": 12, "output_n": 14, "summary_hit": 44, "summary_n": 56}
+{"task": "ruler_mkmq", "sample": 31, "output_hit": 14, "output_n": 14, "summary_hit": 49, "summary_n": 56}
+{"task": "ruler_vt", "sample": 0, "output_hit": 11, "output_n": 13, "summary_hit": 52, "summary_n": 52}
+{"task": "ruler_vt", "sample": 1, "output_hit": 10, "output_n": 11, "summary_hit": 35, "summary_n": 44}
+{"task": "ruler_vt", "sample": 2, "output_hit": 0, "output_n": 13, "summary_hit": 39, "summary_n": 52}
+{"task": "ruler_vt", "sample": 3, "output_hit": 11, "output_n": 13, "summary_hit": 45, "summary_n": 52}
+{"task": "ruler_vt", "sample": 4, "output_hit": 7, "output_n": 13, "summary_hit": 41, "summary_n": 52}
+{"task": "ruler_vt", "sample": 5, "output_hit": 9, "output_n": 10, "summary_hit": 33, "summary_n": 40}
+{"task": "ruler_vt", "sample": 6, "output_hit": 7, "output_n": 11, "summary_hit": 44, "summary_n": 44}
+{"task": "ruler_vt", "sample": 7, "output_hit": 12, "output_n": 13, "summary_hit": 45, "summary_n": 52}
+{"task": "ruler_vt", "sample": 8, "output_hit": 11, "output_n": 12, "summary_hit": 37, "summary_n": 48}
+{"task": "ruler_vt", "sample": 9, "output_hit": 11, "output_n": 12, "summary_hit": 38, "summary_n": 48}
+{"task": "ruler_vt", "sample": 10, "output_hit": 8, "output_n": 10, "summary_hit": 39, "summary_n": 40}
+{"task": "ruler_vt", "sample": 11, "output_hit": 6, "output_n": 12, "summary_hit": 44, "summary_n": 48}
+{"task": "ruler_vt", "sample": 12, "output_hit": 8, "output_n": 13, "summary_hit": 52, "summary_n": 52}
+{"task": "ruler_vt", "sample": 13, "output_hit": 4, "output_n": 12, "summary_hit": 37, "summary_n": 48}
+{"task": "ruler_vt", "sample": 14, "output_hit": 0, "output_n": 12, "summary_hit": 37, "summary_n": 48}
+{"task": "ruler_vt", "sample": 15, "output_hit": 11, "output_n": 12, "summary_hit": 40, "summary_n": 48}
+{"task": "ruler_vt", "sample": 16, "output_hit": 12, "output_n": 13, "summary_hit": 50, "summary_n": 52}
+{"task": "ruler_vt", "sample": 17, "output_hit": 12, "output_n": 13, "summary_hit": 51, "summary_n": 52}
+{"task": "ruler_vt", "sample": 18, "output_hit": 6, "output_n": 12, "summary_hit": 48, "summary_n": 48}
+{"task": "ruler_vt", "sample": 19, "output_hit": 4, "output_n": 12, "summary_hit": 48, "summary_n": 48}
+{"task": "ruler_vt", "sample": 20, "output_hit": 7, "output_n": 13, "summary_hit": 49, "summary_n": 52}
+{"task": "ruler_vt", "sample": 21, "output_hit": 8, "output_n": 14, "summary_hit": 55, "summary_n": 56}
+{"task": "ruler_vt", "sample": 22, "output_hit": 7, "output_n": 12, "summary_hit": 48, "summary_n": 48}
+{"task": "ruler_vt", "sample": 23, "output_hit": 8, "output_n": 10, "summary_hit": 36, "summary_n": 40}
+{"task": "ruler_vt", "sample": 24, "output_hit": 5, "output_n": 12, "summary_hit": 44, "summary_n": 48}
+{"task": "ruler_vt", "sample": 25, "output_hit": 8, "output_n": 12, "summary_hit": 38, "summary_n": 48}
+{"task": "ruler_vt", "sample": 26, "output_hit": 9, "output_n": 12, "summary_hit": 38, "summary_n": 48}
+{"task": "ruler_vt", "sample": 27, "output_hit": 2, "output_n": 11, "summary_hit": 44, "summary_n": 44}
+{"task": "ruler_vt", "sample": 28, "output_hit": 13, "output_n": 14, "summary_hit": 48, "summary_n": 56}
+{"task": "ruler_vt", "sample": 29, "output_hit": 4, "output_n": 13, "summary_hit": 39, "summary_n": 52}
+{"task": "ruler_vt", "sample": 30, "output_hit": 11, "output_n": 14, "summary_hit": 47, "summary_n": 56}
+{"task": "ruler_vt", "sample": 31, "output_hit": 7, "output_n": 13, "summary_hit": 39, "summary_n": 52}
+SUMMARY
+[
+  {
+    "task": "ruler_sn",
+    "final_output_logit": {
+      "hit_rate": 0.5770609318996416,
+      "chunk_recall": 0.5609318996415771,
+      "queries": 279,
+      "units": 279
+    },
+    "layer27_summary": {
+      "hit_rate": 0.8019713261648745,
+      "chunk_recall": 0.7952508960573477,
+      "queries": 279,
+      "units": 1116
+    }
+  },
+  {
+    "task": "ruler_mkmq",
+    "final_output_logit": {
+      "hit_rate": 0.9620535714285714,
+      "chunk_recall": 0.953125,
+      "queries": 448,
+      "units": 448
+    },
+    "layer27_summary": {
+      "hit_rate": 0.85546875,
+      "chunk_recall": 0.7936197916666667,
+      "queries": 448,
+      "units": 1792
+    }
+  },
+  {
+    "task": "ruler_vt",
+    "final_output_logit": {
+      "hit_rate": 0.6352040816326531,
+      "chunk_recall": 0.19277210884353738,
+      "queries": 392,
+      "units": 392
+    },
+    "layer27_summary": {
+      "hit_rate": 0.8801020408163265,
+      "chunk_recall": 0.7464604591836733,
+      "queries": 392,
+      "units": 1568
+    }
+  }
+]
+PROBE_EXIT:0
+HOLDS_RESTORED

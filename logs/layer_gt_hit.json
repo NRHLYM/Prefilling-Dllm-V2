@@ -1,0 +1,2092 @@
+{
+  "rows": [
+    {
+      "task": "ruler_sn",
+      "sample": 0,
+      "gold_chunks": [
+        32
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 10,
+          "units": 36,
+          "recall_sum": 10.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "7": {
+          "hits": 19,
+          "units": 36,
+          "recall_sum": 19.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "11": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 27.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "15": {
+          "hits": 6,
+          "units": 36,
+          "recall_sum": 6.0,
+          "any_head_hits": 4,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "19": {
+          "hits": 25,
+          "units": 36,
+          "recall_sum": 25.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "23": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 27.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "27": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 27.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        }
+      }
+    },
+    {
+      "task": "ruler_sn",
+      "sample": 1,
+      "gold_chunks": [
+        245
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 34,
+          "units": 36,
+          "recall_sum": 34.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "7": {
+          "hits": 33,
+          "units": 36,
+          "recall_sum": 33.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "11": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 36.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "15": {
+          "hits": 18,
+          "units": 36,
+          "recall_sum": 18.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "19": {
+          "hits": 28,
+          "units": 36,
+          "recall_sum": 28.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "23": {
+          "hits": 32,
+          "units": 36,
+          "recall_sum": 32.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "27": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 36.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        }
+      }
+    },
+    {
+      "task": "ruler_sn",
+      "sample": 2,
+      "gold_chunks": [
+        67
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 26,
+          "units": 36,
+          "recall_sum": 26.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "7": {
+          "hits": 29,
+          "units": 36,
+          "recall_sum": 29.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "11": {
+          "hits": 33,
+          "units": 36,
+          "recall_sum": 33.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "15": {
+          "hits": 11,
+          "units": 36,
+          "recall_sum": 11.0,
+          "any_head_hits": 7,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "19": {
+          "hits": 29,
+          "units": 36,
+          "recall_sum": 29.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "23": {
+          "hits": 28,
+          "units": 36,
+          "recall_sum": 28.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "27": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 27.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        }
+      }
+    },
+    {
+      "task": "ruler_sn",
+      "sample": 3,
+      "gold_chunks": [
+        180
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 24,
+          "units": 36,
+          "recall_sum": 24.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "7": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 27.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "11": {
+          "hits": 34,
+          "units": 36,
+          "recall_sum": 34.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "15": {
+          "hits": 9,
+          "units": 36,
+          "recall_sum": 9.0,
+          "any_head_hits": 6,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "19": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 27.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "23": {
+          "hits": 35,
+          "units": 36,
+          "recall_sum": 35.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "27": {
+          "hits": 28,
+          "units": 36,
+          "recall_sum": 28.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        }
+      }
+    },
+    {
+      "task": "ruler_sn",
+      "sample": 4,
+      "gold_chunks": [
+        70,
+        71
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 25,
+          "units": 36,
+          "recall_sum": 15.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 20,
+          "units": 36,
+          "recall_sum": 10.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 33,
+          "units": 36,
+          "recall_sum": 26.5,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 28,
+          "units": 36,
+          "recall_sum": 15.5,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 34,
+          "units": 36,
+          "recall_sum": 24.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 26.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 22.5,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_sn",
+      "sample": 5,
+      "gold_chunks": [
+        230
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 35,
+          "units": 36,
+          "recall_sum": 35.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "7": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 36.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "11": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 36.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "15": {
+          "hits": 31,
+          "units": 36,
+          "recall_sum": 31.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "19": {
+          "hits": 33,
+          "units": 36,
+          "recall_sum": 33.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "23": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 36.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        },
+        "27": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 36.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 1
+        }
+      }
+    },
+    {
+      "task": "ruler_sn",
+      "sample": 6,
+      "gold_chunks": [
+        251
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 0,
+          "units": 0,
+          "recall_sum": 0.0,
+          "any_head_hits": 0,
+          "queries": 0,
+          "gold_chunks": 1
+        },
+        "7": {
+          "hits": 0,
+          "units": 0,
+          "recall_sum": 0.0,
+          "any_head_hits": 0,
+          "queries": 0,
+          "gold_chunks": 1
+        },
+        "11": {
+          "hits": 0,
+          "units": 0,
+          "recall_sum": 0.0,
+          "any_head_hits": 0,
+          "queries": 0,
+          "gold_chunks": 1
+        },
+        "15": {
+          "hits": 0,
+          "units": 0,
+          "recall_sum": 0.0,
+          "any_head_hits": 0,
+          "queries": 0,
+          "gold_chunks": 1
+        },
+        "19": {
+          "hits": 0,
+          "units": 0,
+          "recall_sum": 0.0,
+          "any_head_hits": 0,
+          "queries": 0,
+          "gold_chunks": 1
+        },
+        "23": {
+          "hits": 0,
+          "units": 0,
+          "recall_sum": 0.0,
+          "any_head_hits": 0,
+          "queries": 0,
+          "gold_chunks": 1
+        },
+        "27": {
+          "hits": 0,
+          "units": 0,
+          "recall_sum": 0.0,
+          "any_head_hits": 0,
+          "queries": 0,
+          "gold_chunks": 1
+        }
+      }
+    },
+    {
+      "task": "ruler_sn",
+      "sample": 7,
+      "gold_chunks": [
+        69,
+        70
+      ],
+      "predictors": [
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 14,
+          "units": 36,
+          "recall_sum": 9.5,
+          "any_head_hits": 7,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 20,
+          "units": 36,
+          "recall_sum": 10.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 26,
+          "units": 36,
+          "recall_sum": 22.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 22,
+          "units": 36,
+          "recall_sum": 11.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 33,
+          "units": 36,
+          "recall_sum": 24.5,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 36,
+          "units": 36,
+          "recall_sum": 31.0,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 27,
+          "units": 36,
+          "recall_sum": 26.5,
+          "any_head_hits": 9,
+          "queries": 9,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 0,
+      "gold_chunks": [
+        62,
+        191
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 43,
+          "units": 56,
+          "recall_sum": 31.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 55,
+          "units": 56,
+          "recall_sum": 46.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 43.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 53.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 56.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 52.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 49.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 1,
+      "gold_chunks": [
+        124,
+        184
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 20,
+          "units": 56,
+          "recall_sum": 16.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 36,
+          "units": 56,
+          "recall_sum": 33.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 54,
+          "units": 56,
+          "recall_sum": 46.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 53,
+          "units": 56,
+          "recall_sum": 44.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 53.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 48,
+          "units": 56,
+          "recall_sum": 45.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 42,
+          "units": 56,
+          "recall_sum": 41.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 2,
+      "gold_chunks": [
+        152,
+        240
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 39,
+          "units": 56,
+          "recall_sum": 31.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 40.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 53,
+          "units": 56,
+          "recall_sum": 46.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 54,
+          "units": 56,
+          "recall_sum": 42.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 55.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 49.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 55,
+          "units": 56,
+          "recall_sum": 50.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 3,
+      "gold_chunks": [
+        1,
+        33,
+        34
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 21,
+          "units": 56,
+          "recall_sum": 11.666666666666666,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 3
+        },
+        "7": {
+          "hits": 42,
+          "units": 56,
+          "recall_sum": 23.666666666666668,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 3
+        },
+        "11": {
+          "hits": 46,
+          "units": 56,
+          "recall_sum": 27.333333333333332,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 3
+        },
+        "15": {
+          "hits": 25,
+          "units": 56,
+          "recall_sum": 11.333333333333334,
+          "any_head_hits": 13,
+          "queries": 14,
+          "gold_chunks": 3
+        },
+        "19": {
+          "hits": 52,
+          "units": 56,
+          "recall_sum": 38.00000000000001,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 3
+        },
+        "23": {
+          "hits": 42,
+          "units": 56,
+          "recall_sum": 39.666666666666664,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 3
+        },
+        "27": {
+          "hits": 43,
+          "units": 56,
+          "recall_sum": 33.66666666666667,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 3
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 4,
+      "gold_chunks": [
+        105,
+        171
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 42,
+          "units": 56,
+          "recall_sum": 30.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 43.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 42,
+          "units": 56,
+          "recall_sum": 40.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 43.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 56.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 54,
+          "units": 56,
+          "recall_sum": 51.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 42,
+          "units": 56,
+          "recall_sum": 42.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 5,
+      "gold_chunks": [
+        143,
+        240
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 21,
+          "units": 56,
+          "recall_sum": 18.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 39,
+          "units": 56,
+          "recall_sum": 36.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 49,
+          "units": 56,
+          "recall_sum": 44.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 48.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 56.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 55.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 48.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 6,
+      "gold_chunks": [
+        46,
+        204
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 46,
+          "units": 56,
+          "recall_sum": 42.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 54,
+          "units": 56,
+          "recall_sum": 48.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 50.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 55,
+          "units": 56,
+          "recall_sum": 40.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 56.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 50,
+          "units": 56,
+          "recall_sum": 47.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 53,
+          "units": 56,
+          "recall_sum": 50.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "sample": 7,
+      "gold_chunks": [
+        26,
+        96
+      ],
+      "predictors": [
+        16368,
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 28,
+          "units": 56,
+          "recall_sum": 19.5,
+          "any_head_hits": 12,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "7": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 43.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "11": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 46.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "15": {
+          "hits": 45,
+          "units": 56,
+          "recall_sum": 30.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "19": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 55.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "23": {
+          "hits": 56,
+          "units": 56,
+          "recall_sum": 51.5,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        },
+        "27": {
+          "hits": 42,
+          "units": 56,
+          "recall_sum": 42.0,
+          "any_head_hits": 14,
+          "queries": 14,
+          "gold_chunks": 2
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 0,
+      "gold_chunks": [
+        54,
+        193,
+        216
+      ],
+      "predictors": [
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 35.333333333333336,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "7": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 42.666666666666664,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "11": {
+          "hits": 51,
+          "units": 52,
+          "recall_sum": 28.99999999999999,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "15": {
+          "hits": 40,
+          "units": 52,
+          "recall_sum": 17.000000000000004,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "19": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 34.66666666666667,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "23": {
+          "hits": 51,
+          "units": 52,
+          "recall_sum": 29.66666666666667,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "27": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 40.33333333333333,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 1,
+      "gold_chunks": [
+        14,
+        61,
+        62,
+        159
+      ],
+      "predictors": [
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 24,
+          "units": 44,
+          "recall_sum": 7.75,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 4
+        },
+        "7": {
+          "hits": 31,
+          "units": 44,
+          "recall_sum": 14.5,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 4
+        },
+        "11": {
+          "hits": 34,
+          "units": 44,
+          "recall_sum": 18.5,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 4
+        },
+        "15": {
+          "hits": 44,
+          "units": 44,
+          "recall_sum": 19.5,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 4
+        },
+        "19": {
+          "hits": 41,
+          "units": 44,
+          "recall_sum": 26.5,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 4
+        },
+        "23": {
+          "hits": 42,
+          "units": 44,
+          "recall_sum": 22.5,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 4
+        },
+        "27": {
+          "hits": 35,
+          "units": 44,
+          "recall_sum": 28.5,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 4
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 2,
+      "gold_chunks": [
+        44,
+        203,
+        252
+      ],
+      "predictors": [
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 29,
+          "units": 52,
+          "recall_sum": 23.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "7": {
+          "hits": 38,
+          "units": 52,
+          "recall_sum": 36.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "11": {
+          "hits": 50,
+          "units": 52,
+          "recall_sum": 39.0,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "15": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 48.0,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "19": {
+          "hits": 50,
+          "units": 52,
+          "recall_sum": 44.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "23": {
+          "hits": 51,
+          "units": 52,
+          "recall_sum": 39.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        },
+        "27": {
+          "hits": 39,
+          "units": 52,
+          "recall_sum": 38.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 3
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 3,
+      "gold_chunks": [
+        17,
+        18,
+        176,
+        177,
+        182
+      ],
+      "predictors": [
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 46,
+          "units": 52,
+          "recall_sum": 17.599999999999998,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 5
+        },
+        "7": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 32.6,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 5
+        },
+        "11": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 31.599999999999998,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 5
+        },
+        "15": {
+          "hits": 50,
+          "units": 52,
+          "recall_sum": 29.799999999999994,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 5
+        },
+        "19": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 39.80000000000001,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 5
+        },
+        "23": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 26.999999999999996,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 5
+        },
+        "27": {
+          "hits": 45,
+          "units": 52,
+          "recall_sum": 34.0,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 5
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 4,
+      "gold_chunks": [
+        1,
+        2,
+        137,
+        207
+      ],
+      "predictors": [
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 42,
+          "units": 52,
+          "recall_sum": 18.25,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "7": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 35.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "11": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 32.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "15": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 34.25,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "19": {
+          "hits": 51,
+          "units": 52,
+          "recall_sum": 37.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "23": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 35.75,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "27": {
+          "hits": 41,
+          "units": 52,
+          "recall_sum": 38.75,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 5,
+      "gold_chunks": [
+        86,
+        168,
+        171
+      ],
+      "predictors": [
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 35,
+          "units": 40,
+          "recall_sum": 22.666666666666664,
+          "any_head_hits": 10,
+          "queries": 10,
+          "gold_chunks": 3
+        },
+        "7": {
+          "hits": 40,
+          "units": 40,
+          "recall_sum": 34.66666666666667,
+          "any_head_hits": 10,
+          "queries": 10,
+          "gold_chunks": 3
+        },
+        "11": {
+          "hits": 28,
+          "units": 40,
+          "recall_sum": 19.999999999999996,
+          "any_head_hits": 10,
+          "queries": 10,
+          "gold_chunks": 3
+        },
+        "15": {
+          "hits": 16,
+          "units": 40,
+          "recall_sum": 12.0,
+          "any_head_hits": 8,
+          "queries": 10,
+          "gold_chunks": 3
+        },
+        "19": {
+          "hits": 35,
+          "units": 40,
+          "recall_sum": 29.333333333333336,
+          "any_head_hits": 10,
+          "queries": 10,
+          "gold_chunks": 3
+        },
+        "23": {
+          "hits": 34,
+          "units": 40,
+          "recall_sum": 24.333333333333343,
+          "any_head_hits": 10,
+          "queries": 10,
+          "gold_chunks": 3
+        },
+        "27": {
+          "hits": 33,
+          "units": 40,
+          "recall_sum": 30.33333333333333,
+          "any_head_hits": 10,
+          "queries": 10,
+          "gold_chunks": 3
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 6,
+      "gold_chunks": [
+        176,
+        181,
+        182
+      ],
+      "predictors": [
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 32,
+          "units": 44,
+          "recall_sum": 24.66666666666667,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 3
+        },
+        "7": {
+          "hits": 42,
+          "units": 44,
+          "recall_sum": 34.333333333333336,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 3
+        },
+        "11": {
+          "hits": 36,
+          "units": 44,
+          "recall_sum": 20.333333333333332,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 3
+        },
+        "15": {
+          "hits": 23,
+          "units": 44,
+          "recall_sum": 13.66666666666667,
+          "any_head_hits": 9,
+          "queries": 11,
+          "gold_chunks": 3
+        },
+        "19": {
+          "hits": 35,
+          "units": 44,
+          "recall_sum": 30.666666666666668,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 3
+        },
+        "23": {
+          "hits": 44,
+          "units": 44,
+          "recall_sum": 31.66666666666667,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 3
+        },
+        "27": {
+          "hits": 44,
+          "units": 44,
+          "recall_sum": 37.333333333333336,
+          "any_head_hits": 11,
+          "queries": 11,
+          "gold_chunks": 3
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "sample": 7,
+      "gold_chunks": [
+        108,
+        109,
+        203,
+        221
+      ],
+      "predictors": [
+        16369,
+        16370,
+        16371,
+        16372,
+        16373,
+        16374,
+        16375,
+        16376,
+        16377,
+        16378,
+        16379,
+        16380,
+        16381
+      ],
+      "by_layer": {
+        "3": {
+          "hits": 44,
+          "units": 52,
+          "recall_sum": 27.0,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "7": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 36.25,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "11": {
+          "hits": 44,
+          "units": 52,
+          "recall_sum": 23.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "15": {
+          "hits": 43,
+          "units": 52,
+          "recall_sum": 24.25,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "19": {
+          "hits": 51,
+          "units": 52,
+          "recall_sum": 38.0,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "23": {
+          "hits": 52,
+          "units": 52,
+          "recall_sum": 26.5,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        },
+        "27": {
+          "hits": 45,
+          "units": 52,
+          "recall_sum": 38.25,
+          "any_head_hits": 13,
+          "queries": 13,
+          "gold_chunks": 4
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "task": "ruler_sn",
+      "samples": 8,
+      "by_layer": {
+        "3": {
+          "head_hit_rate": 0.6666666666666666,
+          "chunk_recall": 0.6091269841269841,
+          "any_head_hit_rate": 0.9682539682539683,
+          "units": 252,
+          "queries": 63
+        },
+        "7": {
+          "head_hit_rate": 0.7301587301587301,
+          "chunk_recall": 0.6507936507936508,
+          "any_head_hit_rate": 1.0,
+          "units": 252,
+          "queries": 63
+        },
+        "11": {
+          "head_hit_rate": 0.8928571428571429,
+          "chunk_recall": 0.8511904761904762,
+          "any_head_hit_rate": 1.0,
+          "units": 252,
+          "queries": 63
+        },
+        "15": {
+          "head_hit_rate": 0.49603174603174605,
+          "chunk_recall": 0.4027777777777778,
+          "any_head_hit_rate": 0.8412698412698413,
+          "units": 252,
+          "queries": 63
+        },
+        "19": {
+          "head_hit_rate": 0.8293650793650794,
+          "chunk_recall": 0.7559523809523809,
+          "any_head_hit_rate": 1.0,
+          "units": 252,
+          "queries": 63
+        },
+        "23": {
+          "head_hit_rate": 0.9126984126984127,
+          "chunk_recall": 0.8531746031746031,
+          "any_head_hit_rate": 1.0,
+          "units": 252,
+          "queries": 63
+        },
+        "27": {
+          "head_hit_rate": 0.8253968253968254,
+          "chunk_recall": 0.8055555555555556,
+          "any_head_hit_rate": 1.0,
+          "units": 252,
+          "queries": 63
+        }
+      }
+    },
+    {
+      "task": "ruler_mkmq",
+      "samples": 8,
+      "by_layer": {
+        "3": {
+          "head_hit_rate": 0.5803571428571429,
+          "chunk_recall": 0.44903273809523814,
+          "any_head_hit_rate": 0.9821428571428571,
+          "units": 448,
+          "queries": 112
+        },
+        "7": {
+          "head_hit_rate": 0.8794642857142857,
+          "chunk_recall": 0.7023809523809523,
+          "any_head_hit_rate": 1.0,
+          "units": 448,
+          "queries": 112
+        },
+        "11": {
+          "head_hit_rate": 0.9196428571428571,
+          "chunk_recall": 0.7663690476190477,
+          "any_head_hit_rate": 1.0,
+          "units": 448,
+          "queries": 112
+        },
+        "15": {
+          "head_hit_rate": 0.8928571428571429,
+          "chunk_recall": 0.699404761904762,
+          "any_head_hit_rate": 0.9910714285714286,
+          "units": 448,
+          "queries": 112
+        },
+        "19": {
+          "head_hit_rate": 0.9910714285714286,
+          "chunk_recall": 0.9508928571428571,
+          "any_head_hit_rate": 1.0,
+          "units": 448,
+          "queries": 112
+        },
+        "23": {
+          "head_hit_rate": 0.9330357142857143,
+          "chunk_recall": 0.8742559523809523,
+          "any_head_hit_rate": 1.0,
+          "units": 448,
+          "queries": 112
+        },
+        "27": {
+          "head_hit_rate": 0.8683035714285714,
+          "chunk_recall": 0.7972470238095238,
+          "any_head_hit_rate": 1.0,
+          "units": 448,
+          "queries": 112
+        }
+      }
+    },
+    {
+      "task": "ruler_vt",
+      "samples": 8,
+      "by_layer": {
+        "3": {
+          "head_hit_rate": 0.7835051546391752,
+          "chunk_recall": 0.4555841924398625,
+          "any_head_hit_rate": 1.0,
+          "units": 388,
+          "queries": 97
+        },
+        "7": {
+          "head_hit_rate": 0.9252577319587629,
+          "chunk_recall": 0.6881872852233677,
+          "any_head_hit_rate": 1.0,
+          "units": 388,
+          "queries": 97
+        },
+        "11": {
+          "head_hit_rate": 0.8943298969072165,
+          "chunk_recall": 0.5526632302405498,
+          "any_head_hit_rate": 1.0,
+          "units": 388,
+          "queries": 97
+        },
+        "15": {
+          "head_hit_rate": 0.8247422680412371,
+          "chunk_recall": 0.5115120274914089,
+          "any_head_hit_rate": 0.9587628865979382,
+          "units": 388,
+          "queries": 97
+        },
+        "19": {
+          "head_hit_rate": 0.9458762886597938,
+          "chunk_recall": 0.7241408934707905,
+          "any_head_hit_rate": 1.0,
+          "units": 388,
+          "queries": 97
+        },
+        "23": {
+          "head_hit_rate": 0.9742268041237113,
+          "chunk_recall": 0.6106099656357389,
+          "any_head_hit_rate": 1.0,
+          "units": 388,
+          "queries": 97
+        },
+        "27": {
+          "head_hit_rate": 0.8608247422680413,
+          "chunk_recall": 0.7371134020618557,
+          "any_head_hit_rate": 1.0,
+          "units": 388,
+          "queries": 97
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[Gloo] Rank 4 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank 0 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank [Gloo] Rank 2[Gloo] Rank 1 is connected to 3 is connected to 7 is connected to [Gloo] Rank 7 peer ranks. 7[Gloo] Rank [Gloo] Rank 5 peer ranks. Expected number of connected peer ranks is :  peer ranks. 67 is connected to Expected number of connected peer ranks is : 7Expected number of connected peer ranks is :  is connected to  is connected to 77
+777 peer ranks. 
+
+ peer ranks.  peer ranks. Expected number of connected peer ranks is : Expected number of connected peer ranks is : Expected number of connected peer ranks is : 777
+
+
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6373.84it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7488.84it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6472.90it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6607.01it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6096.69it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5690.18it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5727.71it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5624.08it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+rank=0 initialized_trainables=224 initialize_from=outputs/dense-extension-s500-noruler/step-125
+rank=0 dense_teacher_source=dense dense_teacher_weight=0 dense_teacher_queries=16 dense_teacher_rule=attn_mass detach_fusion_weights=False lmk_kl_ste=False lmk_ce_ste=False support_attn_kl_weight=0 support_attn_queries=16 support_attn_temperature=1.5 support_attn_detach_gate=False asymmetric_gate_ce=False balanced_view_ce=False force_remote_unit=False force_remote_oracle_route=False gate_bce_weight=0 gate_ce_force=False qcal_max_grad_norm=1 allchunk_st_queries=0 allchunk_st_temperature=1 allchunk_st_temperature_end=None allchunk_st_anneal=cosine
+rank=0 world_size=8 dataset_packs=790137 validation_packs=128 route_layers=[3, 7, 11, 15, 19, 23, 27] local_layers=21 dsa_layers=[] dense_layers=0 attention_mode=route backend=kernel_bidir dsa_semantics=n/a fallback_allowed=False chunk_topk=32 token_budget=0 token_policy=global_qk token_relaxation=none token_gumbel_scale=1.0 route_relaxation=none route_temperature=1.0 route_gumbel_scale=1.0 value_fusion_beta=0.0 value_fusion_rank=32 dsa_topk=1024 dsa_index_heads=8 dsa_aux_queries=32 dsa_aux_loss_weight=0.01 dsa_aux_loss_scope=full dsa_warmup_steps=0 dsa_lm_loss_weight=1.0 lmk_token_mode=mask_type lmk_token_id=151666 route_token=None tokenizer_len=151667 ruler_mix_ratio=0.0 route_sync_ruler_ce=False sync_ruler_all_tasks=False ruler_answer_ce_weight=1.0000 ruler_val_batches=0 ruler_task_ids=0,1,2 trainable_scope=lora_qcal_lmk freeze_qcal=False evidence_route_loss_weight=0.0 evidence_token_attn_weight=0.0 lora_targets=q_proj,k_proj,v_proj,o_proj trainable=13308288/7628925010
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank4]:     return _run_code(code, main_globals, None,
+[rank4]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank4]:     exec(code, run_globals)
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank4]:     main()
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank4]:     train(parse_args())
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank4]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank4]:     return func(*args, **kwargs)
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank4]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank4]:     return model(batch)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank4]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank4]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank4]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank4]:     outputs = base_model.model(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank4]:     layer_outputs = decoder_layer(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank4]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank4]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank4]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank4]:     return _ChunkAttnPoolGQA.apply(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank4]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank4]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank4]:     kernel = _pool_gqa_fwd(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank4]:     kernel = self.compile(*args, **kwargs)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank4]:     kernel_result = compile(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank4]:     return cached(
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank4]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank4]:     context = create_backend_context(target, target_host, requested_backend)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank4]:     normalized_target = determine_target(target, return_object=True)
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank4]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank4]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank4]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank4]: ValueError: No registered target detector found an available target.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank0]:     return _run_code(code, main_globals, None,
+[rank0]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank0]:     exec(code, run_globals)
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank0]:     main()
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank0]:     train(parse_args())
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank0]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank0]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank0]:     return model(batch)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank0]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank0]:     outputs = base_model.model(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank0]:     layer_outputs = decoder_layer(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank0]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank0]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank0]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank0]:     return _ChunkAttnPoolGQA.apply(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank0]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank0]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank0]:     kernel = _pool_gqa_fwd(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank0]:     kernel = self.compile(*args, **kwargs)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank0]:     kernel_result = compile(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank0]:     return cached(
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank0]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank0]:     context = create_backend_context(target, target_host, requested_backend)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank0]:     normalized_target = determine_target(target, return_object=True)
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank0]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank0]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank0]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank0]: ValueError: No registered target detector found an available target.
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank2]:     return _run_code(code, main_globals, None,
+[rank2]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank2]:     exec(code, run_globals)
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank2]:     main()
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank2]:     train(parse_args())
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank2]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank2]:     return func(*args, **kwargs)
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank2]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank2]:     return model(batch)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank2]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank2]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank2]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank2]:     outputs = base_model.model(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank2]:     layer_outputs = decoder_layer(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank2]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank2]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank2]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank2]:     return _ChunkAttnPoolGQA.apply(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank2]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank2]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank2]:     kernel = _pool_gqa_fwd(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank2]:     kernel = self.compile(*args, **kwargs)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank2]:     kernel_result = compile(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank2]:     return cached(
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank2]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank2]:     context = create_backend_context(target, target_host, requested_backend)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank2]:     normalized_target = determine_target(target, return_object=True)
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank2]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank2]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank2]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank2]: ValueError: No registered target detector found an available target.
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank1]:     return _run_code(code, main_globals, None,
+[rank1]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank1]:     exec(code, run_globals)
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank1]:     main()
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank1]:     train(parse_args())
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank1]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank1]:     return func(*args, **kwargs)
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank1]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank1]:     return model(batch)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank1]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank1]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank1]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank1]:     outputs = base_model.model(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank1]:     layer_outputs = decoder_layer(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank1]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank1]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank1]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank1]:     return _ChunkAttnPoolGQA.apply(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank1]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank1]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank1]:     kernel = _pool_gqa_fwd(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank1]:     kernel = self.compile(*args, **kwargs)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank1]:     kernel_result = compile(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank1]:     return cached(
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank1]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank1]:     context = create_backend_context(target, target_host, requested_backend)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank1]:     normalized_target = determine_target(target, return_object=True)
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank1]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank1]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank1]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank1]: ValueError: No registered target detector found an available target.
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank6]:     return _run_code(code, main_globals, None,
+[rank6]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank6]:     exec(code, run_globals)
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank6]:     main()
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank6]:     train(parse_args())
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank6]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank6]:     return func(*args, **kwargs)
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank6]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank6]:     return model(batch)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank6]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank6]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank6]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank6]:     outputs = base_model.model(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank6]:     layer_outputs = decoder_layer(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank6]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank6]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank6]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank6]:     return _ChunkAttnPoolGQA.apply(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank6]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank6]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank6]:     kernel = _pool_gqa_fwd(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank6]:     kernel = self.compile(*args, **kwargs)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank6]:     kernel_result = compile(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank6]:     return cached(
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank6]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank6]:     context = create_backend_context(target, target_host, requested_backend)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank6]:     normalized_target = determine_target(target, return_object=True)
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank6]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank6]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank6]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank6]: ValueError: No registered target detector found an available target.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank3]:     return _run_code(code, main_globals, None,
+[rank3]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank3]:     exec(code, run_globals)
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank3]:     main()
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank3]:     train(parse_args())
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank3]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank3]:     return func(*args, **kwargs)
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank3]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank3]:     return model(batch)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank3]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank3]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank3]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank3]:     outputs = base_model.model(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank3]:     layer_outputs = decoder_layer(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank3]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank3]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank3]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank3]:     return _ChunkAttnPoolGQA.apply(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank3]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank3]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank3]:     kernel = _pool_gqa_fwd(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank3]:     kernel = self.compile(*args, **kwargs)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank3]:     kernel_result = compile(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank3]:     return cached(
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank3]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank3]:     context = create_backend_context(target, target_host, requested_backend)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank3]:     normalized_target = determine_target(target, return_object=True)
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank3]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank3]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank3]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank3]: ValueError: No registered target detector found an available target.
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank5]:     return _run_code(code, main_globals, None,
+[rank5]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank5]:     exec(code, run_globals)
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank5]:     main()
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank5]:     train(parse_args())
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank5]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank5]:     return func(*args, **kwargs)
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank5]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank5]:     return model(batch)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank5]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank5]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank5]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank5]:     outputs = base_model.model(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank5]:     layer_outputs = decoder_layer(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank5]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank5]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank5]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank5]:     return _ChunkAttnPoolGQA.apply(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank5]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank5]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank5]:     kernel = _pool_gqa_fwd(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank5]:     kernel = self.compile(*args, **kwargs)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank5]:     kernel_result = compile(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank5]:     return cached(
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank5]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank5]:     context = create_backend_context(target, target_host, requested_backend)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank5]:     normalized_target = determine_target(target, return_object=True)
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank5]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank5]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank5]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank5]: ValueError: No registered target detector found an available target.
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[rank7]:     return _run_code(code, main_globals, None,
+[rank7]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[rank7]:     exec(code, run_globals)
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4908, in <module>
+[rank7]:     main()
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4904, in main
+[rank7]:     train(parse_args())
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 4152, in train
+[rank7]:     validation_loss, validation_targets, _ = evaluate_validation_loss(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[rank7]:     return func(*args, **kwargs)
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 3205, in evaluate_validation_loss
+[rank7]:     loss_sum, target_count = denoising_loss_sum_for_batch(
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2811, in denoising_loss_sum_for_batch
+[rank7]:     return model(batch)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank7]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank7]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2289, in forward
+[rank7]:     return _denoising_loss_sum_for_unwrapped_model(
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/train_fulltext.py", line 2509, in _denoising_loss_sum_for_unwrapped_model
+[rank7]:     outputs = base_model.model(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 705, in forward
+[rank7]:     layer_outputs = decoder_layer(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/root/.cache/huggingface/modules/transformers_modules/Dream_hyphen_v0_hyphen_Base_hyphen_7B/033e9ebf445eeb9d/modeling_dream.py", line 498, in forward
+[rank7]:     hidden_states, self_attn_weights, present_key_value = self.self_attn(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/Data/prefilling-dllm/train/prefilling_v2/attention.py", line 1418, in forward
+[rank7]:     landmark_keys, entropy = chunk_attn_pool_gqa(
+[rank7]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 443, in chunk_attn_pool_gqa
+[rank7]:     return _ChunkAttnPoolGQA.apply(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 576, in apply
+[rank7]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank7]:   File "/Data/prefilling-dllm/train/ops/chunk_attn_pool_gqa_tilelang.py", line 338, in forward
+[rank7]:     kernel = _pool_gqa_fwd(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 776, in __call__
+[rank7]:     kernel = self.compile(*args, **kwargs)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 691, in compile
+[rank7]:     kernel_result = compile(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/jit/__init__.py", line 181, in compile
+[rank7]:     return cached(
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 101, in cached
+[rank7]:     cache, backend_context, verbose = _resolve_cache_dispatch(target, target_host, execution_backend, verbose)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/cache/__init__.py", line 61, in _resolve_cache_dispatch
+[rank7]:     context = create_backend_context(target, target_host, requested_backend)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/module.py", line 352, in create_backend_context
+[rank7]:     normalized_target = determine_target(target, return_object=True)
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 163, in determine_target
+[rank7]:     return_var = current_target if current_target is not None else auto_detect_target()
+[rank7]:   File "/usr/local/lib/python3.10/dist-packages/tilelang/backend/target.py", line 111, in auto_detect_target
+[rank7]:     raise ValueError(f"No registered target detector found an available target.{details}")
+[rank7]: ValueError: No registered target detector found an available target.
+W1201 18:07:33.173000 17557 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 17624 closing signal SIGTERM
+W1201 18:07:33.174000 17557 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 17626 closing signal SIGTERM
+W1201 18:07:33.175000 17557 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 17627 closing signal SIGTERM
+W1201 18:07:33.175000 17557 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 17628 closing signal SIGTERM
+W1201 18:07:33.176000 17557 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 17629 closing signal SIGTERM
+W1201 18:07:33.176000 17557 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 17630 closing signal SIGTERM
+E1201 18:07:34.093000 17557 torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 1 (pid: 17625) of binary: /usr/bin/python3
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 905, in <module>
+    main()
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+prefilling_v2.train_fulltext FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-01_18:07:33
+  host      : node28
+  rank      : 7 (local_rank: 7)
+  exitcode  : 1 (pid: 17631)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-01_18:07:33
+  host      : node28
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 17625)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+TRAIN_EXIT 1

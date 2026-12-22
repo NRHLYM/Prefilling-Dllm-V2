@@ -250,7 +250,8 @@ def main() -> None:
     )
     if args.eval_trainable_scope is not None:
         training_args.route_trainable_scope = args.eval_trainable_scope
-    if (
+    is_route_mode = (training_args.attention_mode == "route")
+    if is_route_mode and (
         training_args.max_length != args.physical_length
         or training_args.chunk_size != args.chunk_size
         or training_args.local_window != args.local_window
@@ -264,8 +265,8 @@ def main() -> None:
     if device.type == "cuda":
         torch.cuda.set_device(device)
     model, tokenizer, plan = _build_model_and_tokenizer(training_args, device)
-    if not plan.route_layers:
-        raise ValueError("evaluation config enables no route layers")
+    if not plan.route_layers and not getattr(plan, "dense_layers", None):
+        raise ValueError("evaluation config enables no route or dense layers")
     # The all-layer ablation intentionally has a different layer plan.
     from scripts.prefilling_v2.eval_longbench_mfen import configure_eval_trainables
     configure_eval_trainables(model, training_args)
@@ -280,8 +281,10 @@ def main() -> None:
         bootstrap=args.bootstrap,
     )
 
-    real_slots = (args.physical_length // args.chunk_size) * (
-        args.chunk_size - 1
+    real_slots = (
+        (args.physical_length // args.chunk_size) * (args.chunk_size - 1)
+        if is_route_mode
+        else args.physical_length
     )
     max_prompt_tokens = real_slots - args.answer_tokens
     pad_token_id = tokenizer.pad_token_id
@@ -321,6 +324,7 @@ def main() -> None:
             mask_token_id=int(tokenizer.mask_token_id),
             pad_token_id=int(pad_token_id),
             landmark_token_id=int(tokenizer.mask_token_id),
+            insert_landmarks=is_route_mode,
         )
         blocks = build_fastdllm_block_layouts(
             layout,

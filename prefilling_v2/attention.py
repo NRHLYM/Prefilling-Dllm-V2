@@ -12,7 +12,7 @@ from __future__ import annotations
 import math
 import warnings
 from dataclasses import dataclass
-from typing import Iterable, List, Optional, Tuple
+from typing import Iterable, List, Optional, Sequence, Tuple
 
 import torch
 from torch import nn
@@ -1462,6 +1462,37 @@ class KernelDreamFullRouteAttention(KernelDreamRouteAttention):
                 self.chunk_size, self.chunk_aux_queries, packed_allowed,
             )
         routing_q = self._routing_query(route_q)
+        if self.training and getattr(self, "xlayer_query_mask", None) is not None:
+            from prefilling_v2.xlayer_route_distill import record_route_priorities
+
+            record_route_priorities(
+                self,
+                routing_q,
+                landmark_keys,
+                prior_bias,
+                local_lse.reshape(
+                    batch,
+                    seq_len,
+                    self.num_key_value_heads,
+                    self.num_key_value_groups,
+                ),
+                drop_mask,
+            )
+            if bool(getattr(self, "xlayer_self_dense", False)):
+                from prefilling_v2.xlayer_route_distill import record_dense_teacher_priorities
+
+                with torch.no_grad():
+                    record_dense_teacher_priorities(
+                        self,
+                        q,
+                        k,
+                        attention_mask,
+                        chunk_size=int(getattr(self, "xlayer_chunk_size", self.chunk_size)),
+                        local_window=int(getattr(self, "xlayer_local_window", self.local_window)),
+                        filter_sink_heads=bool(getattr(self, "xlayer_filter_sink", True)),
+                        mean_all_heads=False,
+                        attr_name="xlayer_dense_priorities",
+                    )
         if self.training and hasattr(self, "full_teacher_query_positions"):
             from prefilling_v2.full_dense_teacher import (
                 attach_same_forward_teacher,
@@ -1756,6 +1787,12 @@ class KernelDreamFullRouteAttention(KernelDreamRouteAttention):
                     gumbel_scale=self.token_gumbel_scale,
                 )
                 self._last_token_allocation = allocation.detach()
+        if getattr(self, "drop_chunk_softmax_weight", False):
+            # Keep the intra-chunk softmax. Do not scale a selected chunk by
+            # the softmax of its selection score; a valid slot contributes 1.
+            groups = remote_weights.shape[2] // indices.shape[2]
+            valid = indices.to(torch.long).repeat_interleave(groups, dim=2) >= 0
+            remote_weights = valid.to(dtype=remote_weights.dtype)
         remote_output = selected_attention_g7(
             q,
             k,
@@ -1853,6 +1890,7 @@ def install_dream_sparse_attention(
     non_route_attention: str = "sliding",
     chunk_summary: str = "attn",
     entropy_prior: bool = True,
+    force_dense_layers: Optional[Sequence[int]] = None,
 ) -> SparseLayerPlan:
     """Replace selected Dream layers with route and configure the rest."""
 
@@ -1871,6 +1909,13 @@ def install_dream_sparse_attention(
     layers: Iterable[nn.Module] = model.model.layers
     num_layers = len(model.model.layers)
     route_layer_set = set(route_layer_indices(num_layers, interleave))
+    force_dense = {int(index) for index in (force_dense_layers or [])}
+    unknown = force_dense - set(range(num_layers))
+    if unknown:
+        raise ValueError(f"force_dense_layers outside the model: {sorted(unknown)}")
+    overlap = force_dense & route_layer_set
+    if overlap:
+        route_layer_set = route_layer_set - overlap
     sliding: List[int] = []
     route_list: List[int] = []
     dense: List[int] = []
@@ -1938,7 +1983,7 @@ def install_dream_sparse_attention(
             layer.self_attn.entropy_prior = use_entropy_prior
             route_list.append(layer_idx)
         else:
-            if non_route_attention == "dense":
+            if non_route_attention == "dense" or layer_idx in force_dense:
                 dense.append(layer_idx)
                 continue
             if backend == "kernel_bidir":

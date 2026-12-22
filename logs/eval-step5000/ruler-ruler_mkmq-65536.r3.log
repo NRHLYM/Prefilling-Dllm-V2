@@ -1,0 +1,25 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6462.07it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 3, "task": "ruler_mkmq", "max_seq_len": 65536, "rope_type": "yarn", "yarn_factor": 32.0, "attention_mode": "route", "lmk_token_mode": "mask_type", "lmk_token_id": 151666, "pending": 13, "trainable_tensors": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "sliding_window_layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26], "dense_layers": [], "dense_cache_wrap_layers": null, "text_slots": 64512, "pack": "route_compose_goldspan", "answer_mask": "gold_tokens", "dense_fastdllm_cache": false, "device": "cuda:0"}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 12:28:47  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 3, "progress": "1/13", "index": 3, "seconds": 12.10838147206232, "prediction": "391074, 391074"}
+{"rank": 3, "progress": "2/13", "index": 11, "seconds": 8.910440313164145, "prediction": "321504, 321504"}
+{"rank": 3, "progress": "3/13", "index": 19, "seconds": 8.88195121427998, "prediction": "669752, 669752"}
+{"rank": 3, "progress": "4/13", "index": 27, "seconds": 8.965534934774041, "prediction": "1024, 1025, 10"}
+{"rank": 3, "progress": "5/13", "index": 35, "seconds": 8.941626589745283, "prediction": "242940, 307599"}
+{"rank": 3, "progress": "6/13", "index": 43, "seconds": 8.714741767849773, "prediction": "417, 418, 419,"}
+{"rank": 3, "progress": "7/13", "index": 51, "seconds": 8.926308066118509, "prediction": "195780, 195781"}
+{"rank": 3, "progress": "8/13", "index": 59, "seconds": 8.986791514791548, "prediction": "9708, 9709, 97"}
+{"rank": 3, "progress": "9/13", "index": 67, "seconds": 8.828424198552966, "prediction": "360736, 100080"}
+{"rank": 3, "progress": "10/13", "index": 75, "seconds": 8.143069821409881, "prediction": "60.\nThe grass is green. The sky is blue. The"}
+{"rank": 3, "progress": "11/13", "index": 83, "seconds": 8.342637888155878, "prediction": "770880.\nThe grass is green. The sky"}
+{"rank": 3, "progress": "12/13", "index": 91, "seconds": 8.849080136977136, "prediction": "11111111111111"}
+{"rank": 3, "progress": "13/13", "index": 99, "seconds": 8.735428800806403, "prediction": "398561, 398562"}

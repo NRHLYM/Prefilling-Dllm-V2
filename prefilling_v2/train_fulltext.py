@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import contextlib
+import hashlib
 import json
 import math
 import os
@@ -58,6 +59,8 @@ from prefilling_v2.checkpointing import (
     save_training_checkpoint,
 )
 from prefilling_v2.data import (
+    AnswerSpanDataset,
+    AnswerSpanDenoisingCollator,
     FullTextComplementaryCollator,
     RULER_VIEW_ID_BASE,
     RulerDenoisingSynthesizer,
@@ -77,6 +80,8 @@ from prefilling_v2.packed_corpus import DreamPackedCorpus
 DEFAULTS: dict[str, object] = {
     "attention_mode": "route",
     "non_route_attention": "sliding",
+    "force_dense_layers": None,
+    "answer_span_jsonl": None,
     "model_path": "models/Dream-v0-Base-7B",
     "model_max_position_embeddings": None,
     "model_rope_theta": None,
@@ -117,6 +122,7 @@ DEFAULTS: dict[str, object] = {
     "route_chunk_summary": "attn",
     "route_entropy_prior": True,
     "route_detach_fusion_weights": False,
+    "route_drop_chunk_softmax_weight": False,
     "route_value_fusion_beta": 0.0,
     "route_value_fusion_rank": 32,
     "route_value_fusion_query_block": 128,
@@ -176,6 +182,15 @@ DEFAULTS: dict[str, object] = {
     "route_dense_teacher_queries": 16,
     "route_dense_teacher_temperature": 1.0,
     "route_dense_teacher_source": "online",
+    "answer_loss_per_sample": False,
+    "route_xlayer_distill_weight": 0.0,
+    "route_xlayer_teacher_layer": 27,
+    "route_xlayer_queries": 64,
+    "route_xlayer_mode": "last",
+    "route_xlayer_temperature": 0.5,
+    "route_xlayer_teacher_head": 0,
+    "route_xlayer_teacher_checkpoint": None,
+    "route_xlayer_teacher_config": None,
     "route_backend": "kernel_bidir",
     "no_kernel_fallback": True,
     "dsa_topk": 1024,
@@ -271,10 +286,12 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--output_dir")
     parser.add_argument("--resume_from")
     parser.add_argument("--initialize_from")
-    parser.add_argument("--attention_mode", choices=("route", "dsa", "nsa", "dense"))
+    parser.add_argument("--attention_mode", choices=("route", "dsa", "nsa", "swa", "dense"))
     parser.add_argument(
         "--non_route_attention", choices=("sliding", "dense")
     )
+    parser.add_argument("--force_dense_layers", type=_as_int_list)
+    parser.add_argument("--answer_span_jsonl")
     parser.add_argument("--max_length", type=int)
     parser.add_argument("--max_steps", type=int)
     parser.add_argument("--stop_after_steps", type=int)
@@ -419,6 +436,12 @@ def _build_parser() -> argparse.ArgumentParser:
         "--route_detach_fusion_weights",
         dest="route_detach_fusion_weights",
         action="store_true",
+    )
+    parser.add_argument(
+        "--route_drop_chunk_softmax_weight",
+        dest="route_drop_chunk_softmax_weight",
+        action="store_true",
+        help="Selected chunks keep intra-chunk softmax but are not scaled by the selection-score softmax.",
     )
     parser.add_argument(
         "--no_route_detach_fusion_weights",
@@ -605,6 +628,19 @@ def _build_parser() -> argparse.ArgumentParser:
         "--route_dense_teacher_source",
         choices=("online", "base", "same_forward", "dense"),
     )
+    parser.add_argument(
+        "--answer_loss_per_sample", dest="answer_loss_per_sample", action="store_true"
+    )
+    parser.add_argument("--route_xlayer_distill_weight", type=float)
+    parser.add_argument("--route_xlayer_teacher_layer", type=int)
+    parser.add_argument("--route_xlayer_queries", type=int)
+    parser.add_argument(
+        "--route_xlayer_mode", choices=("last", "last_dense", "last_dense_nosink", "last_dense_nosink_softkl", "last_dense_mean_softkl", "chain", "hidden", "soft_kl", "soft_kl_besthead", "soft_kl_replace_sink_kv", "soft_kl_rkl", "soft_kl_symkl", "self_dense_soft_kl", "parallel_dense_soft_kl")
+    )
+    parser.add_argument("--route_xlayer_temperature", type=float)
+    parser.add_argument("--route_xlayer_teacher_head", type=int)
+    parser.add_argument("--route_xlayer_teacher_checkpoint", type=str)
+    parser.add_argument("--route_xlayer_teacher_config", type=str)
     parser.add_argument(
         "--route_backend",
         choices=("torch_bidir", "chunk_kernel_bidir", "kernel_bidir"),
@@ -877,6 +913,18 @@ def validate_training_config(config: dict[str, object]) -> None:
         raise ValueError(
             "evidence route supervision requires qcal_only and RULER data"
         )
+    xlayer_weight = float(config.get("route_xlayer_distill_weight", 0.0) or 0.0)
+    if xlayer_weight < 0:
+        raise ValueError("route_xlayer_distill_weight must be non-negative")
+    if xlayer_weight > 0:
+        if config.get("attention_mode") != "route":
+            raise ValueError("cross-layer route distillation requires attention_mode=route")
+        if config.get("route_backend") != "kernel_bidir":
+            raise ValueError("cross-layer route distillation requires kernel_bidir")
+        if int(config.get("route_xlayer_queries", 64)) <= 0:
+            raise ValueError("route_xlayer_queries must be positive")
+        if evidence_weight > 0:
+            raise ValueError("do not stack cross-layer distillation with evidence route CE")
     token_attn_weight = float(
         config.get("route_evidence_token_attn_weight", 0.0) or 0.0
     )
@@ -1128,13 +1176,20 @@ def validate_training_config(config: dict[str, object]) -> None:
         # trainables, optimizer, scheduler, and RNG from the checkpoint.
         pass
     attention_mode = str(config.get("attention_mode", "route"))
-    if attention_mode not in {"route", "dsa", "nsa", "dense"}:
+    if attention_mode not in {"route", "dsa", "nsa", "swa", "dense"}:
         raise ValueError(f"unsupported attention_mode={attention_mode}")
     non_route_attention = str(config.get("non_route_attention", "sliding"))
     if non_route_attention not in {"sliding", "dense"}:
         raise ValueError(
             f"unsupported non_route_attention={non_route_attention}"
         )
+    force_dense = config.get("force_dense_layers") or []
+    if isinstance(force_dense, str):
+        force_dense = _as_int_list(force_dense)
+    if any(int(index) < 0 for index in force_dense):
+        raise ValueError("force_dense_layers must be nonnegative")
+    if config.get("answer_span_jsonl") and config.get("attention_mode") not in {"route", "dsa", "nsa", "swa", "dense"}:
+        raise ValueError("unsupported attention_mode for answer_span_jsonl")
     max_length = int(config["max_length"])
     chunk_size = int(config["chunk_size"])
     if max_length <= 0:
@@ -1558,6 +1613,94 @@ class DenseDreamAttentionAdapter(torch.nn.Module):
     def __init__(self, source_attn: torch.nn.Module) -> None:
         super().__init__()
         self.source_attn = source_attn
+        self._prefill_capture = False
+        self._captured_prefill_cache = None
+
+    def begin_prefill_capture(self) -> None:
+        if self._prefill_capture:
+            raise RuntimeError("prefill capture is already active")
+        self._prefill_capture = True
+        self._captured_prefill_cache = None
+
+    def end_prefill_capture(self):
+        if not self._prefill_capture:
+            raise RuntimeError("prefill capture is not active")
+        self._prefill_capture = False
+        captured = self._captured_prefill_cache
+        self._captured_prefill_cache = None
+        if captured is None:
+            raise RuntimeError("dense attention forward did not capture a cache")
+        return captured
+
+    def _project_qkv_blhd(
+        self,
+        hidden_states: torch.Tensor,
+        position_ids,
+        position_embeddings,
+    ):
+        from prefilling_v2.attention import apply_rotary_pos_emb
+
+        source = self.source_attn
+        batch, query_len, _ = hidden_states.size()
+        query_states = source.q_proj(hidden_states)
+        key_states = source.k_proj(hidden_states)
+        value_states = source.v_proj(hidden_states)
+        query_states = query_states.view(batch, query_len, source.num_heads, source.head_dim)
+        key_states = key_states.view(
+            batch, query_len, source.num_key_value_heads, source.head_dim
+        )
+        value_states = value_states.view(
+            batch, query_len, source.num_key_value_heads, source.head_dim
+        )
+        if position_embeddings is None:
+            cos, sin = source.rotary_emb(value_states.transpose(1, 2), position_ids)
+        else:
+            cos, sin = position_embeddings
+        query_rope, key_rope = apply_rotary_pos_emb(
+            query_states.transpose(1, 2),
+            key_states.transpose(1, 2),
+            cos,
+            sin,
+        )
+        return (
+            query_rope.transpose(1, 2).contiguous(),
+            key_rope.transpose(1, 2).contiguous(),
+            value_states.contiguous(),
+        )
+
+    def _capture_full_cache(
+        self,
+        hidden_states: torch.Tensor,
+        attention_mask,
+        position_ids,
+        position_embeddings,
+    ) -> None:
+        from prefilling_v2.fastdllm_cache import LayerKVCache
+
+        _query, key, value = self._project_qkv_blhd(
+            hidden_states, position_ids, position_embeddings
+        )
+        batch, length = key.shape[:2]
+        if attention_mask is None:
+            key_valid = torch.ones(batch, length, dtype=torch.bool, device=key.device)
+        elif attention_mask.ndim == 2 and attention_mask.shape[-1] == length:
+            key_valid = attention_mask.to(device=key.device, dtype=torch.bool)
+        elif attention_mask.ndim == 4 and attention_mask.shape[-1] == length:
+            flat = attention_mask.reshape(attention_mask.shape[0], -1, length)
+            if flat.dtype == torch.bool:
+                key_valid = flat.any(dim=1)
+            else:
+                key_valid = torch.isfinite(flat).any(dim=1) & (flat > -1.0e8).any(dim=1)
+            key_valid = key_valid.to(device=key.device)
+        else:
+            raise ValueError(
+                f"dense cache cannot read attention mask shape {tuple(attention_mask.shape)}"
+            )
+        self._captured_prefill_cache = LayerKVCache(
+            key=key.detach().contiguous(),
+            value=value.detach().contiguous(),
+            key_valid=key_valid.detach().contiguous(),
+        )
 
     def forward(
         self,
@@ -1574,7 +1717,7 @@ class DenseDreamAttentionAdapter(torch.nn.Module):
         **kwargs,
     ):
         del sparse_keep_indices, sparse_prompt_len, kwargs
-        return self.source_attn(
+        output = self.source_attn(
             hidden_states=hidden_states,
             attention_mask=attention_mask,
             position_ids=position_ids,
@@ -1584,6 +1727,28 @@ class DenseDreamAttentionAdapter(torch.nn.Module):
             cache_position=cache_position,
             position_embeddings=position_embeddings,
         )
+        if getattr(self, "xlayer_query_mask", None) is not None:
+            from prefilling_v2.xlayer_route_distill import record_dense_teacher_priorities
+
+            with torch.no_grad():
+                q_blhd, k_blhd, _v_blhd = self._project_qkv_blhd(
+                    hidden_states, position_ids, position_embeddings
+                )
+                record_dense_teacher_priorities(
+                    self,
+                    q_blhd,
+                    k_blhd,
+                    attention_mask,
+                    chunk_size=int(getattr(self, "xlayer_chunk_size", 64)),
+                    local_window=int(getattr(self, "xlayer_local_window", 256)),
+                    filter_sink_heads=bool(getattr(self, "xlayer_filter_sink", False)),
+                    mean_all_heads=bool(getattr(self, "xlayer_mean_all", False)),
+                )
+        if self._prefill_capture:
+            self._capture_full_cache(
+                hidden_states, attention_mask, position_ids, position_embeddings
+            )
+        return output
 
 
 def resolved_swa_local_window(args: argparse.Namespace) -> int:
@@ -1638,6 +1803,37 @@ def configure_training_attention(
             dsa_layers=list(dsa_plan.dsa_layers),
             sliding_window_layers=list(dsa_plan.sliding_window_layers),
             dense_layers=list(dsa_plan.dense_layers),
+        )
+
+    if args.attention_mode == "swa":
+        from prefilling_v2.attention import KernelDreamSlidingWindowAttention
+
+        if not hasattr(model, "model") or not hasattr(model.model, "layers"):
+            raise TypeError("expected a DreamModel-like object with model.layers")
+        swa_layers = []
+        dense_layers = []
+        swa_win = resolved_swa_local_window(args)
+        for idx, layer in enumerate(model.model.layers):
+            is_sparse = ((idx + 1) % int(args.route_interleave) == 0)
+            if is_sparse or str(args.non_route_attention) == "sliding":
+                layer.self_attn = KernelDreamSlidingWindowAttention(
+                    layer.self_attn,
+                    local_window=swa_win,
+                    chunk_size=args.chunk_size,
+                    allow_fallback=not bool(getattr(args, "no_kernel_fallback", True)),
+                    skip_inert_slots=False,
+                )
+                swa_layers.append(idx)
+            else:
+                layer.self_attn = DenseDreamAttentionAdapter(layer.self_attn)
+                dense_layers.append(idx)
+        model.config.training_attention_mode = "swa"
+        return TrainingAttentionPlan(
+            mode="swa",
+            route_layers=[],
+            dsa_layers=[],
+            sliding_window_layers=swa_layers,
+            dense_layers=dense_layers,
         )
 
     if args.attention_mode == "nsa":
@@ -1696,6 +1892,7 @@ def configure_training_attention(
         non_route_attention=args.non_route_attention,
         chunk_summary=str(getattr(args, "route_chunk_summary", "attn")),
         entropy_prior=bool(getattr(args, "route_entropy_prior", True)),
+        force_dense_layers=getattr(args, "force_dense_layers", None),
     )
     for layer_idx in sparse_plan.dense_layers:
         layer = model.model.layers[layer_idx]
@@ -1705,6 +1902,9 @@ def configure_training_attention(
     teacher_source = str(getattr(args, "route_dense_teacher_source", "same_forward"))
     for layer in model.model.layers:
         if layer.self_attn.__class__.__name__ == "KernelDreamFullRouteAttention":
+            layer.self_attn.drop_chunk_softmax_weight = bool(
+                getattr(args, "route_drop_chunk_softmax_weight", False)
+            )
             layer.self_attn.full_teacher_source = teacher_source
             layer.self_attn.lmk_kl_ste = bool(getattr(args, "route_lmk_kl_ste", True))
             layer.self_attn.lmk_ce_ste = bool(getattr(args, "route_lmk_ce_ste", False))
@@ -1799,6 +1999,7 @@ def apply_lora(model: torch.nn.Module, args: argparse.Namespace) -> torch.nn.Mod
     )
     entropy_parameters = 0
     dsa_indexer_parameters = 0
+    nsa_parameters = 0
     for name, parameter in model.named_parameters():
         if _is_qcal_param(name):
             parameter.data = parameter.data.float()
@@ -1809,10 +2010,16 @@ def apply_lora(model: torch.nn.Module, args: argparse.Namespace) -> torch.nn.Mod
         if ".dsa_indexer." in name:
             parameter.requires_grad_(True)
             dsa_indexer_parameters += parameter.numel()
-    if args.attention_mode == "route" and entropy_parameters == 0:
+        if ".nsa_" in name:
+            parameter.requires_grad_(True)
+            nsa_parameters += parameter.numel()
+    has_route_adapter = any(type(m).__name__ == "DreamRouteAttentionAdapter" for m in model.modules())
+    if args.attention_mode == "route" and has_route_adapter and entropy_parameters == 0:
         raise RuntimeError("route installation produced no entropy_bias_scale parameters")
     if args.attention_mode == "dense" and entropy_parameters:
         raise RuntimeError("dense control unexpectedly contains route entropy parameters")
+    if args.attention_mode == "nsa" and nsa_parameters == 0:
+        raise RuntimeError("Dream NSA installation produced no .nsa_ parameters")
     if args.attention_mode == "dsa" and dsa_indexer_parameters == 0:
         raise RuntimeError("Dream DSA installation produced no indexer parameters")
     if args.attention_mode != "dsa" and dsa_indexer_parameters:
@@ -2040,6 +2247,8 @@ def _bind_lmk_type_embed(model: torch.nn.Module, type_embed: torch.nn.Parameter)
             attn.lmk_type_embed = type_embed
             bound += 1
     if bound == 0:
+        if all(type(layer.self_attn).__name__ == "DenseDreamAttentionAdapter" for layer in layers):
+            return
         raise RuntimeError("mask_type LMK requires route layers to bind type embed")
 
 
@@ -2215,8 +2424,10 @@ def initialize_and_configure_trainables(
             if not trainable:
                 raise RuntimeError("layer-wise affine freeze left no trainables")
         return loaded
+    has_route_layers = any(type(m).__name__ == "KernelDreamFullRouteAttention" for m in model.modules())
     if (
         scope in _QCAL_SCOPES
+        and has_route_layers
         and not bool(getattr(args, "route_freeze_qcal", False))
         and not any(_is_qcal_param(name) for name in trainable)
     ):
@@ -2358,20 +2569,35 @@ def _ruler_view_mask(view_ids: torch.Tensor, batch_size: int) -> torch.Tensor:
     return ids >= int(RULER_VIEW_ID_BASE)
 
 
+def _per_sample_token_weights(selected: torch.Tensor) -> torch.Tensor:
+    """1 / (supervised tokens in the row), so every sample sums to weight 1."""
+
+    rows = selected.reshape(selected.shape[0], -1)
+    counts = rows.sum(dim=1).to(dtype=torch.float32)
+    row_ids = torch.nonzero(rows, as_tuple=True)[0]
+    return 1.0 / counts[row_ids]
+
+
 def _supervised_token_weights(
     batch: dict[str, torch.Tensor],
     selected: torch.Tensor,
     alpha: float,
+    per_sample: bool = False,
 ) -> tuple[torch.Tensor, torch.Tensor]:
     """Per-supervised-token CE weights and a boolean RULER mask.
 
-    α=1 or missing view_ids keeps every token at weight 1.
+    α=1 or missing view_ids keeps every token at weight 1. per_sample weights
+    each row's tokens by 1 / its token count instead.
     """
 
     n_selected = int(selected.sum().item())
     device = selected.device
     ones = torch.ones((n_selected,), device=device, dtype=torch.float32)
     none_ruler = torch.zeros((n_selected,), device=device, dtype=torch.bool)
+    if per_sample:
+        if "view_ids" in batch:
+            raise ValueError("answer_loss_per_sample does not support RULER views")
+        return _per_sample_token_weights(selected), none_ruler
     if n_selected == 0 or "view_ids" not in batch:
         return ones, none_ruler
     labels = batch["labels"]
@@ -2391,9 +2617,13 @@ def _supervised_token_weights(
 def weighted_supervised_count(
     batch: dict[str, torch.Tensor],
     alpha: float,
+    per_sample: bool = False,
 ) -> float:
     labels = batch["labels"]
     selected = labels.ne(-100)
+    if per_sample:
+        rows = selected.reshape(selected.shape[0], -1)
+        return float(rows.any(dim=1).sum().item())
     raw = float(selected.sum().item())
     if abs(float(alpha) - 1.0) <= 1e-12 or "view_ids" not in batch:
         return raw
@@ -2458,6 +2688,40 @@ def _denoising_loss_sum_for_unwrapped_model(
             selected,
             batch["route_evidence_chunks"],
         )
+    xlayer_layers = None
+    xlayer_weight = float(getattr(args, "route_xlayer_distill_weight", 0.0) or 0.0)
+    if base_model.training and xlayer_weight > 0:
+        from prefilling_v2.xlayer_route_distill import (
+            prepare_xlayer_distill,
+            subsample_query_mask,
+        )
+
+        seed = int(batch["sample_ids"].sum().item()) if "sample_ids" in batch else 0
+        xlayer_mode = str(getattr(args, "route_xlayer_mode", "last") or "last")
+        parallel_teacher = getattr(base_model, "_parallel_dense_teacher", None)
+        xlayer_layers = prepare_xlayer_distill(
+            base_model,
+            subsample_query_mask(selected, int(args.route_xlayer_queries), seed),
+            int(args.route_xlayer_teacher_layer),
+            mode=xlayer_mode,
+            chunk_size=int(args.chunk_size),
+            local_window=int(args.local_window),
+            teacher_model=parallel_teacher,
+        )
+        if xlayer_mode == "parallel_dense_soft_kl" and parallel_teacher is not None:
+            t_attn_mask = _attention_mask_for_model(
+                args,
+                batch["attention_mask"],
+                batch["segment_ids"],
+            )
+            with torch.no_grad(), torch.amp.autocast("cuda", dtype=torch.bfloat16):
+                parallel_teacher(
+                    input_ids=batch["input_ids"].to(base_model.device, non_blocking=True),
+                    attention_mask=t_attn_mask.to(base_model.device, non_blocking=True) if t_attn_mask is not None else None,
+                    position_ids=batch["position_ids"].to(base_model.device, non_blocking=True),
+                    use_cache=False,
+                    return_dict=True,
+                )
     evidence_token_layers = None
     evidence_token_weight = float(
         getattr(args, "route_evidence_token_attn_weight", 0.0) or 0.0
@@ -2511,8 +2775,9 @@ def _denoising_loss_sum_for_unwrapped_model(
     selected_hidden = outputs.last_hidden_state[selected]
     selected_labels = labels[selected]
     answer_alpha = float(getattr(args, "ruler_answer_ce_weight", 1.0) or 1.0)
+    per_sample = bool(getattr(args, "answer_loss_per_sample", False)) and base_model.training
     token_weights, selected_ruler = _supervised_token_weights(
-        batch, selected, answer_alpha
+        batch, selected, answer_alpha, per_sample=per_sample
     )
     raw_count = selected.sum(dtype=torch.long)
     weighted_count = token_weights.sum().to(dtype=torch.float64)
@@ -2591,6 +2856,29 @@ def _denoising_loss_sum_for_unwrapped_model(
             evidence_route_weight
             * route_loss
             * raw_count.to(route_loss.dtype)
+        )
+    if xlayer_layers is not None:
+        from prefilling_v2.xlayer_route_distill import collect_xlayer_distill
+
+        teacher, students = xlayer_layers
+        xlayer_loss, xlayer_stats = collect_xlayer_distill(
+            teacher,
+            students,
+            int(args.route_topk),
+            mode=str(getattr(args, "route_xlayer_mode", "last") or "last"),
+            temperature=float(getattr(args, "route_xlayer_temperature", 0.5) or 0.5),
+            teacher_head=int(getattr(args, "route_xlayer_teacher_head", 0) or 0),
+        )
+        if not torch.isfinite(xlayer_loss):
+            raise FloatingPointError(f"non-finite cross-layer route loss: {xlayer_loss}")
+        base_model._last_route_xlayer_loss = float(xlayer_loss.detach())
+        base_model._last_route_xlayer_overlap = float(
+            xlayer_stats["xlayer_teacher_overlap"]
+        )
+        loss_sum = loss_sum + (
+            xlayer_weight
+            * xlayer_loss
+            * weighted_count.to(device=xlayer_loss.device, dtype=xlayer_loss.dtype)
         )
     if evidence_token_layers is not None:
         from prefilling_v2.evidence_token_attn import (
@@ -2909,9 +3197,6 @@ def _build_model_and_tokenizer(args: argparse.Namespace, device: torch.device):
             ),
             flush=True,
         )
-    if args.model_rope_scaling and args.model_rope_scaling.get("original_max_position_embeddings") == 2048 and args.model_rope_scaling.get("factor") == 16:
-        from prefilling_v2.chunk_distillation import verify_yarn
-        verify_yarn(model, args)
     model = apply_lora(model, args)
     configure_landmark_embedding(model, args, tokenizer)
     model.config.use_cache = False
@@ -2922,6 +3207,18 @@ def _build_model_and_tokenizer(args: argparse.Namespace, device: torch.device):
         if hasattr(model, "enable_input_require_grads"):
             model.enable_input_require_grads()
     model.to(device)
+    # low_cpu_mem_usage materializes non-persistent RoPE buffers as uninitialized
+    # storage. YaRN then rotates every hidden state by garbage frequencies.
+    for module in model.modules():
+        if hasattr(module, "inv_freq") and hasattr(module, "rope_init_fn"):
+            module.reset_parameters()
+    if (
+        args.model_rope_scaling
+        and args.model_rope_scaling.get("original_max_position_embeddings") == 2048
+        and args.model_rope_scaling.get("factor") == 16
+    ):
+        from prefilling_v2.chunk_distillation import verify_yarn
+        verify_yarn(model, args)
     return model, tokenizer, plan
 
 
@@ -2978,7 +3275,106 @@ def split_packed_indices(
     return training, validation
 
 
+def _build_answer_span_data(args: argparse.Namespace, tokenizer, rank: int, world_size: int):
+    """QA samples: the document and question stay visible and the answer is masked."""
+
+    path = Path(args.answer_span_jsonl)
+    records = [
+        json.loads(line)
+        for line in path.read_text(encoding="utf-8").split("\n")
+        if line.strip()
+    ]
+    if len(records) <= 1:
+        raise ValueError(f"answer-span jsonl needs at least 2 records, got {len(records)}")
+    insert_landmarks = (args.attention_mode == "route")
+    text_slots = ((args.max_length // args.chunk_size) * (args.chunk_size - 1)) if insert_landmarks else int(args.max_length)
+    holdout = min(128, max(1, len(records) // 20))
+    train_records = records[:-holdout]
+    valid_records = records[-holdout:]
+    train_dataset = AnswerSpanDataset(
+        train_records,
+        tokenizer,
+        text_slots,
+        answer_max_tokens=512,
+        context_truncate="head_tail",
+    )
+    validation_dataset = AnswerSpanDataset(
+        valid_records,
+        tokenizer,
+        text_slots,
+        answer_max_tokens=512,
+        context_truncate="head_tail",
+    )
+    mask_token_id = tokenizer.mask_token_id
+    if mask_token_id is None:
+        raise ValueError("Dream tokenizer has no mask_token_id")
+    pad_token_id = tokenizer.pad_token_id
+    if pad_token_id is None:
+        pad_token_id = tokenizer.eos_token_id
+    lmk_token_id = resolve_landmark_token_id(args, tokenizer)
+    collator = AnswerSpanDenoisingCollator(
+        mask_token_id=int(mask_token_id),
+        pad_token_id=int(pad_token_id),
+        lmk_token_id=int(lmk_token_id),
+        chunk_size=args.chunk_size,
+        single_view=True,
+        pad_orig=text_slots,
+        insert_landmarks=insert_landmarks,
+    )
+    sampler = DistributedSampler(
+        train_dataset,
+        num_replicas=world_size,
+        rank=rank,
+        shuffle=True,
+        seed=args.seed,
+        drop_last=False,
+    )
+    loader = DataLoader(
+        train_dataset,
+        batch_size=args.micro_batch_size,
+        sampler=sampler,
+        collate_fn=collator,
+        num_workers=args.num_workers,
+        pin_memory=True,
+        drop_last=False,
+    )
+    validation_sampler = DistributedSampler(
+        validation_dataset,
+        num_replicas=world_size,
+        rank=rank,
+        shuffle=False,
+        drop_last=False,
+    )
+    validation_loader = DataLoader(
+        validation_dataset,
+        batch_size=args.micro_batch_size,
+        sampler=validation_sampler,
+        collate_fn=collator,
+        num_workers=0,
+        pin_memory=True,
+        drop_last=False,
+    )
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    metadata = {
+        "source_manifest_sha256": digest,
+        "answer_span_records": len(records),
+        "answer_span_train": len(train_records),
+    }
+    return (
+        train_dataset,
+        validation_dataset,
+        metadata,
+        sampler,
+        collator,
+        loader,
+        validation_loader,
+        None,
+    )
+
+
 def _build_data(args: argparse.Namespace, tokenizer, rank: int, world_size: int):
+    if getattr(args, "answer_span_jsonl", None):
+        return _build_answer_span_data(args, tokenizer, rank, world_size)
     metadata = json.loads(Path(args.corpus_meta).read_text(encoding="utf-8"))
     expected_text_slots = (
         None
@@ -3947,6 +4343,22 @@ def train(args: argparse.Namespace) -> None:
         _write_run_config(args, context.rank, context.world_size)
         model, tokenizer, plan = _build_model_and_tokenizer(args, context.device)
         loaded_names = initialize_and_configure_trainables(model, args)
+        if str(getattr(args, "route_xlayer_mode", "") or "") == "parallel_dense_soft_kl":
+            t_cfg = getattr(args, "route_xlayer_teacher_config", None)
+            t_ckpt = getattr(args, "route_xlayer_teacher_checkpoint", None)
+            if not t_cfg or not t_ckpt:
+                raise ValueError("parallel_dense_soft_kl requires route_xlayer_teacher_config and route_xlayer_teacher_checkpoint")
+            from scripts.prefilling_v2.eval_longbench_mfen import configure_eval_trainables, load_trainables
+            t_args = parse_args(["--config", str(t_cfg), "--no_gradient_checkpointing"])
+            t_model, _, _ = _build_model_and_tokenizer(t_args, context.device)
+            configure_eval_trainables(t_model, t_args)
+            load_trainables(t_model, Path(t_ckpt))
+            t_model.eval()
+            for p_ in t_model.parameters():
+                p_.requires_grad_(False)
+            model_core = model.get_base_model() if hasattr(model, "get_base_model") else model
+            model_core._parallel_dense_teacher = t_model
+            _print(context.rank, f"loaded parallel_dense_teacher={t_ckpt}")
         if (
             str(getattr(args, "route_dense_teacher_source", "")) == "dense"
             and float(getattr(args, "route_dense_teacher_weight", 0)) > 0
@@ -4197,7 +4609,14 @@ def train(args: argparse.Namespace) -> None:
             ]
             answer_alpha = float(getattr(args, "ruler_answer_ce_weight", 1.0) or 1.0)
             global_count = global_target_count(
-                [weighted_supervised_count(batch, answer_alpha) for batch in cpu_window],
+                [
+                    weighted_supervised_count(
+                        batch,
+                        answer_alpha,
+                        per_sample=bool(getattr(args, "answer_loss_per_sample", False)),
+                    )
+                    for batch in cpu_window
+                ],
                 device=context.device,
             )
             sync_ruler = bool(getattr(args, "route_sync_ruler_ce", False))
@@ -4482,6 +4901,7 @@ def train(args: argparse.Namespace) -> None:
             if (
                 getattr(args, "route_trainable_scope", "full")
                 in _QCAL_SCOPES
+                and bool(plan.route_layers)
                 and gradient_stats["qcal_nonzero"] == 0
                 and float(getattr(args, "route_support_attn_kl_weight", 0) or 0) <= 0
                 and not bool(getattr(args, "route_gate_offset_only", False))
@@ -4717,6 +5137,8 @@ def train(args: argparse.Namespace) -> None:
                     f"route_support_attn_kl={float(getattr(_unwrap_training_model(model), '_last_route_support_attn_kl', 0.0)):.6f} "
                     f"full_dense_teacher_kl={float(getattr(_unwrap_training_model(model), '_last_full_dense_teacher_kl', 0.0)):.6f} "
                     f"route_evidence_route_loss={float(getattr(_unwrap_training_model(model), '_last_route_evidence_route_loss', 0.0)):.6f} "
+                    f"route_xlayer_loss={float(getattr(_unwrap_training_model(model), '_last_route_xlayer_loss', 0.0)):.6f} "
+                    f"route_xlayer_overlap={float(getattr(_unwrap_training_model(model), '_last_route_xlayer_overlap', 0.0)):.4f} "
                     f"route_evidence_token_attn={float(getattr(_unwrap_training_model(model), '_last_route_evidence_token_attn_loss', 0.0)):.6f} "
                     f"remote_needle_qk_mass={float(getattr(_unwrap_training_model(model), '_last_remote_needle_qk_mass', 0.0)):.6f} "
                     f"evidence_local_weight={float(getattr(_unwrap_training_model(model), '_last_evidence_local_weight', 0.0)):.6f} "

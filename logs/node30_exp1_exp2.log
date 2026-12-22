@@ -1,0 +1,151 @@
+[Thu Dec 17 16:04:13 UTC 2026] TRAIN v2-nqbs-sft-dsw-softkl-t1-besthead (configs/v2-nqbs-sft-dsw-softkl-t1-besthead.json)
+[Fri Dec 18 04:24:52 UTC 2026] TRAIN_END v2-nqbs-sft-dsw-softkl-t1-besthead
+[Fri Dec 18 04:24:52 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_sn 16384
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:26:46 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_sn 32768
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:29:41 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_sn 65536
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:35:56 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_mkmq 16384
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:37:51 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_mkmq 32768
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 99.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:40:51 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_mkmq 65536
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 94.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:47:29 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_vt 16384
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 25.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:49:27 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_vt 32768
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 21.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 04:52:24 UTC 2026] RULER v2-nqbs-sft-dsw-softkl-t1-besthead ruler_vt 65536
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 17.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 100.0,
+      "ruler_vt": 25.33,
+      "avg": 75.11
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 99.0,
+      "ruler_vt": 21.0,
+      "avg": 73.33
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 94.0,
+      "ruler_vt": 17.33,
+      "avg": 70.44
+    }
+  }
+}
+[Fri Dec 18 04:58:56 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead narrativeqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 77.37, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68206.45, "mean_routing_calls": 541.59, "mean_seconds": 20.051277224570512, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 19.48123697936535, "p95_seconds": 24.54430075935088, "peak_memory_bytes_max": 22492449792, "qa_f1": 18.777628698512093, "score_avg": 18.777628698512093, "task": "narrativeqa", "truncation_modes": {"head_tail": 139, "none": 61}, "wall_seconds_estimate": 519.5518111637793}
+[Fri Dec 18 05:08:39 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead qasper
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 82.74, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68390.51, "mean_routing_calls": 579.18, "mean_seconds": 20.209498002890033, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 19.9172960750293, "p95_seconds": 24.38713080435991, "peak_memory_bytes_max": 22492449792, "qa_f1": 27.647384136172366, "score_avg": 27.647384136172366, "task": "qasper", "truncation_modes": {"head_tail": 3, "none": 197}, "wall_seconds_estimate": 522.7698734742589}
+[Fri Dec 18 05:18:24 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead multifieldqa_en
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 41.766666666666666, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34209.32, "mean_routing_calls": 292.3666666666667, "mean_seconds": 10.495485428683459, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.27238936489448, "p95_seconds": 15.373019097000263, "peak_memory_bytes_max": 22491876352, "qa_f1": 32.10961976806254, "score_avg": 32.10961976806254, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 205.29484966909513}
+[Fri Dec 18 05:23:06 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead hotpotqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 21.695, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17127.66, "mean_routing_calls": 151.865, "mean_seconds": 5.501783464821056, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.29899362497963, "p95_seconds": 6.188359421188942, "peak_memory_bytes_max": 21514762752, "qa_f1": 25.035744316221102, "score_avg": 25.035744316221102, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 141.8537190449424}
+[Fri Dec 18 05:26:41 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead 2wikimqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 22.065, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17144.02, "mean_routing_calls": 154.455, "mean_seconds": 5.467013209820725, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.180177198955789, "p95_seconds": 6.265850121504627, "peak_memory_bytes_max": 21514779136, "qa_f1": 19.081784631609015, "score_avg": 19.081784631609015, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 141.099545547273}
+[Fri Dec 18 05:30:19 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead musique
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 23.6, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17188.145, "mean_routing_calls": 165.2, "mean_seconds": 5.705446682376787, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.543589286971837, "p95_seconds": 6.2084400519263, "peak_memory_bytes_max": 21514725888, "qa_f1": 15.49841561342925, "score_avg": 15.49841561342925, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 144.20310207735747}
+[Fri Dec 18 05:33:51 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead gov_report
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 283.37, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 271919.435, "mean_routing_calls": 1983.59, "mean_seconds": 75.64539575230097, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 75.36911111604422, "p95_seconds": 88.06400790866462, "peak_memory_bytes_max": 22494271488, "qa_f1": 16.27862219849315, "score_avg": 16.27862219849315, "task": "gov_report", "truncation_modes": {"head_tail": 30, "none": 170}, "wall_seconds_estimate": 1961.7291596070863}
+[Fri Dec 18 06:07:44 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead qmsum
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 211.645, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 269447.08, "mean_routing_calls": 1481.515, "mean_seconds": 68.3017918083421, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 67.9212322270032, "p95_seconds": 82.5557140714256, "peak_memory_bytes_max": 22494263296, "qa_f1": 21.9856570431675, "score_avg": 21.9856570431675, "task": "qmsum", "truncation_modes": {"head_tail": 70, "none": 130}, "wall_seconds_estimate": 1753.0059538818896}
+[Fri Dec 18 06:37:58 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead multi_news
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 280.385, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 271815.445, "mean_routing_calls": 1962.695, "mean_seconds": 73.23154895488173, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 72.4673850282561, "p95_seconds": 88.47827611605167, "peak_memory_bytes_max": 22494132224, "qa_f1": 18.63598626246974, "score_avg": 18.63598626246974, "task": "multi_news", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 1914.2443354534917}
+[Fri Dec 18 07:11:06 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead trec
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 54.515, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34648.04, "mean_routing_calls": 381.605, "mean_seconds": 11.79652839467395, "metric": "classification", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 11.548921276815236, "p95_seconds": 12.031535414489918, "peak_memory_bytes_max": 22491905024, "qa_f1": 61.5, "score_avg": 61.5, "task": "trec", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 299.3801067452878}
+[Fri Dec 18 07:17:07 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead triviaqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.94, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17240.19, "mean_routing_calls": 174.58, "mean_seconds": 5.852786071121227, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.674064689548686, "p95_seconds": 6.270343061559833, "peak_memory_bytes_max": 21514770944, "qa_f1": 56.23972378851197, "score_avg": 56.23972378851197, "task": "triviaqa", "truncation_modes": {"head_tail": 59, "none": 141}, "wall_seconds_estimate": 151.77464537881315}
+[Fri Dec 18 07:20:41 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead samsum
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 105.95, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69190.425, "mean_routing_calls": 741.65, "mean_seconds": 22.887518408461474, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 23.106305819004774, "p95_seconds": 24.662554011237805, "peak_memory_bytes_max": 22492449792, "qa_f1": 41.9429169528293, "score_avg": 41.9429169528293, "task": "samsum", "truncation_modes": {"head_tail": 14, "none": 186}, "wall_seconds_estimate": 582.8063816106878}
+[Fri Dec 18 07:31:35 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead passage_count
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 25.53, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17259.88, "mean_routing_calls": 178.71, "mean_seconds": 5.927802784983069, "metric": "count", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.541409486439079, "p95_seconds": 6.310636588931084, "peak_memory_bytes_max": 21514758656, "qa_f1": 4.0, "score_avg": 4.0, "task": "passage_count", "truncation_modes": {"head_tail": 96, "none": 104}, "wall_seconds_estimate": 151.6303034350276}
+[Fri Dec 18 07:35:20 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead passage_retrieval_en
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 18.925, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17035.84, "mean_routing_calls": 132.475, "mean_seconds": 5.194259351720103, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 4.982687105424702, "p95_seconds": 6.004524769820269, "peak_memory_bytes_max": 21514787328, "qa_f1": 96.5, "score_avg": 96.5, "task": "passage_retrieval_en", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 135.0749820014462}
+[Fri Dec 18 07:38:41 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead lcc
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 45.208, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34326.892, "mean_routing_calls": 316.456, "mean_seconds": 10.328156958580017, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.305092870490626, "p95_seconds": 11.799063239642418, "peak_memory_bytes_max": 22491995136, "qa_f1": 41.85999999999998, "score_avg": 41.85999999999998, "task": "lcc", "truncation_modes": {"head_tail": 5, "none": 495}, "wall_seconds_estimate": 660.8184672766365}
+[Fri Dec 18 07:50:40 UTC 2026] LB v2-nqbs-sft-dsw-softkl-t1-besthead repobench-p
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 44.49, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34303.04, "mean_routing_calls": 311.43, "mean_seconds": 10.570825781746768, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.676174937514588, "p95_seconds": 12.099630874209106, "peak_memory_bytes_max": 22491974656, "qa_f1": 43.373999999999995, "score_avg": 43.373999999999995, "task": "repobench-p", "truncation_modes": {"head_tail": 98, "none": 402}, "wall_seconds_estimate": 669.9913237709552}
+[Fri Dec 18 08:02:54 UTC 2026] TRAIN v2-nqbs-sft-dsw-selfdense-softkl (configs/v2-nqbs-sft-dsw-selfdense-softkl.json)
+[Fri Dec 18 20:27:25 UTC 2026] TRAIN_END v2-nqbs-sft-dsw-selfdense-softkl
+[Fri Dec 18 20:27:25 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_sn 16384
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 99.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:29:19 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_sn 32768
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 99.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:32:23 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_sn 65536
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 86.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:38:50 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_mkmq 16384
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 53.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:41:08 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_mkmq 32768
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 48.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:44:26 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_mkmq 65536
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 39.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:51:17 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_vt 16384
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 5.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:53:15 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_vt 32768
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 3.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+[Fri Dec 18 20:56:15 UTC 2026] RULER v2-nqbs-sft-dsw-selfdense-softkl ruler_vt 65536
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 2.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 99.0,
+      "ruler_mkmq": 53.0,
+      "ruler_vt": 5.67,
+      "avg": 52.56
+    },
+    "32768": {
+      "ruler_sn": 99.0,
+      "ruler_mkmq": 48.0,
+      "ruler_vt": 3.0,
+      "avg": 50.0
+    },
+    "65536": {
+      "ruler_sn": 86.0,
+      "ruler_mkmq": 39.5,
+      "ruler_vt": 2.33,
+      "avg": 42.61
+    }
+  }
+}
+[Fri Dec 18 21:03:07 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl narrativeqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 81.815, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68360.61, "mean_routing_calls": 572.705, "mean_seconds": 20.607625631880946, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 20.56172421318479, "p95_seconds": 24.430650330148637, "peak_memory_bytes_max": 22492449792, "qa_f1": 17.358157950847755, "score_avg": 17.358157950847755, "task": "narrativeqa", "truncation_modes": {"head_tail": 139, "none": 61}, "wall_seconds_estimate": 532.2767575243488}
+[Fri Dec 18 21:13:25 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl qasper
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 81.9, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68361.34, "mean_routing_calls": 573.3, "mean_seconds": 20.047913594197016, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 20.031754460651428, "p95_seconds": 23.822932447656058, "peak_memory_bytes_max": 22492449792, "qa_f1": 25.145541066194927, "score_avg": 25.145541066194927, "task": "qasper", "truncation_modes": {"head_tail": 3, "none": 197}, "wall_seconds_estimate": 516.455693163909}
+[Fri Dec 18 21:23:18 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl multifieldqa_en
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 42.153333333333336, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34222.473333333335, "mean_routing_calls": 295.0733333333333, "mean_seconds": 10.503157896623016, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.292294174432755, "p95_seconds": 14.839570777816618, "peak_memory_bytes_max": 22491868160, "qa_f1": 34.5089837694271, "score_avg": 34.5089837694271, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 209.518290406093}
+[Fri Dec 18 21:28:01 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl hotpotqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 21.035, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17105.31, "mean_routing_calls": 147.245, "mean_seconds": 5.44803803098388, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.187906116712838, "p95_seconds": 6.160529192048124, "peak_memory_bytes_max": 21514762752, "qa_f1": 23.033510823040924, "score_avg": 23.033510823040924, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 142.33653025282547}
+[Fri Dec 18 21:31:31 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl 2wikimqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 20.88, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17102.8, "mean_routing_calls": 146.16, "mean_seconds": 5.334491570857353, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.123015672434121, "p95_seconds": 6.0857578731374815, "peak_memory_bytes_max": 21514779136, "qa_f1": 17.418646468381098, "score_avg": 17.418646468381098, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 136.9384239227511}
+[Fri Dec 18 21:35:06 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl musique
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 23.545, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17186.255, "mean_routing_calls": 164.815, "mean_seconds": 5.7091874888027085, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.551844047848135, "p95_seconds": 6.242411146615632, "peak_memory_bytes_max": 21514725888, "qa_f1": 13.562450124880392, "score_avg": 13.562450124880392, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 145.78681188682094}
+[Fri Dec 18 21:38:38 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl gov_report
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 283.41, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 271921.03, "mean_routing_calls": 1983.87, "mean_seconds": 75.50816515195649, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 75.80065373820253, "p95_seconds": 86.76321102504151, "peak_memory_bytes_max": 22494212096, "qa_f1": 25.74181364734875, "score_avg": 25.74181364734875, "task": "gov_report", "truncation_modes": {"head_tail": 30, "none": 170}, "wall_seconds_estimate": 1943.8205839823931}
+[Fri Dec 18 22:12:07 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl qmsum
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 215.365, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 269575.565, "mean_routing_calls": 1507.555, "mean_seconds": 68.73270297889597, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 67.9150235899724, "p95_seconds": 83.64183248009066, "peak_memory_bytes_max": 22494261248, "qa_f1": 19.41972674531964, "score_avg": 19.41972674531964, "task": "qmsum", "truncation_modes": {"head_tail": 70, "none": 130}, "wall_seconds_estimate": 1782.7045636889525}
+[Fri Dec 18 22:42:48 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl multi_news
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 307.445, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 272747.005, "mean_routing_calls": 2152.115, "mean_seconds": 76.1071655919915, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 74.77935651945882, "p95_seconds": 89.45999928291421, "peak_memory_bytes_max": 22494222336, "qa_f1": 15.919345612456196, "score_avg": 15.919345612456196, "task": "multi_news", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 1983.495978250634}
+[Fri Dec 18 23:16:34 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl trec
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 54.995, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34664.7, "mean_routing_calls": 384.965, "mean_seconds": 11.851626483162399, "metric": "classification", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 11.641412356402725, "p95_seconds": 12.013447322603316, "peak_memory_bytes_max": 22491900928, "qa_f1": 63.0, "score_avg": 63.0, "task": "trec", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 298.49731489177793}
+[Fri Dec 18 23:22:27 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl triviaqa
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.735, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17233.03, "mean_routing_calls": 173.145, "mean_seconds": 5.795873160148039, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.630839683115482, "p95_seconds": 6.2350865139858795, "peak_memory_bytes_max": 21514770944, "qa_f1": 53.75357769244651, "score_avg": 53.75357769244651, "task": "triviaqa", "truncation_modes": {"head_tail": 59, "none": 141}, "wall_seconds_estimate": 147.62928923824802}
+[Fri Dec 18 23:26:09 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl samsum
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 107.595, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69247.3, "mean_routing_calls": 753.165, "mean_seconds": 23.179193136154208, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 23.47283649002202, "p95_seconds": 24.944377409224398, "peak_memory_bytes_max": 22492449792, "qa_f1": 40.32753603990116, "score_avg": 40.32753603990116, "task": "samsum", "truncation_modes": {"head_tail": 14, "none": 186}, "wall_seconds_estimate": 592.2975535336882}
+[Fri Dec 18 23:37:07 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl passage_count
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 26.535, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17293.555, "mean_routing_calls": 185.745, "mean_seconds": 6.040607788302005, "metric": "count", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.87710404349491, "p95_seconds": 6.280784870567731, "peak_memory_bytes_max": 21514758656, "qa_f1": 2.5, "score_avg": 2.5, "task": "passage_count", "truncation_modes": {"head_tail": 96, "none": 104}, "wall_seconds_estimate": 154.63387668132782}
+[Fri Dec 18 23:40:47 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl passage_retrieval_en
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 20.085, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17075.815, "mean_routing_calls": 140.595, "mean_seconds": 5.310980790336616, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.17806861246936, "p95_seconds": 6.184176187124103, "peak_memory_bytes_max": 21514787328, "qa_f1": 72.5, "score_avg": 72.5, "task": "passage_retrieval_en", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 138.54845871496946}
+[Fri Dec 18 23:44:03 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl lcc
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 45.674, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34343.182, "mean_routing_calls": 319.718, "mean_seconds": 10.40084095004294, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.418940889881924, "p95_seconds": 11.860824834532105, "peak_memory_bytes_max": 22491995136, "qa_f1": 38.42199999999997, "score_avg": 38.42199999999997, "task": "lcc", "truncation_modes": {"head_tail": 5, "none": 495}, "wall_seconds_estimate": 662.0161838959903}
+[Fri Dec 18 23:56:09 UTC 2026] LB v2-nqbs-sft-dsw-selfdense-softkl repobench-p
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 45.9, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34351.666, "mean_routing_calls": 321.3, "mean_seconds": 10.715328329307958, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.705712581053376, "p95_seconds": 12.169902389426714, "peak_memory_bytes_max": 22491982848, "qa_f1": 41.01399999999997, "score_avg": 41.01399999999997, "task": "repobench-p", "truncation_modes": {"head_tail": 98, "none": 402}, "wall_seconds_estimate": 683.0659400229342}
+[Sat Dec 19 00:08:47 UTC 2026] NODE30 EXP1+EXP2 ALL DONE

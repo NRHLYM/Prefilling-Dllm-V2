@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5843.26it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 2, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:17  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 2, "progress": "1/25", "index": 2, "score": 0.1, "seconds": 7.5782281877473, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Whiston\nPassage 14:\nWarrington\nWarrington is a town in the county of Lancashire, England. It is located in"}
+{"rank": 2, "progress": "2/25", "index": 10, "score": 1.0, "seconds": 4.26548990001902, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "James Meredith"}
+{"rank": 2, "progress": "3/25", "index": 18, "score": 0.0, "seconds": 4.193188885692507, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "Trabzon"}
+{"rank": 2, "progress": "4/25", "index": 26, "score": 0.0, "seconds": 4.277644322719425, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Chungwon Choue"}
+{"rank": 2, "progress": "5/25", "index": 34, "score": 0.0, "seconds": 4.613429043907672, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Josh Groban"}
+{"rank": 2, "progress": "6/25", "index": 42, "score": 0.0, "seconds": 4.748197971843183, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "The actress played the character of Jennifer Jennifer Jennifer Jennifer Jennifer Jennifer in the film Back to the Future Part II.\n\nAnswer: Jennifer Jennifer Jennifer Jennifer Jennifer Jennifer Jennifer Jennifer"}
+{"rank": 2, "progress": "7/25", "index": 50, "score": 0.0, "seconds": 4.375820320099592, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "The Big Sleep\nPassage 5:\nThe Big Sleep\nThe Big Sleep (1946) is a film noir directed by Howard Hawks and starring"}
+{"rank": 2, "progress": "8/25", "index": 58, "score": 0.0, "seconds": 3.399569933768362, "full_prefills": 1, "cached_forwards": 17, "routing_calls": 119, "prediction": "Demi Moore\nPassage 13:\nDemi's Birthday Suit\nDemi's Birthday Suit, or The Suit, was a trompe-l'"}
+{"rank": 2, "progress": "9/25", "index": 66, "score": 0.0, "seconds": 4.557691265363246, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Williamsburg, Virginia\nPassage 14:\nJohn Randolph Tyler\nJohn Randolph Tyler (March 19, 1800 – January"}
+{"rank": 2, "progress": "10/25", "index": 74, "score": 0.0, "seconds": 4.10517638316378, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "General"}
+{"rank": 2, "progress": "11/25", "index": 82, "score": 0.15384615384615383, "seconds": 4.560393773950636, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "A suit and a tie"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:03:06  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 2, "progress": "12/25", "index": 90, "score": 0.0, "seconds": 3.497180761769414, "full_prefills": 1, "cached_forwards": 16, "routing_calls": 112, "prediction": "The McKay McKay McKay McKay Chris McKay McKay McKay McKay McKay McKay Chris McKay McKay McKay McKay McKay McKay McKay McKay McKay McKay Chris McKay McKay McKay McKay Chris McKay McKay McKay"}
+{"rank": 2, "progress": "13/25", "index": 98, "score": 0.0, "seconds": 4.504762114025652, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "2008"}
+{"rank": 2, "progress": "14/25", "index": 106, "score": 0.11764705882352941, "seconds": 4.113461885135621, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Cook County\nPassage 14:\nHuntsville, Alabama\nHuntsville is an unincorporated community in southern Jefferson County, Alabama,"}
+{"rank": 2, "progress": "15/25", "index": 114, "score": 0.1111111111111111, "seconds": 4.793633441906422, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Tanzania\n\nPassage 17:\nKirumi Bridge is a cable-stayed bridge in Tanzania.\nKirumi Bridge is a cable-stayed bridge in Tanzania."}
+{"rank": 2, "progress": "16/25", "index": 122, "score": 0.0, "seconds": 4.403501492924988, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "The source of the Orange River of which Kraai River is a tributary is the Senegal River.\n\nExplanation: Kraai River is a tributary"}
+{"rank": 2, "progress": "17/25", "index": 130, "score": 0.0, "seconds": 4.494530176743865, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Bangkok\nPassage 17:\nThe Wild Beach\nThe Wild Beach is a 1966 British adventure film directed by Anthony Mann and starring Richard"}
+{"rank": 2, "progress": "18/25", "index": 138, "score": 0.0, "seconds": 4.567203236743808, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Zhejiang Province"}
+{"rank": 2, "progress": "19/25", "index": 146, "score": 0.0, "seconds": 4.299323543440551, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "The 2009–10 La Liga season"}
+{"rank": 2, "progress": "20/25", "index": 154, "score": 0.0, "seconds": 4.583541102241725, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "1995"}
+{"rank": 2, "progress": "21/25", "index": 162, "score": 0.0, "seconds": 4.120829762425274, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "The rapper who owns Aspiro was inspired by the Everly Brothers when writing Song Cry."}
+{"rank": 2, "progress": "22/25", "index": 170, "score": 0.1111111111111111, "seconds": 4.93064673896879, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Ulises Solís' son, Sebastiano Cabot, was born in 1450 in Venice, Italy. His father, Giovanni Cabot,"}
+{"rank": 2, "progress": "23/25", "index": 178, "score": 0.6666666666666666, "seconds": 3.603782511781901, "full_prefills": 1, "cached_forwards": 19, "routing_calls": 133, "prediction": "Pulitzer Prize"}
+{"rank": 2, "progress": "24/25", "index": 186, "score": 0.0, "seconds": 4.294135814066976, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "The Kubert School"}
+{"rank": 2, "progress": "25/25", "index": 194, "score": 0.0, "seconds": 4.591486130841076, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "1900"}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 2, "score_avg": 9.041528406234288}

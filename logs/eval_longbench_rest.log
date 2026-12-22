@@ -1,0 +1,43 @@
+LB_RESUME 2026-12-02T15:38:42+00:00
+torch 2.8.0+cu128
+rouge_ok
+killed hold 48913
+killed hold 48914
+killed hold 48915
+killed hold 48916
+killed hold 48917
+killed hold 48918
+killed hold 48919
+killed hold 48920
+LONGBENCH_EVAL gov_report 2026-12-02T15:39:40+00:00
+OK lb-gov_report
+LONGBENCH_SCORE gov_report {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 343.28, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 273986.505, "mean_routing_calls": 2402.96, "mean_seconds": 63.546257103732785, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 66.28905627364293, "p95_seconds": 76.17007482328917, "peak_memory_bytes_max": 22494063616, "qa_f1": 15.051981666922472, "score_avg": 15.051981666922472, "task": "gov_report", "truncation_modes": {"head_tail": 30, "none": 170}, "wall_seconds_estimate": 1656.2450277181342}
+LONGBENCH_EVAL qmsum 2026-12-02T16:08:36+00:00
+OK lb-qmsum
+LONGBENCH_SCORE qmsum {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 310.83, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 272869.26, "mean_routing_calls": 2175.81, "mean_seconds": 60.56620837635594, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 63.879080625483766, "p95_seconds": 77.64308011825196, "peak_memory_bytes_max": 22493713408, "qa_f1": 15.693288250503995, "score_avg": 15.693288250503995, "task": "qmsum", "truncation_modes": {"head_tail": 70, "none": 130}, "wall_seconds_estimate": 1616.072537151631}
+LONGBENCH_EVAL multi_news 2026-12-02T16:36:49+00:00
+OK lb-multi_news
+LONGBENCH_SCORE multi_news {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 362.04, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 274630.935, "mean_routing_calls": 2534.28, "mean_seconds": 63.666305496534335, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 65.95302459271625, "p95_seconds": 75.20916020278818, "peak_memory_bytes_max": 22493609984, "qa_f1": 15.149946577803927, "score_avg": 15.149946577803927, "task": "multi_news", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 1660.1571213253774}
+LONGBENCH_EVAL samsum 2026-12-02T17:05:44+00:00
+OK lb-samsum
+LONGBENCH_SCORE samsum {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 111.6, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69385.88, "mean_routing_calls": 781.2, "mean_seconds": 18.66393206249224, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 19.306984989438206, "p95_seconds": 20.27365585907828, "peak_memory_bytes_max": 22491704320, "qa_f1": 30.65092270585318, "score_avg": 30.65092270585318, "task": "samsum", "truncation_modes": {"head_tail": 14, "none": 186}, "wall_seconds_estimate": 475.43255358655006}
+LONGBENCH_EVAL trec 2026-12-02T17:14:48+00:00
+OK lb-trec
+LONGBENCH_SCORE trec {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 56.71, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34723.795, "mean_routing_calls": 396.97, "mean_seconds": 9.56359206492547, "metric": "classification", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 9.453282073838636, "p95_seconds": 9.82861013941001, "peak_memory_bytes_max": 22490791936, "qa_f1": 44.5, "score_avg": 44.5, "task": "trec", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 242.29852800350636}
+LONGBENCH_EVAL triviaqa 2026-12-02T17:20:07+00:00
+OK lb-triviaqa
+LONGBENCH_SCORE triviaqa {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 27.025, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17312.43, "mean_routing_calls": 189.175, "mean_seconds": 4.6414104221249, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 4.736218023812398, "p95_seconds": 5.1325442716944965, "peak_memory_bytes_max": 21514433024, "qa_f1": 77.40072331050592, "score_avg": 77.40072331050592, "task": "triviaqa", "truncation_modes": {"head_tail": 59, "none": 141}, "wall_seconds_estimate": 120.23722796095535}
+LONGBENCH_EVAL passage_count 2026-12-02T17:23:22+00:00
+OK lb-passage_count
+LONGBENCH_SCORE passage_count {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 23.525, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17191.375, "mean_routing_calls": 164.675, "mean_seconds": 4.284613896631636, "metric": "count", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 4.529938546242192, "p95_seconds": 5.18816819707863, "peak_memory_bytes_max": 21514433024, "qa_f1": 2.0791666666666666, "score_avg": 2.0791666666666666, "task": "passage_count", "truncation_modes": {"head_tail": 96, "none": 104}, "wall_seconds_estimate": 112.2680518985726}
+LONGBENCH_EVAL passage_retrieval_en 2026-12-02T17:26:22+00:00
+OK lb-passage_retrieval_en
+LONGBENCH_SCORE passage_retrieval_en {"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 23.855, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17205.905, "mean_routing_calls": 166.985, "mean_seconds": 4.422532785672229, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 4.286437909118831, "p95_seconds": 5.07545260253828, "peak_memory_bytes_max": 21514433024, "qa_f1": 3.542063492063493, "score_avg": 3.542063492063493, "task": "passage_retrieval_en", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 113.24712350871414}
+LONGBENCH_EVAL lcc 2026-12-02T17:29:19+00:00
+OK lb-lcc
+LONGBENCH_SCORE lcc {"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 56.556, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34718.362, "mean_routing_calls": 395.892, "mean_seconds": 9.198211318385788, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 9.322504457784817, "p95_seconds": 9.879898522235454, "peak_memory_bytes_max": 22490791936, "qa_f1": 28.910000000000004, "score_avg": 28.910000000000004, "task": "lcc", "truncation_modes": {"head_tail": 5, "none": 495}, "wall_seconds_estimate": 586.1477998131886}
+LONGBENCH_EVAL repobench-p 2026-12-02T17:40:01+00:00
+OK lb-repobench-p
+LONGBENCH_SCORE repobench-p {"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 52.796, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34589.752, "mean_routing_calls": 369.572, "mean_seconds": 9.019376467925497, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 9.49140626611188, "p95_seconds": 10.095985956862569, "peak_memory_bytes_max": 22490791936, "qa_f1": 35.39199999999997, "score_avg": 35.39199999999997, "task": "repobench-p", "truncation_modes": {"head_tail": 98, "none": 402}, "wall_seconds_estimate": 577.2669959757477}
+LB_DONE 2026-12-02T17:50:51+00:00
+LB_EXIT 0 2026-12-02T17:50:51+00:00

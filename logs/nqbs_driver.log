@@ -1,0 +1,228 @@
+waiting for upload 18:16:43
+waiting for upload 18:17:43
+waiting for upload 18:18:43
+waiting for upload 18:19:43
+waiting for upload 18:20:43
+waiting for upload 18:21:43
+waiting for upload 18:22:43
+waiting for upload 18:23:43
+waiting for upload 18:24:43
+waiting for upload 18:25:43
+waiting for upload 18:26:43
+waiting for upload 18:27:43
+waiting for upload 18:28:43
+waiting for upload 18:29:43
+waiting for upload 18:30:43
+waiting for upload 18:31:43
+waiting for upload 18:32:43
+waiting for upload 18:33:43
+waiting for upload 18:34:43
+waiting for upload 18:35:43
+waiting for upload 18:36:43
+waiting for upload 18:37:43
+waiting for upload 18:38:43
+waiting for upload 18:39:43
+waiting for upload 18:40:43
+waiting for upload 18:41:43
+waiting for upload 18:42:43
+waiting for upload 18:43:43
+waiting for upload 18:44:43
+waiting for upload 18:45:43
+waiting for upload 18:46:43
+waiting for upload 18:47:43
+waiting for upload 18:48:43
+waiting for upload 18:49:43
+waiting for upload 18:50:43
+waiting for upload 18:51:43
+waiting for upload 18:52:43
+waiting for upload 18:53:43
+waiting for upload 18:54:43
+waiting for upload 18:55:43
+waiting for upload 18:56:43
+waiting for upload 18:57:43
+waiting for upload 18:58:43
+waiting for upload 18:59:43
+waiting for upload 19:00:43
+waiting for upload 19:01:43
+waiting for upload 19:02:43
+waiting for upload 19:03:43
+waiting for upload 19:04:43
+waiting for upload 19:05:43
+waiting for upload 19:06:43
+waiting for upload 19:07:43
+waiting for upload 19:08:43
+waiting for upload 19:09:43
+waiting for upload 19:10:43
+waiting for upload 19:11:43
+waiting for upload 19:12:43
+waiting for upload 19:13:43
+waiting for upload 19:14:43
+waiting for upload 19:15:43
+waiting for upload 19:16:43
+waiting for upload 19:17:43
+waiting for upload 19:18:43
+waiting for upload 19:19:43
+waiting for upload 19:20:43
+waiting for upload 19:21:43
+waiting for upload 19:22:43
+waiting for upload 19:23:43
+waiting for upload 19:24:43
+waiting for upload 19:25:43
+waiting for upload 19:26:43
+waiting for upload 19:27:43
+{
+  "records": 39904,
+  "parsed": 37057,
+  "gold_rel_pos_quantiles": [
+    0.4,
+    0.706,
+    0.917,
+    0.985,
+    1.0
+  ],
+  "gold_rel_pos_deciles": [
+    0.02,
+    0.023,
+    0.026,
+    0.03,
+    0.038,
+    0.048,
+    0.061,
+    0.081,
+    0.139,
+    0.535
+  ]
+}
+passage order flag: '--shuffle-passages'
+{
+  "nq_seen": 32911,
+  "nq_parse": 2331,
+  "nq_longbench_gold": 580,
+  "nq_longbench_distractor": 40584,
+  "nq_fit": 0,
+  "bs_seen": 5058,
+  "bs_parse": 0,
+  "bs_long_summary": 1990,
+  "bs_fit": 7,
+  "bs_longbench": 61,
+  "gold_rel_pos_source_quantiles": [
+    0.401,
+    0.705,
+    0.917,
+    0.984,
+    1.0
+  ],
+  "gold_rel_pos_output_quantiles": [
+    0.099,
+    0.25,
+    0.495,
+    0.75,
+    0.903
+  ],
+  "nq_docs_out_quantiles": [
+    63,
+    75,
+    95,
+    102,
+    106
+  ],
+  "nq_kept": 30000,
+  "booksum_kept": 3000,
+  "longbench_shingles": 9152414
+}
+samples=33000 holdout=128 steps=4109
+killed hold 52050
+killed hold 52051
+killed hold 52052
+killed hold 52053
+killed hold 52054
+killed hold 52055
+killed hold 52056
+killed hold 52057
+TRAIN configs/v2-nqbs-sft-dsw.json Sun Dec  6 19:34:55 UTC 2026
+TRAIN_END configs/v2-nqbs-sft-dsw.json Mon Dec  7 07:46:22 UTC 2026
+RULER v2-nqbs-sft-dsw ruler_sn 16384 Mon Dec  7 07:46:27 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_sn 32768 Mon Dec  7 07:48:15 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_sn 65536 Mon Dec  7 07:51:04 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_mkmq 16384 Mon Dec  7 07:57:17 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 99.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_mkmq 32768 Mon Dec  7 07:59:21 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 98.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_mkmq 65536 Mon Dec  7 08:02:30 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 95.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_vt 16384 Mon Dec  7 08:09:17 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 26.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_vt 32768 Mon Dec  7 08:11:07 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 23.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw ruler_vt 65536 Mon Dec  7 08:14:11 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 11.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 99.5,
+      "ruler_vt": 26.33,
+      "avg": 75.28
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 98.5,
+      "ruler_vt": 23.0,
+      "avg": 73.83
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 95.5,
+      "ruler_vt": 11.33,
+      "avg": 68.94
+    }
+  }
+}
+TRAIN configs/v2-nqbs-sft-dsw-xlayer.json Mon Dec  7 08:20:46 UTC 2026
+TRAIN_END configs/v2-nqbs-sft-dsw-xlayer.json Mon Dec  7 20:36:05 UTC 2026
+RULER v2-nqbs-sft-dsw-xlayer ruler_sn 16384 Mon Dec  7 20:36:10 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_sn 32768 Mon Dec  7 20:37:56 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_sn 65536 Mon Dec  7 20:40:46 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_mkmq 16384 Mon Dec  7 20:46:55 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 99.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_mkmq 32768 Mon Dec  7 20:48:53 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 98.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_mkmq 65536 Mon Dec  7 20:52:01 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 95.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_vt 16384 Mon Dec  7 20:58:40 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 18.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_vt 32768 Mon Dec  7 21:00:38 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 16.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-xlayer ruler_vt 65536 Mon Dec  7 21:03:41 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 13.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 99.0,
+      "ruler_vt": 18.33,
+      "avg": 72.44
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 98.0,
+      "ruler_vt": 16.33,
+      "avg": 71.44
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 95.0,
+      "ruler_vt": 13.33,
+      "avg": 69.44
+    }
+  }
+}
+NQBS_SFT_DONE

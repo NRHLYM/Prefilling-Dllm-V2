@@ -1,0 +1,237 @@
+killed hold 4180
+killed hold 4181
+killed hold 4182
+killed hold 4183
+killed hold 4184
+killed hold 4185
+killed hold 4186
+killed hold 4187
+TRAIN v2-nqbs-sft-dsw-lastdense-nosink-softkl Mon Dec 14 12:16:33 UTC 2026
+TRAIN_END v2-nqbs-sft-dsw-lastdense-nosink-softkl Tue Dec 15 00:35:32 UTC 2026
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_sn 16384 Tue Dec 15 00:35:37 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_sn 32768 Tue Dec 15 00:37:24 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_sn 65536 Tue Dec 15 00:40:12 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_mkmq 16384 Tue Dec 15 00:46:36 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 91.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_mkmq 32768 Tue Dec 15 00:48:36 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 88.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_mkmq 65536 Tue Dec 15 00:51:44 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 82.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_vt 16384 Tue Dec 15 00:58:39 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 10.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_vt 32768 Tue Dec 15 01:00:35 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 7.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink-softkl ruler_vt 65536 Tue Dec 15 01:03:38 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 5.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 91.5,
+      "ruler_vt": 10.67,
+      "avg": 67.39
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 88.5,
+      "ruler_vt": 7.67,
+      "avg": 65.39
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 82.5,
+      "ruler_vt": 5.67,
+      "avg": 62.72
+    }
+  }
+}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl narrativeqa Tue Dec 15 01:10:20 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 90.565, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68661.29, "mean_routing_calls": 543.39, "mean_seconds": 21.01649758427404, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 21.292247611563653, "p95_seconds": 23.959510099980978, "peak_memory_bytes_max": 22485325824, "qa_f1": 20.944786700477785, "score_avg": 20.944786700477785, "task": "narrativeqa", "truncation_modes": {"head_tail": 139, "none": 61}, "wall_seconds_estimate": 546.4599448814988}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl qasper Tue Dec 15 01:20:40 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 84.28, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68442.78, "mean_routing_calls": 505.68, "mean_seconds": 19.851042958009057, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 19.799915194045752, "p95_seconds": 23.323575503169558, "peak_memory_bytes_max": 22485325824, "qa_f1": 28.16711895792856, "score_avg": 28.16711895792856, "task": "qasper", "truncation_modes": {"head_tail": 3, "none": 197}, "wall_seconds_estimate": 511.18481306685135}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl multifieldqa_en Tue Dec 15 01:30:22 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 42.49333333333333, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34233.99333333333, "mean_routing_calls": 254.96, "mean_seconds": 10.094524646593879, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.105156622361392, "p95_seconds": 11.824005337874404, "peak_memory_bytes_max": 22484310016, "qa_f1": 37.85136655086269, "score_avg": 37.85136655086269, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 196.67612769966945}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl hotpotqa Tue Dec 15 01:34:46 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 22.63, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17159.78, "mean_routing_calls": 135.78, "mean_seconds": 5.316880235257559, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.338583207689226, "p95_seconds": 6.061083789705298, "peak_memory_bytes_max": 21509945856, "qa_f1": 26.386242336881413, "score_avg": 26.386242336881413, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 137.01413894444704}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl 2wikimqa Tue Dec 15 01:38:14 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 22.13, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17146.05, "mean_routing_calls": 132.78, "mean_seconds": 5.18427390184952, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.163629194488749, "p95_seconds": 6.094523014803414, "peak_memory_bytes_max": 21509945856, "qa_f1": 15.06480654130514, "score_avg": 15.06480654130514, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 133.12433153158054}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl musique Tue Dec 15 01:41:28 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.075, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17204.375, "mean_routing_calls": 144.45, "mean_seconds": 5.5147806085157205, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.513380439020693, "p95_seconds": 6.166110642417334, "peak_memory_bytes_max": 21509945856, "qa_f1": 19.651897783224843, "score_avg": 19.651897783224843, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 143.99539460614324}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl gov_report Tue Dec 15 01:45:08 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 264.85, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 271281.185, "mean_routing_calls": 1589.1, "mean_seconds": 72.13242330045672, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 71.92796011455357, "p95_seconds": 84.16622426668182, "peak_memory_bytes_max": 22486762496, "qa_f1": 22.611609436712136, "score_avg": 22.611609436712136, "task": "gov_report", "truncation_modes": {"head_tail": 30, "none": 170}, "wall_seconds_estimate": 1835.4794772099704}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl qmsum Tue Dec 15 02:16:52 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 227.13, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 269980.935, "mean_routing_calls": 1362.78, "mean_seconds": 68.9208821617742, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 68.66055136895739, "p95_seconds": 84.79192902345676, "peak_memory_bytes_max": 22486533120, "qa_f1": 21.866151193863608, "score_avg": 21.866151193863608, "task": "qmsum", "truncation_modes": {"head_tail": 70, "none": 130}, "wall_seconds_estimate": 1781.3084706990048}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl multi_news Tue Dec 15 02:47:42 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 256.45, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 270989.26, "mean_routing_calls": 1538.7, "mean_seconds": 69.51469612419838, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 69.22292974335141, "p95_seconds": 81.62861353824847, "peak_memory_bytes_max": 22486533120, "qa_f1": 15.585904584452178, "score_avg": 15.585904584452178, "task": "multi_news", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 1791.5305484239943}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl samsum Tue Dec 15 03:18:45 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 101.25, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69028.61, "mean_routing_calls": 607.5, "mean_seconds": 21.92782717832597, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 22.215291601372883, "p95_seconds": 24.23190895190928, "peak_memory_bytes_max": 22485325824, "qa_f1": 43.87371422784121, "score_avg": 43.87371422784121, "task": "samsum", "truncation_modes": {"head_tail": 14, "none": 186}, "wall_seconds_estimate": 556.9246496176347}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl trec Tue Dec 15 03:29:13 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 55.17, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34670.525, "mean_routing_calls": 331.02, "mean_seconds": 11.505763456900604, "metric": "classification", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 11.408439232502133, "p95_seconds": 11.807346718572079, "peak_memory_bytes_max": 22484310016, "qa_f1": 60.0, "score_avg": 60.0, "task": "trec", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 289.3972763218917}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl triviaqa Tue Dec 15 03:35:15 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.155, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17213.185, "mean_routing_calls": 144.93, "mean_seconds": 5.466847657768522, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.532041783444583, "p95_seconds": 6.157627330743707, "peak_memory_bytes_max": 21509945856, "qa_f1": 52.27795333455095, "score_avg": 52.27795333455095, "task": "triviaqa", "truncation_modes": {"head_tail": 59, "none": 141}, "wall_seconds_estimate": 141.63711989903823}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl passage_count Tue Dec 15 03:38:53 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 26.795, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17302.515, "mean_routing_calls": 160.77, "mean_seconds": 5.784017244158313, "metric": "count", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.779176011448726, "p95_seconds": 6.172682739724405, "peak_memory_bytes_max": 21509945856, "qa_f1": 1.5, "score_avg": 1.5, "task": "passage_count", "truncation_modes": {"head_tail": 96, "none": 104}, "wall_seconds_estimate": 147.27361972490326}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl passage_retrieval_en Tue Dec 15 03:42:23 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 19.515, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17056.085, "mean_routing_calls": 117.09, "mean_seconds": 4.986025127773173, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.032144004013389, "p95_seconds": 6.114990874659269, "peak_memory_bytes_max": 21509945856, "qa_f1": 86.54166666666669, "score_avg": 86.54166666666669, "task": "passage_retrieval_en", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 129.91029453184456}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl lcc Tue Dec 15 03:45:51 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 42.43, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34231.178, "mean_routing_calls": 254.58, "mean_seconds": 9.854775728749111, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 9.841390966437757, "p95_seconds": 11.423818265995942, "peak_memory_bytes_max": 22484310016, "qa_f1": 40.24000000000002, "score_avg": 40.24000000000002, "task": "lcc", "truncation_modes": {"head_tail": 5, "none": 495}, "wall_seconds_estimate": 630.3897303123958}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink-softkl repobench-p Tue Dec 15 03:57:28 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 43.714, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34276.302, "mean_routing_calls": 262.284, "mean_seconds": 10.218785231588408, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.364210828440264, "p95_seconds": 11.848135497258044, "peak_memory_bytes_max": 22484310016, "qa_f1": 43.51399999999998, "score_avg": 43.51399999999998, "task": "repobench-p", "truncation_modes": {"head_tail": 98, "none": 402}, "wall_seconds_estimate": 655.7852349542081}
+MODEL_DONE v2-nqbs-sft-dsw-lastdense-nosink-softkl Tue Dec 15 04:09:39 UTC 2026
+TRAIN v2-nqbs-sft-dsw-l19-softkl Tue Dec 15 04:09:44 UTC 2026
+TRAIN_END v2-nqbs-sft-dsw-l19-softkl Tue Dec 15 16:25:02 UTC 2026
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_sn 16384 Tue Dec 15 16:25:07 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_sn 32768 Tue Dec 15 16:26:53 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_sn 65536 Tue Dec 15 16:29:46 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_mkmq 16384 Tue Dec 15 16:36:06 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 96.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_mkmq 32768 Tue Dec 15 16:37:59 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 96.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_mkmq 65536 Tue Dec 15 16:40:56 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 95.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_vt 16384 Tue Dec 15 16:47:34 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 20.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_vt 32768 Tue Dec 15 16:49:28 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 11.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-l19-softkl ruler_vt 65536 Tue Dec 15 16:52:24 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 7.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 96.0,
+      "ruler_vt": 20.33,
+      "avg": 72.11
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 96.5,
+      "ruler_vt": 11.33,
+      "avg": 69.28
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 95.0,
+      "ruler_vt": 7.67,
+      "avg": 67.56
+    }
+  }
+}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl narrativeqa Tue Dec 15 16:59:04 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 84.245, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68442.86, "mean_routing_calls": 589.715, "mean_seconds": 20.592644522476476, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 20.833746758988127, "p95_seconds": 24.573313691909423, "peak_memory_bytes_max": 22491794432, "qa_f1": 14.328942236413116, "score_avg": 14.328942236413116, "task": "narrativeqa", "truncation_modes": {"head_tail": 139, "none": 61}, "wall_seconds_estimate": 534.5586991407908}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl qasper Tue Dec 15 17:09:17 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 73.01, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68055.255, "mean_routing_calls": 511.07, "mean_seconds": 18.82324118608609, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 18.92565630702302, "p95_seconds": 22.518730520620007, "peak_memory_bytes_max": 22491794432, "qa_f1": 22.580839389004808, "score_avg": 22.580839389004808, "task": "qasper", "truncation_modes": {"head_tail": 3, "none": 197}, "wall_seconds_estimate": 489.41846566367894}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl multifieldqa_en Tue Dec 15 17:18:35 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 43.20666666666666, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34258.74, "mean_routing_calls": 302.44666666666666, "mean_seconds": 10.300568621534234, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.233230825979263, "p95_seconds": 12.15882327223662, "peak_memory_bytes_max": 22490791936, "qa_f1": 33.101282623705515, "score_avg": 33.101282623705515, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 204.44470799481496}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl hotpotqa Tue Dec 15 17:23:15 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 21.965, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17137.09, "mean_routing_calls": 153.755, "mean_seconds": 5.308495973658283, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.3126284084282815, "p95_seconds": 6.226824093819596, "peak_memory_bytes_max": 21514433024, "qa_f1": 26.49632823015392, "score_avg": 26.49632823015392, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 135.95114575652406}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl 2wikimqa Tue Dec 15 17:26:45 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 21.975, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17140.915, "mean_routing_calls": 153.825, "mean_seconds": 5.2419408985693, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.2228025225922465, "p95_seconds": 6.123251638654618, "peak_memory_bytes_max": 21514433024, "qa_f1": 21.10130224556879, "score_avg": 21.10130224556879, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 133.54193365713581}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl musique Tue Dec 15 17:30:04 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 23.925, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17199.195, "mean_routing_calls": 167.475, "mean_seconds": 5.581375304395333, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.557790912222117, "p95_seconds": 6.26475987827871, "peak_memory_bytes_max": 21514433024, "qa_f1": 16.202919488603108, "score_avg": 16.202919488603108, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 143.54667360242456}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl gov_report Tue Dec 15 17:33:40 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 252.975, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 270870.335, "mean_routing_calls": 1770.825, "mean_seconds": 71.84121118868934, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 71.23330052755773, "p95_seconds": 84.41708532653283, "peak_memory_bytes_max": 22493609984, "qa_f1": 7.111070985217824, "score_avg": 7.111070985217824, "task": "gov_report", "truncation_modes": {"head_tail": 30, "none": 170}, "wall_seconds_estimate": 1851.0742535120808}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl qmsum Tue Dec 15 18:05:44 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 222.035, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 269805.825, "mean_routing_calls": 1554.245, "mean_seconds": 69.00477665080456, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 68.4571591890417, "p95_seconds": 87.27609279768075, "peak_memory_bytes_max": 22493937664, "qa_f1": 21.08784533178648, "score_avg": 21.08784533178648, "task": "qmsum", "truncation_modes": {"head_tail": 70, "none": 130}, "wall_seconds_estimate": 1778.7576952953823}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl multi_news Tue Dec 15 18:36:35 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 289.635, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 272133.005, "mean_routing_calls": 2027.445, "mean_seconds": 73.80390903051477, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 73.41547538992018, "p95_seconds": 88.46898583741859, "peak_memory_bytes_max": 22493933568, "qa_f1": 2.5294635828283827, "score_avg": 2.5294635828283827, "task": "multi_news", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 1888.027794240974}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl samsum Tue Dec 15 19:09:20 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 106.665, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69214.96, "mean_routing_calls": 746.655, "mean_seconds": 22.788758193235843, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 22.916256112977862, "p95_seconds": 24.66482505511958, "peak_memory_bytes_max": 22491822080, "qa_f1": 39.42508576905998, "score_avg": 39.42508576905998, "task": "samsum", "truncation_modes": {"head_tail": 14, "none": 186}, "wall_seconds_estimate": 578.256863836199}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl trec Tue Dec 15 19:20:06 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 56.2, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34706.215, "mean_routing_calls": 393.4, "mean_seconds": 11.777391460954677, "metric": "classification", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 11.676068673375994, "p95_seconds": 12.062072469736448, "peak_memory_bytes_max": 22490791936, "qa_f1": 62.5, "score_avg": 62.5, "task": "trec", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 297.21013308130205}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl triviaqa Tue Dec 15 19:26:15 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 25.475, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17258.38, "mean_routing_calls": 178.325, "mean_seconds": 5.681196957856883, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.771090312162414, "p95_seconds": 6.21922720046714, "peak_memory_bytes_max": 21514433024, "qa_f1": 57.304375978727414, "score_avg": 57.304375978727414, "task": "triviaqa", "truncation_modes": {"head_tail": 59, "none": 141}, "wall_seconds_estimate": 145.59079466201365}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl passage_count Tue Dec 15 19:29:54 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.5, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17224.38, "mean_routing_calls": 171.5, "mean_seconds": 5.616980549008585, "metric": "count", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.59927567304112, "p95_seconds": 6.303269722592086, "peak_memory_bytes_max": 21514433024, "qa_f1": 5.0, "score_avg": 5.0, "task": "passage_count", "truncation_modes": {"head_tail": 96, "none": 104}, "wall_seconds_estimate": 147.66547491308302}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl passage_retrieval_en Tue Dec 15 19:33:31 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 17.785, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 16996.58, "mean_routing_calls": 124.495, "mean_seconds": 4.855703878675122, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 4.809651005314663, "p95_seconds": 6.090160623262634, "peak_memory_bytes_max": 21514433024, "qa_f1": 89.6, "score_avg": 89.6, "task": "passage_retrieval_en", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 128.7678841627203}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl lcc Tue Dec 15 19:36:57 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 44.852, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34314.73, "mean_routing_calls": 313.964, "mean_seconds": 10.194483501307666, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.298704884713516, "p95_seconds": 11.784251448325811, "peak_memory_bytes_max": 22490791936, "qa_f1": 36.254000000000005, "score_avg": 36.254000000000005, "task": "lcc", "truncation_modes": {"head_tail": 5, "none": 495}, "wall_seconds_estimate": 653.3063849289902}
+LONGBENCH v2-nqbs-sft-dsw-l19-softkl repobench-p Tue Dec 15 19:49:05 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 45.466, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34336.852, "mean_routing_calls": 318.262, "mean_seconds": 10.572780986179598, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.70439340500161, "p95_seconds": 12.159578629210591, "peak_memory_bytes_max": 22490791936, "qa_f1": 41.419999999999995, "score_avg": 41.419999999999995, "task": "repobench-p", "truncation_modes": {"head_tail": 98, "none": 402}, "wall_seconds_estimate": 684.8036197302863}
+MODEL_DONE v2-nqbs-sft-dsw-l19-softkl Tue Dec 15 20:01:43 UTC 2026
+TRAIN v2-nqbs-sft-dsw-lastdense-nosink Tue Dec 15 20:01:48 UTC 2026
+TRAIN_END v2-nqbs-sft-dsw-lastdense-nosink Wed Dec 16 08:19:31 UTC 2026
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_sn 16384 Wed Dec 16 08:19:36 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_sn 32768 Wed Dec 16 08:21:20 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_sn 65536 Wed Dec 16 08:24:06 UTC 2026
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 100.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_mkmq 16384 Wed Dec 16 08:30:26 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 95.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_mkmq 32768 Wed Dec 16 08:32:29 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 90.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_mkmq 65536 Wed Dec 16 08:35:37 UTC 2026
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 84.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_vt 16384 Wed Dec 16 08:42:22 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 3.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_vt 32768 Wed Dec 16 08:44:18 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 1.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER v2-nqbs-sft-dsw-lastdense-nosink ruler_vt 65536 Wed Dec 16 08:47:26 UTC 2026
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 1.67, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 95.5,
+      "ruler_vt": 3.33,
+      "avg": 66.28
+    },
+    "32768": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 90.5,
+      "ruler_vt": 1.67,
+      "avg": 64.06
+    },
+    "65536": {
+      "ruler_sn": 100.0,
+      "ruler_mkmq": 84.5,
+      "ruler_vt": 1.67,
+      "avg": 62.06
+    }
+  }
+}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink narrativeqa Wed Dec 16 08:54:08 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 84.18, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68441.735, "mean_routing_calls": 505.08, "mean_seconds": 20.297232403978704, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 20.555217646062374, "p95_seconds": 23.843105575814846, "peak_memory_bytes_max": 22485573632, "qa_f1": 16.22169385847466, "score_avg": 16.22169385847466, "task": "narrativeqa", "truncation_modes": {"head_tail": 139, "none": 61}, "wall_seconds_estimate": 529.1388801671565}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink qasper Wed Dec 16 09:04:15 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 78.285, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 68236.56, "mean_routing_calls": 469.71, "mean_seconds": 19.17078850495862, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 19.226385389920324, "p95_seconds": 23.021783274947666, "peak_memory_bytes_max": 22485573632, "qa_f1": 25.153272659154233, "score_avg": 25.153272659154233, "task": "qasper", "truncation_modes": {"head_tail": 3, "none": 197}, "wall_seconds_estimate": 493.8161997445859}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink multifieldqa_en Wed Dec 16 09:13:40 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 150, "fallback_max": 0, "mean_cached_forwards": 42.45333333333333, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34233.08, "mean_routing_calls": 254.72, "mean_seconds": 10.111082540797069, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.176132878754288, "p95_seconds": 12.447128915041672, "peak_memory_bytes_max": 22484310016, "qa_f1": 30.584325668169065, "score_avg": 30.584325668169065, "task": "multifieldqa_en", "truncation_modes": {"head_tail": 1, "none": 149}, "wall_seconds_estimate": 196.58248195564374}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink hotpotqa Wed Dec 16 09:18:06 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 22.14, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17143.14, "mean_routing_calls": 132.84, "mean_seconds": 5.263142877945211, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.29512826143764, "p95_seconds": 6.105499953823164, "peak_memory_bytes_max": 21509945856, "qa_f1": 23.351292011156332, "score_avg": 23.351292011156332, "task": "hotpotqa", "truncation_modes": {"head_tail": 74, "none": 126}, "wall_seconds_estimate": 134.3373175188899}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink 2wikimqa Wed Dec 16 09:21:30 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 22.08, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17144.345, "mean_routing_calls": 132.48, "mean_seconds": 5.191635793566238, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.154522855300456, "p95_seconds": 6.059015740337781, "peak_memory_bytes_max": 21509945856, "qa_f1": 20.795631271477966, "score_avg": 20.795631271477966, "task": "2wikimqa", "truncation_modes": {"head_tail": 6, "none": 194}, "wall_seconds_estimate": 135.17473333934322}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink musique Wed Dec 16 09:24:58 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.645, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17223.67, "mean_routing_calls": 147.87, "mean_seconds": 5.5409004105255, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.56911211903207, "p95_seconds": 6.1157077491749074, "peak_memory_bytes_max": 21509945856, "qa_f1": 13.863068640425302, "score_avg": 13.863068640425302, "task": "musique", "truncation_modes": {"head_tail": 164, "none": 36}, "wall_seconds_estimate": 143.27035356359556}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink gov_report Wed Dec 16 09:28:34 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 250.31, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 270779.41, "mean_routing_calls": 1501.86, "mean_seconds": 70.50129644946894, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 69.83007471007295, "p95_seconds": 82.65566010216716, "peak_memory_bytes_max": 22487142400, "qa_f1": 17.7848304879224, "score_avg": 17.7848304879224, "task": "gov_report", "truncation_modes": {"head_tail": 30, "none": 170}, "wall_seconds_estimate": 1802.3149483334273}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink qmsum Wed Dec 16 09:59:49 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 194.23, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 268846.625, "mean_routing_calls": 1165.38, "mean_seconds": 65.15327327343402, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 62.36660281405784, "p95_seconds": 86.32042489915621, "peak_memory_bytes_max": 22487445504, "qa_f1": 20.711001292716443, "score_avg": 20.711001292716443, "task": "qmsum", "truncation_modes": {"head_tail": 70, "none": 130}, "wall_seconds_estimate": 1679.8767388951965}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink multi_news Wed Dec 16 10:29:01 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 249.52, "mean_full_prefills": 16.0, "mean_recomputed_tokens": 270750.825, "mean_routing_calls": 1497.12, "mean_seconds": 68.6618537038844, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 67.82120596407913, "p95_seconds": 85.85063656650017, "peak_memory_bytes_max": 22487445504, "qa_f1": 20.94491482401936, "score_avg": 20.94491482401936, "task": "multi_news", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 1759.8127862126566}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink samsum Wed Dec 16 10:59:37 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 111.48, "mean_full_prefills": 4.0, "mean_recomputed_tokens": 69381.03, "mean_routing_calls": 668.88, "mean_seconds": 22.965061817944516, "metric": "rouge_l", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 23.429681539535522, "p95_seconds": 24.376071298355235, "peak_memory_bytes_max": 22485325824, "qa_f1": 41.47166485275263, "score_avg": 41.47166485275263, "task": "samsum", "truncation_modes": {"head_tail": 14, "none": 186}, "wall_seconds_estimate": 582.8767674542032}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink trec Wed Dec 16 11:10:32 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 54.695, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34654.235, "mean_routing_calls": 328.17, "mean_seconds": 11.435554924653843, "metric": "classification", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 11.354536015540361, "p95_seconds": 11.944328264333308, "peak_memory_bytes_max": 22484310016, "qa_f1": 61.0, "score_avg": 61.0, "task": "trec", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 289.19985563121736}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink triviaqa Wed Dec 16 11:16:38 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 24.51, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17225.635, "mean_routing_calls": 147.06, "mean_seconds": 5.484088186416775, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.488643215037882, "p95_seconds": 6.135168194933795, "peak_memory_bytes_max": 21509945856, "qa_f1": 34.663570864161194, "score_avg": 34.663570864161194, "task": "triviaqa", "truncation_modes": {"head_tail": 59, "none": 141}, "wall_seconds_estimate": 140.56088896794245}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink passage_count Wed Dec 16 11:20:05 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 25.315, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17251.065, "mean_routing_calls": 151.89, "mean_seconds": 5.614716411342378, "metric": "count", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.6353125523310155, "p95_seconds": 6.12979102875106, "peak_memory_bytes_max": 21509945856, "qa_f1": 3.0, "score_avg": 3.0, "task": "passage_count", "truncation_modes": {"head_tail": 96, "none": 104}, "wall_seconds_estimate": 142.7175726913847}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink passage_retrieval_en Wed Dec 16 11:23:46 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 200, "fallback_max": 0, "mean_cached_forwards": 20.345, "mean_full_prefills": 1.0, "mean_recomputed_tokens": 17085.17, "mean_routing_calls": 122.07, "mean_seconds": 5.060926095806062, "metric": "retrieval", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 5.070267437491566, "p95_seconds": 6.036573929479346, "peak_memory_bytes_max": 21509945856, "qa_f1": 91.16666666666669, "score_avg": 91.16666666666669, "task": "passage_retrieval_en", "truncation_modes": {"none": 200}, "wall_seconds_estimate": 130.437186261639}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink lcc Wed Dec 16 11:27:05 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 42.368, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34229.288, "mean_routing_calls": 254.208, "mean_seconds": 9.830496380791068, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 9.886192252393812, "p95_seconds": 11.459453149046746, "peak_memory_bytes_max": 22484310016, "qa_f1": 41.38399999999995, "score_avg": 41.38399999999995, "task": "lcc", "truncation_modes": {"head_tail": 5, "none": 495}, "wall_seconds_estimate": 631.3988889581524}
+LONGBENCH v2-nqbs-sft-dsw-lastdense-nosink repobench-p Wed Dec 16 11:38:42 UTC 2026
+{"cache_mode": "native_route_compact_gqa", "examples": 500, "fallback_max": 0, "mean_cached_forwards": 42.82, "mean_full_prefills": 2.0, "mean_recomputed_tokens": 34245.338, "mean_routing_calls": 256.92, "mean_seconds": 10.089623391208239, "metric": "code_similarity", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "p50_seconds": 10.12759614083916, "p95_seconds": 11.708991991705261, "peak_memory_bytes_max": 22484310016, "qa_f1": 46.29799999999998, "score_avg": 46.29799999999998, "task": "repobench-p", "truncation_modes": {"head_tail": 98, "none": 402}, "wall_seconds_estimate": 647.0259901210666}
+MODEL_DONE v2-nqbs-sft-dsw-lastdense-nosink Wed Dec 16 11:50:31 UTC 2026
+NEW_DISTILL_SUITE_DONE

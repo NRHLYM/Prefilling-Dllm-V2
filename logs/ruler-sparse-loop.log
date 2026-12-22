@@ -1,0 +1,145 @@
+killed hold 23826
+killed hold 23827
+killed hold 23828
+killed hold 23829
+gpu max used 77057 MiB
+gpu max used 0 MiB
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5595.64it/s]
+{"loop": "all", "loop_layers": [3, 7, 11, 15, 19, 23, 27], "route_layers": [3, 7, 11, 15, 19, 23, 27], "k": 1, "beta": 0.0, "cache": "first"}
+partial initialize_from: copied=246 missing=7 unexpected=0
+{"rank": 0, "task": "ruler_sn", "max_seq_len": 16384, "rope_type": "yarn", "yarn_factor": 8.0, "attention_mode": "route", "lmk_token_mode": "mask_type", "lmk_token_id": 151666, "pending": 1, "trainable_tensors": 246, "route_layers": [3, 7, 11, 15, 19, 23, 27], "sliding_window_layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26], "dense_layers": [], "dense_cache_wrap_layers": null, "text_slots": 16128, "pack": "route_compose_goldspan", "answer_mask": "gold_tokens", "dense_fastdllm_cache": false, "device": "cuda:0"}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-06 12:54:26  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 0, "progress": "1/1", "index": 0, "seconds": 9.894894244149327, "prediction": "9767102."}
+k1 9767102. base 9767102.
+k1 matches baseline
+RULER all ruler_sn 16384
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 25.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_sn 32768
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 24.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_sn 65536
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 19.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_mkmq 16384
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 22.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_mkmq 32768
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 16.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_mkmq 65536
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 7.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_vt 16384
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_vt 32768
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER all ruler_vt 65536
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 25.0,
+      "ruler_mkmq": 22.0,
+      "ruler_vt": 0.0,
+      "avg": 15.67
+    },
+    "32768": {
+      "ruler_sn": 24.0,
+      "ruler_mkmq": 16.5,
+      "ruler_vt": 0.0,
+      "avg": 13.5
+    },
+    "65536": {
+      "ruler_sn": 19.0,
+      "ruler_mkmq": 7.5,
+      "ruler_vt": 0.0,
+      "avg": 8.83
+    }
+  }
+}
+RULER first ruler_sn 16384
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 24.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_sn 32768
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 30.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_sn 65536
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 27.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_mkmq 16384
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 24.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_mkmq 32768
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 14.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_mkmq 65536
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 7.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_vt 16384
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 0.33, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_vt 32768
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER first ruler_vt 65536
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 24.0,
+      "ruler_mkmq": 24.0,
+      "ruler_vt": 0.33,
+      "avg": 16.11
+    },
+    "32768": {
+      "ruler_sn": 30.0,
+      "ruler_mkmq": 14.5,
+      "ruler_vt": 0.0,
+      "avg": 14.83
+    },
+    "65536": {
+      "ruler_sn": 27.0,
+      "ruler_mkmq": 7.5,
+      "ruler_vt": 0.0,
+      "avg": 11.5
+    }
+  }
+}
+RULER last ruler_sn 16384
+{"task": "ruler_sn", "max_seq_len": 16384, "n": 100, "score": 32.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_sn 32768
+{"task": "ruler_sn", "max_seq_len": 32768, "n": 100, "score": 33.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_sn 65536
+{"task": "ruler_sn", "max_seq_len": 65536, "n": 100, "score": 25.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_mkmq 16384
+{"task": "ruler_mkmq", "max_seq_len": 16384, "n": 100, "score": 25.0, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_mkmq 32768
+{"task": "ruler_mkmq", "max_seq_len": 32768, "n": 100, "score": 17.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_mkmq 65536
+{"task": "ruler_mkmq", "max_seq_len": 65536, "n": 100, "score": 9.5, "family": "niah", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_vt 16384
+{"task": "ruler_vt", "max_seq_len": 16384, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_vt 32768
+{"task": "ruler_vt", "max_seq_len": 32768, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+RULER last ruler_vt 65536
+{"task": "ruler_vt", "max_seq_len": 65536, "n": 100, "score": 0.0, "family": "variable_tracking", "pack": "route_compose_goldspan", "metric": "string_match_all"}
+{
+  "model": "baseline",
+  "lengths": {
+    "16384": {
+      "ruler_sn": 32.0,
+      "ruler_mkmq": 25.0,
+      "ruler_vt": 0.0,
+      "avg": 19.0
+    },
+    "32768": {
+      "ruler_sn": 33.0,
+      "ruler_mkmq": 17.5,
+      "ruler_vt": 0.0,
+      "avg": 16.83
+    },
+    "65536": {
+      "ruler_sn": 25.0,
+      "ruler_mkmq": 9.5,
+      "ruler_vt": 0.0,
+      "avg": 11.5
+    }
+  }
+}
+ALL_DONE

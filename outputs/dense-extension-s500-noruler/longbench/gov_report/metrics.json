@@ -1,0 +1,23 @@
+{
+  "cache_mode": "dense_fullwindow_fa_swa",
+  "examples": 200,
+  "fallback_max": 0,
+  "mean_cached_forwards": 450.65,
+  "mean_full_prefills": 16.0,
+  "mean_recomputed_tokens": 277015.45,
+  "mean_routing_calls": 0.0,
+  "mean_seconds": 273.39864823849405,
+  "metric": "rouge_l",
+  "model_variant": "dream_dense_dolmaruler_sync_s1000_fastdllm_v1_16384",
+  "p50_seconds": 295.5135936581064,
+  "p95_seconds": 298.43831870506983,
+  "peak_memory_bytes_max": 22325893120,
+  "qa_f1": 8.988282629203,
+  "score_avg": 8.988282629203,
+  "task": "gov_report",
+  "truncation_modes": {
+    "head_tail": 28,
+    "none": 172
+  },
+  "wall_seconds_estimate": 7133.28839092236
+}

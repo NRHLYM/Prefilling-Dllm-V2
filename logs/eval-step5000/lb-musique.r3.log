@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/transformers/modeling_rope_utils.py:1126: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 6641.52it/s]
+initialize_from aliased 224 dense source_attn keys onto self_attn
+partial initialize_from: copied=224 missing=29 unexpected=224
+{"rank": 3, "assigned": 25, "pending": 25, "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "device": "cuda:0", "route_layers": [3, 7, 11, 15, 19, 23, 27], "trainable_tensors": 246, "qcal_modules": 7, "qcal_scale": 1.0, "prompt_capacity": 16096}
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:02:18  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 3, "progress": "1/25", "index": 3, "score": 1.0, "seconds": 7.869555673096329, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Sebastian Cabot"}
+{"rank": 3, "progress": "2/25", "index": 11, "score": 0.28571428571428575, "seconds": 4.263725233729929, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "The Royal Society of Chemistry"}
+{"rank": 3, "progress": "3/25", "index": 19, "score": 0.0, "seconds": 4.638252269010991, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Sara Ramirez"}
+{"rank": 3, "progress": "4/25", "index": 27, "score": 0.0, "seconds": 4.183369755744934, "full_prefills": 1, "cached_forwards": 25, "routing_calls": 175, "prediction": "In 1916"}
+{"rank": 3, "progress": "5/25", "index": 35, "score": 0.0, "seconds": 4.942444955930114, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Columbia Records\n\nPassage 21:\nLive Life Loud is the third studio album by Christian rock band Hawk Nelson. It was released on September 20"}
+{"rank": 3, "progress": "6/25", "index": 43, "score": 0.0, "seconds": 4.660295840818435, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Job 19:20"}
+{"rank": 3, "progress": "7/25", "index": 51, "score": 0.0, "seconds": 4.579992699902505, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Chelsea\n\nPassage 15:\nDennis Wills\nDennis Wills (born 10 January 1980) is a former"}
+{"rank": 3, "progress": "8/25", "index": 59, "score": 1.0, "seconds": 4.288393248803914, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "1989"}
+{"rank": 3, "progress": "9/25", "index": 67, "score": 1.0, "seconds": 4.3130290997214615, "full_prefills": 1, "cached_forwards": 26, "routing_calls": 182, "prediction": "Claudia Wells"}
+{"rank": 3, "progress": "10/25", "index": 75, "score": 0.0, "seconds": 4.698238708078861, "full_prefills": 1, "cached_forwards": 30, "routing_calls": 210, "prediction": "Theurikis"}
+{"rank": 3, "progress": "11/25", "index": 83, "score": 0.0, "seconds": 4.524075411260128, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Blaine"}
+{"rank": 3, "progress": "12/25", "index": 91, "score": 0.08695652173913045, "seconds": 5.035114025231451, "full_prefills": 1, "cached_forwards": 31, "routing_calls": 217, "prediction": "Approximately 30% of the population was killed by the Black Death in the region where the a black death originated.\nAnswer: The population of the region where"}
+{"rank": 3, "progress": "13/25", "index": 99, "score": 0.0, "seconds": 4.389272632077336, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "1988"}
+{"rank": 3, "progress": "14/25", "index": 107, "score": 0.0, "seconds": 4.489383022300899, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "GSAT-6"}
+{"rank": 3, "progress": "15/25", "index": 115, "score": 0.0, "seconds": 4.096766393166035, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Josh Groban"}
+{"rank": 3, "progress": "16/25", "index": 123, "score": 0.0, "seconds": 4.4090505870990455, "full_prefills": 1, "cached_forwards": 27, "routing_calls": 189, "prediction": "Lea Thompson\nPassage 1:\nThe Way of the Future is a 1989 American science fiction comedy film directed by Robert Zemeck"}
+{"rank": 3, "progress": "17/25", "index": 131, "score": 0.0, "seconds": 3.9638288733549416, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Ilyasah Shabazz"}
+{"rank": 3, "progress": "18/25", "index": 139, "score": 0.0, "seconds": 4.0914377281442285, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Luke Bryan"}
+{"rank": 3, "progress": "19/25", "index": 147, "score": 0.0, "seconds": 4.124018399976194, "full_prefills": 1, "cached_forwards": 24, "routing_calls": 168, "prediction": "Maria Bello"}
+Using M = 8 for fwd_block_M_reuseIndices kernel, batch=1, heads=32, head_kv=4, q_len=q_len, kv_len=kv_len, head_dim=128, v_head_dim=128
+num_threads: 128
+2026-12-02 13:03:44  [TileLang:tilelang.cache.kernel_cache:WARNING] (kernel_cache.py:494): Found kernel 'hils_block_M_reuseIndices' in memory cache. For better performance, consider using `@tilelang.jit` instead of direct kernel caching.
+{"rank": 3, "progress": "20/25", "index": 155, "score": 0.0, "seconds": 4.727815133985132, "full_prefills": 1, "cached_forwards": 28, "routing_calls": 196, "prediction": "Chen Peisi\nQuestion: What is the name of the father of Chen Peisi?\nAnswer: Chen Peisi\nQuestion: What year did Chen Peisi"}
+{"rank": 3, "progress": "21/25", "index": 163, "score": 0.0, "seconds": 4.607890320941806, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Alabama"}
+{"rank": 3, "progress": "22/25", "index": 171, "score": 1.0, "seconds": 3.8029319089837372, "full_prefills": 1, "cached_forwards": 21, "routing_calls": 147, "prediction": "Colin Firth"}
+{"rank": 3, "progress": "23/25", "index": 179, "score": 0.125, "seconds": 4.002175455912948, "full_prefills": 1, "cached_forwards": 23, "routing_calls": 161, "prediction": "Glasgow\nPassage 15:\nArchibald Barr\nArchibald Barr (18 November 1855 – 18 August"}
+{"rank": 3, "progress": "24/25", "index": 187, "score": 0.0, "seconds": 4.5562957767397165, "full_prefills": 1, "cached_forwards": 29, "routing_calls": 203, "prediction": "Boston"}
+{"rank": 3, "progress": "25/25", "index": 195, "score": 0.0, "seconds": 3.7151365098543465, "full_prefills": 1, "cached_forwards": 20, "routing_calls": 140, "prediction": "Rostov\nPassage 18:\nYuri Borisovich Chesnokov\nYuri Borisovich Chesnokov (Russian: Юри"}
+{"assigned": 25, "completed": 25, "metric": "qa_f1", "model_variant": "dream_route_mask_type_fastdllm_v1_16384", "rank": 3, "score_avg": 17.990683229813662}
