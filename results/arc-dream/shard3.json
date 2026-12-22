@@ -1,0 +1,40 @@
+{
+  "shard": 3,
+  "window": [
+    12,
+    15
+  ],
+  "k": 3,
+  "beta": 0.5,
+  "model": "v2-noruler-1b/step-5000",
+  "methods": {
+    "baseline": {
+      "n": 147,
+      "acc": 0.47619047619047616,
+      "acc_norm": 0.5170068027210885,
+      "correct": 70,
+      "correct_norm": 76
+    },
+    "rk": {
+      "n": 147,
+      "acc": 0.47619047619047616,
+      "acc_norm": 0.5170068027210885,
+      "correct": 70,
+      "correct_norm": 76
+    },
+    "euler": {
+      "n": 147,
+      "acc": 0.4489795918367347,
+      "acc_norm": 0.5102040816326531,
+      "correct": 66,
+      "correct_norm": 75
+    },
+    "naive": {
+      "n": 147,
+      "acc": 0.40816326530612246,
+      "acc_norm": 0.48299319727891155,
+      "correct": 60,
+      "correct_norm": 71
+    }
+  }
+}
